@@ -20,7 +20,7 @@ def inline(m):
 
 OUT.mkdir(exist_ok=True)
 missing = []
-for f in sorted(SRC.glob("*.html")):
+for f in sorted(SRC.glob("slide_*.html")):          # slides only; page_*/deck.html carry the script
     html = f.read_text(encoding="utf-8")
     try:
         new = re.sub(r'src="(file:///[^"]+)"', inline, html)
