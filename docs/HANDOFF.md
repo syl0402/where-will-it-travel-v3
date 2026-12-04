@@ -8,7 +8,7 @@ CLAUDE.md → docs/STATUS.md → 이 문서 → docs/project_plan.md → docs/de
 - 레이디 두아(tmdb 273977, 2026 Q1) 유지. 결과 노출 2편 포함 여부는 확인 불가(기록됨).
 
 ## 다음: Step 5 (사용자 확인 후)
-- Step 3·4 Codex 검토(docs/review_step3_prompt.md) → 꼭 고칠 것만 반영 → 사용자 승인 → s5_evaluate(core.load_holdout 구현, 최종 모델·B0·B1만 2026 평가, 분기 층화), 레이디 두아 I1~I4 모델(LR, 각 칸 설정)
+- Step 3·4 Codex 검토 반영 완료 → **사용자 승인 대기** → s5_evaluate(core.load_holdout 구현, 최종 모델·B0·B1만 2026 평가, 분기 층화), 레이디 두아 I1~I4 모델(LR, 각 칸 설정)
 
 ## Step 2 (완료)
 1. scripts/s2_features.py: 결정일 이력, 상대값, 시장 수준·작품 수준 변수(project_plan 7절), B0·B1 점수

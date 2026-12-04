@@ -39,6 +39,7 @@ for b in f.BASELINES:
 ids = per["B0"].index
 assert len(ids) == 799 and all(per[m].index.sort_values().equals(ids.sort_values()) for m in per)
 P = pd.DataFrame({m: per[m].p10.reindex(ids) for m in per})
+H = pd.DataFrame({m: per[m].hits.reindex(ids) for m in per}).astype(int)    # integer hits: resampled sums are exact
 year = per["B0"].fold.reindex(ids).to_numpy()
 best = se.pick_cell(cells)
 BEST = f"{best[0]}-{best[1]}"
@@ -50,14 +51,15 @@ groups = [np.flatnonzero(year == y) for y in sorted(set(year))]
 BOOT = np.concatenate([g[rng.integers(0, len(g), (2000, len(g)))] for g in groups], axis=1)    # 2000 x 799 resampled rows
 
 
-def ci(vec, idx=BOOT):
-    m = vec[idx].mean(1)
+def ci(hits, idx=BOOT):
+    """Percentile 95% CI of the mean P@10. Integer hits are summed per draw and converted at the end, so a bound of 0 is exactly 0."""
+    m = hits[idx].sum(1) / (10 * idx.shape[1])
     return [float(np.percentile(m, 2.5)), float(np.percentile(m, 97.5))]
 
 
 def diff(a, b):
-    d = (P[a] - P[b]).to_numpy()
-    return dict(a=a, b=b, diff=float(d.mean()), ci=ci(d))
+    d = (H[a] - H[b]).to_numpy()
+    return dict(a=a, b=b, diff=float(d.sum() / (10 * len(d))), ci=ci(d))
 
 
 # ---- 4 x 4 table ----
@@ -66,7 +68,7 @@ for m in list(per):
     v = per[m]
     s = se.summary(v)
     yr = v.groupby("fold").p10.mean()
-    row = dict(method=m, **s, p10_ci=ci(P[m].to_numpy()), **{f"p10_{y}": float(yr[y]) for y in yr.index})
+    row = dict(method=m, **s, p10_ci=ci(H[m].to_numpy()), **{f"p10_{y}": float(yr[y]) for y in yr.index})
     if m in train:
         tp = train[m].groupby("fold").p10.mean()
         n = v.groupby("fold").size()
@@ -103,8 +105,8 @@ for g in ["en", "ko", "es", "ja", "other"]:
     r2 = np.random.default_rng(0)
     idx = np.concatenate([s[r2.integers(0, len(s), (2000, len(s)))] for s in sub if len(s)], axis=1)
     LG[g] = dict(titles=int(sel.sum()), ceiling=float((n_pos[sel].clip(upper=10) / 10).mean()),
-                 **{m: dict(p10=float(P[m][sel].mean()), ci=ci(P[m].to_numpy(), idx)) for m in (BEST, "B1", "B0")},
-                 best_minus_B1=dict(diff=float((P[BEST] - P["B1"])[sel].mean()), ci=ci((P[BEST] - P["B1"]).to_numpy(), idx)))
+                 **{m: dict(p10=float(P[m][sel].mean()), ci=ci(H[m].to_numpy(), idx)) for m in (BEST, "B1", "B0")},
+                 best_minus_B1=dict(diff=float((P[BEST] - P["B1"])[sel].mean()), ci=ci((H[BEST] - H["B1"]).to_numpy(), idx)))
 R["language_groups"] = LG
 R["notes"] = "exploratory; intervals not adjusted for multiple comparisons; not used for selection. Bootstrap 2,000, seed 0, year-stratified."
 c.save_results("s3", R)
@@ -139,7 +141,8 @@ for ax, key, ttl in ((axes[0], "info_within_alg", "Information added (same algor
     L = C[key]
     for k, x in enumerate(L):
         ax.plot(x["ci"], [k, k], color=vs.TEXT, lw=1.5)
-        ax.plot(x["diff"], k, "o", color=vs.ACCENT if x["ci"][0] > 0 else (vs.SUPPORT if x["ci"][1] < 0 else vs.TEXT))
+        lo, hi = x["ci"]
+        ax.plot(x["diff"], k, "o", color=vs.ACCENT if lo > 0 else (vs.SUPPORT if hi < 0 else vs.TEXT))
     ax.axvline(0, color=vs.NEUTRAL, lw=1)
     ax.set_yticks(range(len(L)), [f"{x['a']} − {x['b']}" for x in L], fontsize=10)
     ax.invert_yaxis()
