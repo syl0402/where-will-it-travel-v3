@@ -73,6 +73,7 @@ class Context:
             nb = np.lexsort((self.ids[H], -self.rel[H], -np.round(s, 12)))[:K]
             f[f"{name}_rate"] = rate(nb)
             f[f"{name}_reach"] = S[nb].mean() / sbar
+            f[f"_{name}_ids"] = self.ids[H][nb]                 # neighbour list (cards only; not a feature)
         return f
 
 

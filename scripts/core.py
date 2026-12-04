@@ -84,11 +84,45 @@ def lead():
     return meta, np.load(PROC / "lead_2026_embedding.npy")
 
 
-def load_holdout(token):
-    """2026 outcomes. Only the final evaluation script may call this, after the selection is frozen and committed."""
+def titles_2026():
+    """2026 evaluation titles (Jan-Sep), development sample conditions, metadata columns only (no charted, no rep_*)."""
+    S = pd.read_parquet(HOLD / "titles_2026.parquet", columns=["tmdb_id", "name", "original_name", "lang", "origin", "genres", "s1_episodes",
+                                                               "release", "w1", "nflx_only", "reason_out"])
+    S = S[S.reason_out.eq("") & S.nflx_only & S.genres.ne("") & S.release.between("2026-01-01", "2026-09-30")].copy()
+    assert (S.w1 == week_end(S.release)).all() and S.tmdb_id.is_unique
+    S["closed"] = S.w1 + pd.Timedelta(days=56)
+    S["qs"] = S.release.dt.to_period("Q").dt.start_time
+    P = pd.read_parquet(HOLD / "posters_2026.parquet").set_index("tmdb_id").poster_path
+    S["poster"] = S.tmdb_id.map(P)
+    return S.drop(columns=["nflx_only", "reason_out"]).sort_values(["release", "tmdb_id"]).reset_index(drop=True)
+
+
+def embeddings_2026(ids):
+    E = pd.read_parquet(HOLD / "embeddings_2026.parquet").set_index("tmdb_id").drop(columns="text_sha256")
+    return E.reindex(list(ids)).to_numpy(float)
+
+
+def load_holdout(token, T26, dry=False):
+    """2026 outcomes Y (titles x 93 markets, entry within w1..w1+49 days) and availability (rep_glob, sensitivity only).
+    Only s5_evaluate may call this, once, after the selection is frozen and committed. dry=True returns random fake outcomes
+    without reading any outcome file (pipeline test)."""
     J = json.loads(RESULTS.read_text(encoding="utf-8")) if RESULTS.exists() else {}
     assert token == FINAL_TOKEN and "selection" in J, "selection must be frozen before the holdout is opened"
-    raise NotImplementedError("written in Step 5")
+    C = markets()
+    if dry:
+        rng = np.random.default_rng(123)
+        return (rng.random((len(T26), len(C))) < 0.2).astype(float), pd.Series(rng.choice(["Yes", "No", "NA"], len(T26)), index=T26.tmdb_id)
+    assert "s5" not in J, "the 2026 holdout has already been evaluated: rerun refused"
+    E = pd.read_parquet(HOLD / "entries_2026.parquet")
+    assert {"tmdb_id", "country_iso2", "week"} <= set(E.columns), "unexpected entries_2026 columns"
+    E = E[E.tmdb_id.isin(T26.tmdb_id)].merge(T26[["tmdb_id", "w1"]], on="tmdb_id")
+    off = (E.week - E.w1).dt.days
+    E = E[(off >= 0) & (off <= 49) & E.country_iso2.isin(C)]
+    Y = (E[["tmdb_id", "country_iso2"]].drop_duplicates().assign(v=1)
+         .pivot_table(index="tmdb_id", columns="country_iso2", values="v", fill_value=0)
+         .reindex(index=T26.tmdb_id, columns=C, fill_value=0).to_numpy(float))
+    A = pd.read_parquet(HOLD / "titles_2026.parquet", columns=["tmdb_id", "rep_glob"]).set_index("tmdb_id").rep_glob
+    return Y, A.reindex(T26.tmdb_id).fillna("NA")
 
 
 def save_results(key, value):

@@ -88,6 +88,7 @@ C["info_within_alg"] = [diff(f"{a2}-{alg}", f"{a1}-{alg}") for alg in mo.ALGS fo
 C["alg_within_info"] = [diff(f"{info}-{alg}", f"{info}-LR") for info in f.SETS for alg in mo.ALGS[1:]]
 C["combined_vs_baseline"] = [diff(f"I1-{alg}", b) for alg in mo.ALGS for b in ("B0", "B1")]
 C["others_minus_best"] = [diff(m, BEST) for m in chosen if m != BEST]
+C["best_minus_B1"] = [diff(BEST, "B1")]                       # added 2026-12-04 at user request after Step 3 (descriptive)
 R["comparisons"] = C
 
 # ---- yearly achievement and language groups (selected cell, B1, B0) ----
