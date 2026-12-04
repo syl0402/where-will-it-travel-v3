@@ -31,3 +31,25 @@ for f in sorted(SRC.glob("*.html")):
     (OUT / f.name).write_text(new, encoding="utf-8")
     print(f"{f.name}: {len(new) / 1e6:.1f} MB", flush=True)
 print("images inlined:", len(cache), "| missing:", missing or "none")
+
+# One slides-only file (no script): each standalone slide in its own frame, in presentation order, scaled to the window.
+def order(f):
+    sid = f.stem.split("_", 1)[1]
+    app = sid.startswith("A")
+    num = int(re.sub(r"\D", "", sid))
+    return (app, num, sid)
+
+
+frames = []
+for f in sorted(OUT.glob("slide_*.html"), key=order):
+    doc = f.read_text(encoding="utf-8").replace("&", "&amp;").replace('"', "&quot;")
+    frames.append(f'<div class="s"><iframe srcdoc="{doc}" title="{f.stem}" scrolling="no"></iframe></div>')
+(OUT / "slides.html").write_text(f"""<!DOCTYPE html><html><head><meta charset="utf-8"><title>Where Will It Travel? (slides)</title><style>
+body{{margin:0;background:#3a3a3a}} .s{{width:1920px;height:1080px;margin:0 auto 24px;transform-origin:top left;overflow:hidden}}
+iframe{{width:1920px;height:1080px;border:0;display:block}}
+@media print{{@page{{size:1920px 1080px;margin:0}} body{{background:none}} .s{{margin:0;transform:none!important;height:1080px!important;break-after:page}}}}
+</style></head><body>{"".join(frames)}<script>
+function fit(){{const k=Math.min(1,(innerWidth-40)/1920);document.querySelectorAll('.s').forEach(s=>{{s.style.transform=`scale(${{k}})`;
+s.style.marginLeft=((innerWidth-1920*k)/2)+'px';s.style.marginBottom=(24-1080*(1-k))+'px'}})}}addEventListener('resize',fit);fit();
+</script></body></html>""", encoding="utf-8")
+print("slides.html:", len(frames), "slides,", f"{(OUT / 'slides.html').stat().st_size / 1e6:.1f} MB", [f.split('"')[0] for f in re.findall(r'title="(slide_[^"]+)', (OUT / "slides.html").read_text(encoding="utf-8"))])
