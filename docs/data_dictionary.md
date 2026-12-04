@@ -52,3 +52,6 @@ tmdb 306662 Zanmang Loopy, 2025-11-25 공개. TMDB 제작국이 KP이나 한국�
 ## 설명용 사례 산출물 (s6, 2026 결과를 본 뒤)
 - results.json `illustrative_cases`: note(설명용, s5 불변, I1~I4 229편 집계 없음), cases(tmdb_id별 role·basis(사전 고정 / 결과 후 선택), 메타데이터, 결정일, 진입 수, 상한, B0·B1·I1~I4 적중, 최종 백분위, 유사작 nnLG·nnLGT 상위 5편과 해외 진입 수, 방법별 상위 10곳·지역·적중, 진입 시장 목록).
 - `data/processed/s6_case_screen.parquet`: 229편 × B0·B1·I1~I4 적중, 진입 수, 최종 백분위(후보 검토용 개별 값). `s6_case_lists.json`: 작품별 방법별 상위 10곳. `s6_case_ranks.parquet`: 사례 6편 × 방법 × 시장 순위·진입.
+
+## 발표 자료 (s7)
+- `figures/data/s7_case_features.csv`: 맨 끝줄 소년 × 6개 시장의 공개 전 입력값(시장 수준: market_pop, lang_hist, country_hist, genre_hist, nnLG_rate, same_lang, same_region / 작품 수준: lang_reach, genre_reach, nnLG_reach), 최종 모델 점수, B0·B1·최종 순위. 비율 변수는 결정일 기준 전체 해외 진입률 대비 값(1 = 평균). 7장 예시 표용.

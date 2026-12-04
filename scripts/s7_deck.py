@@ -3,6 +3,8 @@ Inputs: results.json (s3, selection, s5, illustrative_cases), figures/data, figu
 figures/posters, docs/slide_script_ko.md. No model, no holdout access.
 Outputs: figures/slides/slide_*.png (1920x1080), slides/Where_Will_It_Travel_v3_Slides_with_Script_KO.pdf, slides/pages/ (page previews)."""
 import html
+import os
+import time
 import json
 import re
 import subprocess
@@ -107,7 +109,7 @@ body = f"""<div class="col" style="width:520px">
 <div class="box y" style="flex:1"><div class="k" style="color:#7A5B12">RQ1</div><div class="t">Which title information helps predict where a title enters?</div></div>
 <div class="box y" style="flex:1"><div class="k" style="color:#7A5B12">RQ2</div><div class="t">Which information × algorithm combination predicts best?</div></div>
 <div class="box y" style="flex:1"><div class="k" style="color:#7A5B12">RQ3</div><div class="t">On new 2026 titles, does it beat simple rules (language history, market popularity)?</div></div></div>"""
-S.append(("2", "Business problem · RQ1–RQ3", "1:10",
+S.append(("2", "Business problem · RQ1–RQ3", "1:20",
           [slide(2, "Question", "We turn the question into a ranked list:<br>10 markets to review first, scored by how many were hit", "", body)], "2"))
 
 # 3 -------------------------------------------------------------------------
@@ -132,7 +134,7 @@ body = f"""<div class="col" style="flex:1"><table class="tl"><tr><th></th>{''.jo
 <div class="box w" style="flex:1;padding:14px 20px"><div class="k" style="font-size:17px">TMDB</div><div class="s" style="font-size:20px">Title list (Netflix-only TV season 1), <b>language, origin, genre, synopsis</b> → features; posters for display</div></div>
 <div class="box w" style="flex:1;padding:14px 20px"><div class="k" style="font-size:17px">Netflix Engagement Report</div><div class="s" style="font-size:20px"><b>Release date</b>; global availability only for a sensitivity check. Viewing hours never used as inputs</div></div></div>
 <div class="note">Sample: Netflix-only TV first seasons with a genre, released 2022–25 (2021 H2 = history only); titles never charted kept as 0s. 1,118 titles × 92 overseas markets (producing country excluded) = 102,827 title × market rows; the independent unit is the title. Final model retrained on 1,083 titles closed by 1 Jan 2026.</div></div>"""
-S.append(("3", "Data · time-ordered validation", "1:10",
+S.append(("3", "Data · sources, sample, time-ordered validation", "1:25",
           [slide(3, "Data", "Only what was known on the decision date:<br>train on the past, validate forward, test once on 2026", "", body)], "3"))
 
 # 4 -------------------------------------------------------------------------
@@ -189,12 +191,12 @@ body = f"""<div class="col" style="flex:1.3;gap:14px">
 <table style="border-collapse:collapse;width:100%"><tr>{th}</tr>{tb}</table>
 <div class="note" style="margin-top:8px;font-size:18px">Market-level: entry rate of past titles in that market, × the average rate (1 = average). They differ by market, so they set the order.
 Title-level (same on all 92 rows): language reach {FX['lang_reach'].iloc[0]:.2f}, genre reach {FX['genre_reach'].iloc[0]:.2f}, similar-title reach {FX['nnLG_reach'].iloc[0]:.2f} — they move the title's overall level, not its market order.</div></div>
-<div style="display:flex;gap:8px;align-items:center">{fl("Title × market<br>92 rows")}{ar}{fl("Binary classification<br>entered Top 10? (1/0)")}{ar}{fl("Score per market<br>(probability)")}{ar}{fl("Rank 92 markets")}{ar}{fl("<b>Top 10</b><br>to review")}</div></div>
+<div style="display:flex;gap:8px;align-items:center">{fl("Title × market<br>92 rows")}{ar}{fl("Binary classifier<br>entered? 1 / 0")}{ar}{fl("Score<br>per market")}{ar}{fl("Rank 92 markets")}{ar}{fl("<b>Top 10</b><br>to review")}</div></div>
 <div class="col" style="flex:1;gap:12px"><div class="k">Information sets compared</div><table style="border-collapse:separate;border-spacing:0 6px;width:100%">
 <tr><td></td><td></td><td></td><td style="font-size:15px;color:#6B7068;text-align:right;padding-right:14px">features</td></tr>{st}</table>
 <div class="box y" style="padding:14px 20px"><div class="s" style="font-size:20px"><b>I3 and I4 are parallel branches from I2</b>, not stacked: same 10-feature size, different way to find similar titles.</div></div>
 <div class="box" style="padding:14px 20px"><div class="k" style="font-size:17px">How similar-title features are built</div><div class="s" style="font-size:20px">Find the <b>15 most similar past titles</b> closed before the decision date (I3: language, origin, genre · I4: + synopsis embedding) → share of them that entered each market</div></div></div>"""
-S.append(("7", "Feature engineering · B0, B1, I1–I4", "1:30",
+S.append(("7", "Feature engineering · B0, B1, I1–I4", "1:40",
           [slide(7, "Features", "Each clue becomes a number per market; the model turns 92 rows<br>into a score, a ranking and a top 10", "", body)], "7"))
 
 # 8 -------------------------------------------------------------------------
@@ -223,7 +225,7 @@ body = f"""<div style="flex:1.6;min-width:0"><img class="fit" src="{uri(CH / 's3
 <div class="box y"><div class="k" style="color:#7A5B12">EDA hypothesis</div><div class="t">Reach × market interactions might favour trees or ANN</div></div>
 <div class="box"><div class="k">Validation result</div><div class="t">XGBoost and ANN within <b>±0.06</b> of LR<br>Random Forest <b class="r">0.11–0.15 lower</b> in all four sets</div></div>
 <div class="note">Not supported in this data. A tie in point estimates is not proof of equality.</div></div>"""
-S.append(("10", "Models · RQ2 algorithms", "1:05",
+S.append(("10", "Models · RQ2 algorithms", "1:10",
           [slide(10, "Models", "More complex algorithms showed no consistent advantage<br>over Logistic Regression", "", body)], "10"))
 
 # 11 ------------------------------------------------------------------------
@@ -329,19 +331,19 @@ body = f"""<div class="col" style="flex:1"><div style="display:flex;gap:16px">{w
 <div class="box w" style="flex:1"><div class="k">What it is</div><div class="t" style="font-size:27px">A review order for overseas discussions — where to look first, not whether a title will succeed abroad</div>
 <div class="k" style="margin-top:22px">What the model adds over the rule</div><div class="t" style="font-size:27px">{E['ML']['hits_total'] - E['B1']['hits_total']} more correct markets across 229 titles in 2026: predictive value confirmed, <b>economic value not tested</b></div></div>
 <div class="box r" style="flex:1.3"><div class="k" style="color:#B4443A">Limits</div><div class="t" style="line-height:1.6;font-size:27px">· Public Top 10 only: availability and promotion unobserved<br>· Korean and English titles: no confirmed gain over B1 in 2026<br>· 30% of 2026 titles entered no overseas market<br>· This 4-step workflow is a proposal, not separately tested</div></div></div></div>"""
-S.append(("15", "Business use · limits", "1:05",
+S.append(("15", "Business use · limits", "1:10",
           [slide(15, "Use", "Suggested use as a review order: start from language history,<br>let the model fine-tune the edge, check with similar titles", "", body)], "15"))
 
 # 16 ------------------------------------------------------------------------
 lst = "".join(f'<div style="display:flex;gap:12px;align-items:center;padding:7px 0;border-bottom:1px solid #DCD8CE"><span style="width:34px;font-size:20px;color:#6B7068">{r["rank"]}</span>'
               f'<span style="font-size:24px;font-weight:600;flex:1">{NAME.get(r["market"], r["market"])}</span><span class="s" style="font-size:17px">{REGION[r["region"]]}</span></div>' for r in MAIN["top10"]["I3"])
 ans = [("RQ1", "Language history carries most of the signal; genre and similar titles add a little; synopsis no confirmed gain"),
-       ("RQ2", "I3 + Logistic Regression; complex algorithms showed no advantage"),
+       ("RQ2", "I3 + Logistic Regression; more complex algorithms showed no consistent advantage"),
        ("RQ3", f"2026: +{E['ML_minus_B1']['diff'] * 10:.2f} of 10 over language history (95% CI {E['ML_minus_B1']['ci'][0] * 10:.2f} to {E['ML_minus_B1']['ci'][1] * 10:.2f}), +{E['ML_minus_B0']['diff'] * 10:.2f} over popularity")]
 ah = "".join(f'<div class="box y"><div class="k" style="color:#7A5B12">{a}</div><div class="t" style="font-size:23px">{b}</div></div>' for a, b in ans)
 body = f"""<div style="flex:none">{poster(286360, 330)}</div><div class="col" style="width:470px"><div class="k">Review first · as of 1 April 2026</div>{lst}</div>
 <div class="col" style="flex:1">{ah}<div class="box" style="background:#1F2E28;color:#fff"><div class="t" style="font-size:24px">Suggested: start from the simple rule and let the model fine-tune it. Added predictive value is confirmed; economic value was not tested.</div></div></div>"""
-S.append(("16", "Conclusion · back to the question", "1:00",
+S.append(("16", "Conclusion · back to the question", "1:05",
           [slide(16, "Use", "Back to the question: review these 10 markets first —<br>language history does most of the work, the model adds a small, confirmed edge", "", body)], "16"))
 
 # ---------------- appendix ----------------
@@ -485,8 +487,17 @@ for sid, stage, t, st, k in S:
 doc = BUILD / "deck.html"
 doc.write_text(f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{PCSS}</style></head><body>{"".join(pages)}</body></html>', encoding="utf-8")
 pdf = OUTDIR / "Where_Will_It_Travel_v3_Slides_with_Script_KO.pdf"
-subprocess.run([EDGE, "--headless=new", "--disable-gpu", "--no-pdf-header-footer", "--allow-file-access-from-files", f"--print-to-pdf={pdf}", doc.as_uri()],
+tmp = BUILD / "deck_tmp.pdf"
+tmp.unlink(missing_ok=True)
+subprocess.run([EDGE, "--headless=new", "--disable-gpu", "--no-pdf-header-footer", "--allow-file-access-from-files", f"--print-to-pdf={tmp}", doc.as_uri()],
                check=True, capture_output=True, timeout=300)
+assert tmp.exists() and tmp.stat().st_size > 0, "Edge did not write the PDF"
+try:
+    os.replace(tmp, pdf)
+except PermissionError:
+    pdf = OUTDIR / f"Where_Will_It_Travel_v3_Slides_with_Script_KO_{time.strftime('%m%d_%H%M')}.pdf"
+    os.replace(tmp, pdf)
+    print(f"WARNING: main PDF is open in another program; wrote {pdf.name} instead")
 # page previews for review (same HTML, one page per screenshot)
 for i, pg in enumerate(pages):
     f = BUILD / f"page_{i:02d}.html"
