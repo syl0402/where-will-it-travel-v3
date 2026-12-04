@@ -48,3 +48,7 @@ tmdb 306662 Zanmang Loopy, 2025-11-25 공개. TMDB 제작국이 KP이나 한국�
 ## Step 5 산출물
 - results.json `s5`: 평가(세 방법 P@10·구간·AUC·NDCG·달성률, 최종 − B1·B0와 판정 문구, 분기별, 미진입 비율), 언어권, 제공 No 민감도, 레이디 두아 카드(상위 10곳 × B0·B1·I1~I4, 적중, 유사작 3편, 백분위), 보조 사례 3편 카드, 누수 검사 2개.
 - `data/processed/s5_titles.parquet`: 2026 229편 × 세 방법의 작품별 hits·p10·auc·ndcg·n_pos. `s5_lead_scores.parquet`: 레이디 두아 92개 시장의 B0·B1·ML·I1~I4 점수와 실제 진입.
+
+## 설명용 사례 산출물 (s6, 2026 결과를 본 뒤)
+- results.json `illustrative_cases`: note(설명용, s5 불변, I1~I4 229편 집계 없음), cases(tmdb_id별 role·basis(사전 고정 / 결과 후 선택), 메타데이터, 결정일, 진입 수, 상한, B0·B1·I1~I4 적중, 최종 백분위, 유사작 nnLG·nnLGT 상위 5편과 해외 진입 수, 방법별 상위 10곳·지역·적중, 진입 시장 목록).
+- `data/processed/s6_case_screen.parquet`: 229편 × B0·B1·I1~I4 적중, 진입 수, 최종 백분위(후보 검토용 개별 값). `s6_case_lists.json`: 작품별 방법별 상위 10곳. `s6_case_ranks.parquet`: 사례 6편 × 방법 × 시장 순위·진입.

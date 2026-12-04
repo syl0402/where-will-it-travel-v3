@@ -6635,5 +6635,3114 @@
     }
    ]
   }
+ },
+ "illustrative_cases": {
+  "note": "Illustrative only: chosen or shown after the frozen 2026 evaluation; not evidence of performance. No I1-I4 aggregate over the 229 titles is computed. s5 is unchanged.",
+  "cases": {
+   "286360": {
+    "role": "main",
+    "basis": "chosen after the 2026 results for clarity (illustrative case study)",
+    "tmdb_id": 286360,
+    "name": "Notes from the Last Row",
+    "original_name": "맨 끝줄 소년",
+    "lang": "ko",
+    "origin": "KR",
+    "genres": "Mystery|Drama",
+    "release": "2026-06-26",
+    "decision_date": "2026-04-01",
+    "poster": "/paRFCxAJRZOypfgnzYLo6KH5jjO.jpg",
+    "overseas_markets": 92,
+    "entries": 20,
+    "ceiling": 10,
+    "hits": {
+     "B0": 0,
+     "B1": 9,
+     "I1": 10,
+     "I2": 9,
+     "I3": 10,
+     "I4": 10
+    },
+    "final_model": "I3",
+    "final_percentile": 0.8318777292576419,
+    "similar": {
+     "nnLG": [
+      {
+       "tmdb_id": 209110,
+       "name": "The Price of Confession",
+       "lang": "ko",
+       "genres": "Mystery|Drama",
+       "release": "2025-12-05",
+       "overseas_entries": 38
+      },
+      {
+       "tmdb_id": 224819,
+       "name": "Dear Hongrang",
+       "lang": "ko",
+       "genres": "Drama|Mystery",
+       "release": "2025-05-16",
+       "overseas_entries": 39
+      },
+      {
+       "tmdb_id": 230777,
+       "name": "The Trunk",
+       "lang": "ko",
+       "genres": "Drama|Mystery",
+       "release": "2024-11-29",
+       "overseas_entries": 40
+      },
+      {
+       "tmdb_id": 131305,
+       "name": "Celebrity",
+       "lang": "ko",
+       "genres": "Drama|Mystery",
+       "release": "2023-06-30",
+       "overseas_entries": 51
+      },
+      {
+       "tmdb_id": 271885,
+       "name": "As You Stood By",
+       "lang": "ko",
+       "genres": "Crime|Drama|Mystery",
+       "release": "2025-11-07",
+       "overseas_entries": 70
+      }
+     ],
+     "nnLGT": [
+      {
+       "tmdb_id": 224819,
+       "name": "Dear Hongrang",
+       "lang": "ko",
+       "genres": "Drama|Mystery",
+       "release": "2025-05-16",
+       "overseas_entries": 39
+      },
+      {
+       "tmdb_id": 209110,
+       "name": "The Price of Confession",
+       "lang": "ko",
+       "genres": "Mystery|Drama",
+       "release": "2025-12-05",
+       "overseas_entries": 38
+      },
+      {
+       "tmdb_id": 156484,
+       "name": "The 8 Show",
+       "lang": "ko",
+       "genres": "Mystery|Comedy|Drama",
+       "release": "2024-05-17",
+       "overseas_entries": 67
+      },
+      {
+       "tmdb_id": 194797,
+       "name": "Doona!",
+       "lang": "ko",
+       "genres": "Drama",
+       "release": "2023-10-20",
+       "overseas_entries": 42
+      },
+      {
+       "tmdb_id": 219246,
+       "name": "When Life Gives You Tangerines",
+       "lang": "ko",
+       "genres": "Drama",
+       "release": "2025-03-07",
+       "overseas_entries": 42
+      }
+     ]
+    },
+    "top10": {
+     "B0": [
+      {
+       "rank": 1,
+       "market": "MT",
+       "region": "Europe",
+       "hit": 0
+      },
+      {
+       "rank": 2,
+       "market": "MQ",
+       "region": "LatAm",
+       "hit": 0
+      },
+      {
+       "rank": 3,
+       "market": "GP",
+       "region": "LatAm",
+       "hit": 0
+      },
+      {
+       "rank": 4,
+       "market": "NC",
+       "region": "Oceania",
+       "hit": 0
+      },
+      {
+       "rank": 5,
+       "market": "MU",
+       "region": "SSA",
+       "hit": 0
+      },
+      {
+       "rank": 6,
+       "market": "SK",
+       "region": "Europe",
+       "hit": 0
+      },
+      {
+       "rank": 7,
+       "market": "HU",
+       "region": "Europe",
+       "hit": 0
+      },
+      {
+       "rank": 8,
+       "market": "LU",
+       "region": "Europe",
+       "hit": 0
+      },
+      {
+       "rank": 9,
+       "market": "RE",
+       "region": "SSA",
+       "hit": 0
+      },
+      {
+       "rank": 10,
+       "market": "AE",
+       "region": "MENA",
+       "hit": 0
+      }
+     ],
+     "B1": [
+      {
+       "rank": 1,
+       "market": "SG",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 2,
+       "market": "HK",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 3,
+       "market": "ID",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 4,
+       "market": "MY",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 5,
+       "market": "TW",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 6,
+       "market": "PH",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 7,
+       "market": "TH",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 8,
+       "market": "VN",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 9,
+       "market": "QA",
+       "region": "MENA",
+       "hit": 1
+      },
+      {
+       "rank": 10,
+       "market": "AE",
+       "region": "MENA",
+       "hit": 0
+      }
+     ],
+     "I1": [
+      {
+       "rank": 1,
+       "market": "SG",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 2,
+       "market": "HK",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 3,
+       "market": "ID",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 4,
+       "market": "MY",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 5,
+       "market": "PH",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 6,
+       "market": "TH",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 7,
+       "market": "VN",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 8,
+       "market": "TW",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 9,
+       "market": "JP",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 10,
+       "market": "QA",
+       "region": "MENA",
+       "hit": 1
+      }
+     ],
+     "I2": [
+      {
+       "rank": 1,
+       "market": "SG",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 2,
+       "market": "HK",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 3,
+       "market": "ID",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 4,
+       "market": "MY",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 5,
+       "market": "TH",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 6,
+       "market": "PH",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 7,
+       "market": "VN",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 8,
+       "market": "TW",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 9,
+       "market": "QA",
+       "region": "MENA",
+       "hit": 1
+      },
+      {
+       "rank": 10,
+       "market": "SA",
+       "region": "MENA",
+       "hit": 0
+      }
+     ],
+     "I3": [
+      {
+       "rank": 1,
+       "market": "HK",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 2,
+       "market": "ID",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 3,
+       "market": "SG",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 4,
+       "market": "PH",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 5,
+       "market": "VN",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 6,
+       "market": "MY",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 7,
+       "market": "TH",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 8,
+       "market": "TW",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 9,
+       "market": "BD",
+       "region": "SAsia",
+       "hit": 1
+      },
+      {
+       "rank": 10,
+       "market": "JP",
+       "region": "EAsia",
+       "hit": 1
+      }
+     ],
+     "I4": [
+      {
+       "rank": 1,
+       "market": "SG",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 2,
+       "market": "HK",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 3,
+       "market": "ID",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 4,
+       "market": "MY",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 5,
+       "market": "TH",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 6,
+       "market": "PH",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 7,
+       "market": "VN",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 8,
+       "market": "TW",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 9,
+       "market": "QA",
+       "region": "MENA",
+       "hit": 1
+      },
+      {
+       "rank": 10,
+       "market": "JP",
+       "region": "EAsia",
+       "hit": 1
+      }
+     ]
+    },
+    "entered_markets": [
+     "BD",
+     "BO",
+     "HK",
+     "ID",
+     "IN",
+     "JO",
+     "JP",
+     "KW",
+     "LK",
+     "MA",
+     "MY",
+     "OM",
+     "PE",
+     "PH",
+     "PK",
+     "QA",
+     "SG",
+     "TH",
+     "TW",
+     "VN"
+    ]
+   },
+   "290720": {
+    "role": "support",
+    "basis": "pre-registered auxiliary case (s5 rule, 75% quantile)",
+    "tmdb_id": 290720,
+    "name": "The Final Problem",
+    "original_name": "El problema final",
+    "lang": "es",
+    "origin": "ES",
+    "genres": "Crime|Mystery",
+    "release": "2026-09-25",
+    "decision_date": "2026-07-01",
+    "poster": "/v7LQJ8GUvvvKhGRNp8F4hiRzwiI.jpg",
+    "overseas_markets": 92,
+    "entries": 41,
+    "ceiling": 10,
+    "hits": {
+     "B0": 5,
+     "B1": 7,
+     "I1": 10,
+     "I2": 10,
+     "I3": 10,
+     "I4": 10
+    },
+    "final_model": "I3",
+    "final_percentile": 0.8318777292576419,
+    "similar": {
+     "nnLG": [
+      {
+       "tmdb_id": 277752,
+       "name": "City of Shadows",
+       "lang": "es",
+       "genres": "Crime|Mystery",
+       "release": "2025-12-12",
+       "overseas_entries": 33
+      },
+      {
+       "tmdb_id": 215333,
+       "name": "The Snow Girl",
+       "lang": "es",
+       "genres": "Crime|Mystery",
+       "release": "2023-01-27",
+       "overseas_entries": 76
+      },
+      {
+       "tmdb_id": 283673,
+       "name": "That Night",
+       "lang": "es",
+       "genres": "Crime|Drama|Mystery",
+       "release": "2026-03-13",
+       "overseas_entries": 49
+      },
+      {
+       "tmdb_id": 283133,
+       "name": "Innate",
+       "lang": "es",
+       "genres": "Crime|Mystery|Drama",
+       "release": "2025-12-23",
+       "overseas_entries": 0
+      },
+      {
+       "tmdb_id": 274979,
+       "name": "The Crystal Cuckoo",
+       "lang": "es",
+       "genres": "Drama|Crime|Mystery",
+       "release": "2025-11-14",
+       "overseas_entries": 48
+      }
+     ],
+     "nnLGT": [
+      {
+       "tmdb_id": 277752,
+       "name": "City of Shadows",
+       "lang": "es",
+       "genres": "Crime|Mystery",
+       "release": "2025-12-12",
+       "overseas_entries": 33
+      },
+      {
+       "tmdb_id": 215333,
+       "name": "The Snow Girl",
+       "lang": "es",
+       "genres": "Crime|Mystery",
+       "release": "2023-01-27",
+       "overseas_entries": 76
+      },
+      {
+       "tmdb_id": 221291,
+       "name": "Muted",
+       "lang": "es",
+       "genres": "Drama|Mystery|Crime",
+       "release": "2023-05-19",
+       "overseas_entries": 80
+      },
+      {
+       "tmdb_id": 137899,
+       "name": "Where Is Marta?",
+       "lang": "es",
+       "genres": "Documentary|Crime|Mystery",
+       "release": "2021-11-05",
+       "overseas_entries": 2
+      },
+      {
+       "tmdb_id": 283133,
+       "name": "Innate",
+       "lang": "es",
+       "genres": "Crime|Mystery|Drama",
+       "release": "2025-12-23",
+       "overseas_entries": 0
+      }
+     ]
+    },
+    "top10": {
+     "B0": [
+      {
+       "rank": 1,
+       "market": "MT",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 2,
+       "market": "MQ",
+       "region": "LatAm",
+       "hit": 0
+      },
+      {
+       "rank": 3,
+       "market": "SK",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 4,
+       "market": "GP",
+       "region": "LatAm",
+       "hit": 0
+      },
+      {
+       "rank": 5,
+       "market": "MU",
+       "region": "SSA",
+       "hit": 0
+      },
+      {
+       "rank": 6,
+       "market": "HU",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 7,
+       "market": "NC",
+       "region": "Oceania",
+       "hit": 1
+      },
+      {
+       "rank": 8,
+       "market": "LU",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 9,
+       "market": "RE",
+       "region": "SSA",
+       "hit": 0
+      },
+      {
+       "rank": 10,
+       "market": "AE",
+       "region": "MENA",
+       "hit": 0
+      }
+     ],
+     "B1": [
+      {
+       "rank": 1,
+       "market": "UY",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 2,
+       "market": "VE",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 3,
+       "market": "PY",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 4,
+       "market": "PA",
+       "region": "LatAm",
+       "hit": 0
+      },
+      {
+       "rank": 5,
+       "market": "AR",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 6,
+       "market": "CR",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 7,
+       "market": "GT",
+       "region": "LatAm",
+       "hit": 0
+      },
+      {
+       "rank": 8,
+       "market": "SV",
+       "region": "LatAm",
+       "hit": 0
+      },
+      {
+       "rank": 9,
+       "market": "CL",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 10,
+       "market": "PT",
+       "region": "Europe",
+       "hit": 1
+      }
+     ],
+     "I1": [
+      {
+       "rank": 1,
+       "market": "UY",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 2,
+       "market": "PT",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 3,
+       "market": "RO",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 4,
+       "market": "MT",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 5,
+       "market": "GR",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 6,
+       "market": "LU",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 7,
+       "market": "HR",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 8,
+       "market": "CY",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 9,
+       "market": "BE",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 10,
+       "market": "RS",
+       "region": "Europe",
+       "hit": 1
+      }
+     ],
+     "I2": [
+      {
+       "rank": 1,
+       "market": "UY",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 2,
+       "market": "PT",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 3,
+       "market": "AR",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 4,
+       "market": "RO",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 5,
+       "market": "FR",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 6,
+       "market": "GR",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 7,
+       "market": "LU",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 8,
+       "market": "BE",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 9,
+       "market": "HR",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 10,
+       "market": "MT",
+       "region": "Europe",
+       "hit": 1
+      }
+     ],
+     "I3": [
+      {
+       "rank": 1,
+       "market": "UY",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 2,
+       "market": "FR",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 3,
+       "market": "AR",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 4,
+       "market": "GR",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 5,
+       "market": "PT",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 6,
+       "market": "LU",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 7,
+       "market": "MT",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 8,
+       "market": "RS",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 9,
+       "market": "SK",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 10,
+       "market": "IT",
+       "region": "Europe",
+       "hit": 1
+      }
+     ],
+     "I4": [
+      {
+       "rank": 1,
+       "market": "UY",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 2,
+       "market": "PT",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 3,
+       "market": "HR",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 4,
+       "market": "RO",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 5,
+       "market": "GR",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 6,
+       "market": "MT",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 7,
+       "market": "RS",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 8,
+       "market": "AR",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 9,
+       "market": "IT",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 10,
+       "market": "FR",
+       "region": "Europe",
+       "hit": 1
+      }
+     ]
+    },
+    "entered_markets": [
+     "AR",
+     "AT",
+     "BD",
+     "BE",
+     "BG",
+     "CH",
+     "CL",
+     "CR",
+     "CY",
+     "CZ",
+     "DE",
+     "EE",
+     "EG",
+     "FI",
+     "FR",
+     "GR",
+     "HR",
+     "HU",
+     "IN",
+     "IS",
+     "IT",
+     "JO",
+     "LB",
+     "LT",
+     "LU",
+     "LV",
+     "MA",
+     "MT",
+     "NC",
+     "PK",
+     "PL",
+     "PT",
+     "PY",
+     "RO",
+     "RS",
+     "SI",
+     "SK",
+     "TR",
+     "UA",
+     "UY",
+     "VE"
+    ]
+   },
+   "313995": {
+    "role": "support",
+    "basis": "chosen after the 2026 results for clarity (illustrative case study)",
+    "tmdb_id": 313995,
+    "name": "Single's Inferno Reunion",
+    "original_name": "솔로지옥 리유니언",
+    "lang": "ko",
+    "origin": "KR",
+    "genres": "Reality",
+    "release": "2026-02-14",
+    "decision_date": "2026-01-01",
+    "poster": "/xgM5WOEzr0Y7MUK0EnuozBw3CKZ.jpg",
+    "overseas_markets": 92,
+    "entries": 9,
+    "ceiling": 9,
+    "hits": {
+     "B0": 0,
+     "B1": 7,
+     "I1": 8,
+     "I2": 8,
+     "I3": 8,
+     "I4": 8
+    },
+    "final_model": "I3",
+    "final_percentile": 0.5786026200873362,
+    "similar": {
+     "nnLG": [
+      {
+       "tmdb_id": 293613,
+       "name": "Physical: Asia",
+       "lang": "ko",
+       "genres": "Reality",
+       "release": "2025-10-28",
+       "overseas_entries": 43
+      },
+      {
+       "tmdb_id": 297304,
+       "name": "Closet Battle",
+       "lang": "ko",
+       "genres": "Reality",
+       "release": "2025-08-04",
+       "overseas_entries": 0
+      },
+      {
+       "tmdb_id": 288912,
+       "name": "Better Late Than Single",
+       "lang": "ko",
+       "genres": "Reality",
+       "release": "2025-07-08",
+       "overseas_entries": 4
+      },
+      {
+       "tmdb_id": 256355,
+       "name": "Kian's Bizarre B&B",
+       "lang": "ko",
+       "genres": "Reality",
+       "release": "2025-04-08",
+       "overseas_entries": 5
+      },
+      {
+       "tmdb_id": 283650,
+       "name": "The Blank Menu for You",
+       "lang": "ko",
+       "genres": "Reality",
+       "release": "2025-02-22",
+       "overseas_entries": 0
+      }
+     ],
+     "nnLGT": [
+      {
+       "tmdb_id": 210905,
+       "name": "Physical: 100",
+       "lang": "ko",
+       "genres": "Reality",
+       "release": "2023-01-24",
+       "overseas_entries": 81
+      },
+      {
+       "tmdb_id": 256355,
+       "name": "Kian's Bizarre B&B",
+       "lang": "ko",
+       "genres": "Reality",
+       "release": "2025-04-08",
+       "overseas_entries": 5
+      },
+      {
+       "tmdb_id": 218475,
+       "name": "Nineteen to Twenty",
+       "lang": "ko",
+       "genres": "Reality",
+       "release": "2023-07-11",
+       "overseas_entries": 1
+      },
+      {
+       "tmdb_id": 288912,
+       "name": "Better Late Than Single",
+       "lang": "ko",
+       "genres": "Reality",
+       "release": "2025-07-08",
+       "overseas_entries": 4
+      },
+      {
+       "tmdb_id": 226907,
+       "name": "Siren: Survive the Island",
+       "lang": "ko",
+       "genres": "Reality",
+       "release": "2023-05-30",
+       "overseas_entries": 1
+      }
+     ]
+    },
+    "top10": {
+     "B0": [
+      {
+       "rank": 1,
+       "market": "MT",
+       "region": "Europe",
+       "hit": 0
+      },
+      {
+       "rank": 2,
+       "market": "MQ",
+       "region": "LatAm",
+       "hit": 0
+      },
+      {
+       "rank": 3,
+       "market": "SK",
+       "region": "Europe",
+       "hit": 0
+      },
+      {
+       "rank": 4,
+       "market": "MU",
+       "region": "SSA",
+       "hit": 0
+      },
+      {
+       "rank": 5,
+       "market": "NC",
+       "region": "Oceania",
+       "hit": 0
+      },
+      {
+       "rank": 6,
+       "market": "GP",
+       "region": "LatAm",
+       "hit": 0
+      },
+      {
+       "rank": 7,
+       "market": "AE",
+       "region": "MENA",
+       "hit": 0
+      },
+      {
+       "rank": 8,
+       "market": "HU",
+       "region": "Europe",
+       "hit": 0
+      },
+      {
+       "rank": 9,
+       "market": "LU",
+       "region": "Europe",
+       "hit": 0
+      },
+      {
+       "rank": 10,
+       "market": "RE",
+       "region": "SSA",
+       "hit": 0
+      }
+     ],
+     "B1": [
+      {
+       "rank": 1,
+       "market": "SG",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 2,
+       "market": "HK",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 3,
+       "market": "ID",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 4,
+       "market": "MY",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 5,
+       "market": "TW",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 6,
+       "market": "PH",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 7,
+       "market": "TH",
+       "region": "EAsia",
+       "hit": 0
+      },
+      {
+       "rank": 8,
+       "market": "VN",
+       "region": "EAsia",
+       "hit": 0
+      },
+      {
+       "rank": 9,
+       "market": "QA",
+       "region": "MENA",
+       "hit": 1
+      },
+      {
+       "rank": 10,
+       "market": "AE",
+       "region": "MENA",
+       "hit": 0
+      }
+     ],
+     "I1": [
+      {
+       "rank": 1,
+       "market": "SG",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 2,
+       "market": "HK",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 3,
+       "market": "ID",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 4,
+       "market": "MY",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 5,
+       "market": "PH",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 6,
+       "market": "TH",
+       "region": "EAsia",
+       "hit": 0
+      },
+      {
+       "rank": 7,
+       "market": "VN",
+       "region": "EAsia",
+       "hit": 0
+      },
+      {
+       "rank": 8,
+       "market": "TW",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 9,
+       "market": "JP",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 10,
+       "market": "QA",
+       "region": "MENA",
+       "hit": 1
+      }
+     ],
+     "I2": [
+      {
+       "rank": 1,
+       "market": "HK",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 2,
+       "market": "SG",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 3,
+       "market": "ID",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 4,
+       "market": "TW",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 5,
+       "market": "MY",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 6,
+       "market": "TH",
+       "region": "EAsia",
+       "hit": 0
+      },
+      {
+       "rank": 7,
+       "market": "PH",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 8,
+       "market": "VN",
+       "region": "EAsia",
+       "hit": 0
+      },
+      {
+       "rank": 9,
+       "market": "JP",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 10,
+       "market": "QA",
+       "region": "MENA",
+       "hit": 1
+      }
+     ],
+     "I3": [
+      {
+       "rank": 1,
+       "market": "HK",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 2,
+       "market": "SG",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 3,
+       "market": "ID",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 4,
+       "market": "TW",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 5,
+       "market": "MY",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 6,
+       "market": "PH",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 7,
+       "market": "TH",
+       "region": "EAsia",
+       "hit": 0
+      },
+      {
+       "rank": 8,
+       "market": "VN",
+       "region": "EAsia",
+       "hit": 0
+      },
+      {
+       "rank": 9,
+       "market": "JP",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 10,
+       "market": "QA",
+       "region": "MENA",
+       "hit": 1
+      }
+     ],
+     "I4": [
+      {
+       "rank": 1,
+       "market": "HK",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 2,
+       "market": "SG",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 3,
+       "market": "TW",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 4,
+       "market": "MY",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 5,
+       "market": "ID",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 6,
+       "market": "PH",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 7,
+       "market": "VN",
+       "region": "EAsia",
+       "hit": 0
+      },
+      {
+       "rank": 8,
+       "market": "TH",
+       "region": "EAsia",
+       "hit": 0
+      },
+      {
+       "rank": 9,
+       "market": "JP",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 10,
+       "market": "QA",
+       "region": "MENA",
+       "hit": 1
+      }
+     ]
+    },
+    "entered_markets": [
+     "HK",
+     "ID",
+     "JP",
+     "MV",
+     "MY",
+     "PH",
+     "QA",
+     "SG",
+     "TW"
+    ]
+   },
+   "315595": {
+    "role": "counterexample",
+    "basis": "pre-registered auxiliary case (s5 rule, 25% quantile)",
+    "tmdb_id": 315595,
+    "name": "Made with Love",
+    "original_name": "Luka, Makan, Cinta",
+    "lang": "id",
+    "origin": "ID",
+    "genres": "Drama|Comedy",
+    "release": "2026-04-15",
+    "decision_date": "2026-04-01",
+    "poster": "/xy77pRm1zBH4uyFN5iyB0uj3eQ.jpg",
+    "overseas_markets": 92,
+    "entries": 29,
+    "ceiling": 10,
+    "hits": {
+     "B0": 6,
+     "B1": 6,
+     "I1": 5,
+     "I2": 5,
+     "I3": 3,
+     "I4": 5
+    },
+    "final_model": "I3",
+    "final_percentile": 0.39956331877729256,
+    "similar": {
+     "nnLG": [
+      {
+       "tmdb_id": 286162,
+       "name": "Ratu Ratu Queens: The Series",
+       "lang": "id",
+       "genres": "Drama|Comedy",
+       "release": "2025-09-12",
+       "overseas_entries": 1
+      },
+      {
+       "tmdb_id": 210461,
+       "name": "Ex-Addicts Club",
+       "lang": "id",
+       "genres": "Comedy|Drama",
+       "release": "2023-04-20",
+       "overseas_entries": 0
+      },
+      {
+       "tmdb_id": 300396,
+       "name": "Ejakulasi Dini",
+       "lang": "id",
+       "genres": "Comedy|Family|Drama",
+       "release": "2025-07-04",
+       "overseas_entries": 0
+      },
+      {
+       "tmdb_id": 285631,
+       "name": "Losmen Bu Broto: The Series",
+       "lang": "id",
+       "genres": "Drama",
+       "release": "2025-05-29",
+       "overseas_entries": 0
+      },
+      {
+       "tmdb_id": 232988,
+       "name": "Comedy Chaos",
+       "lang": "id",
+       "genres": "Comedy",
+       "release": "2024-02-16",
+       "overseas_entries": 0
+      }
+     ],
+     "nnLGT": [
+      {
+       "tmdb_id": 300396,
+       "name": "Ejakulasi Dini",
+       "lang": "id",
+       "genres": "Comedy|Family|Drama",
+       "release": "2025-07-04",
+       "overseas_entries": 0
+      },
+      {
+       "tmdb_id": 285631,
+       "name": "Losmen Bu Broto: The Series",
+       "lang": "id",
+       "genres": "Drama",
+       "release": "2025-05-29",
+       "overseas_entries": 0
+      },
+      {
+       "tmdb_id": 286162,
+       "name": "Ratu Ratu Queens: The Series",
+       "lang": "id",
+       "genres": "Drama|Comedy",
+       "release": "2025-09-12",
+       "overseas_entries": 1
+      },
+      {
+       "tmdb_id": 232988,
+       "name": "Comedy Chaos",
+       "lang": "id",
+       "genres": "Comedy",
+       "release": "2024-02-16",
+       "overseas_entries": 0
+      },
+      {
+       "tmdb_id": 210461,
+       "name": "Ex-Addicts Club",
+       "lang": "id",
+       "genres": "Comedy|Drama",
+       "release": "2023-04-20",
+       "overseas_entries": 0
+      }
+     ]
+    },
+    "top10": {
+     "B0": [
+      {
+       "rank": 1,
+       "market": "MT",
+       "region": "Europe",
+       "hit": 0
+      },
+      {
+       "rank": 2,
+       "market": "MQ",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 3,
+       "market": "GP",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 4,
+       "market": "NC",
+       "region": "Oceania",
+       "hit": 1
+      },
+      {
+       "rank": 5,
+       "market": "MU",
+       "region": "SSA",
+       "hit": 1
+      },
+      {
+       "rank": 6,
+       "market": "SK",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 7,
+       "market": "HU",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 8,
+       "market": "LU",
+       "region": "Europe",
+       "hit": 0
+      },
+      {
+       "rank": 9,
+       "market": "RE",
+       "region": "SSA",
+       "hit": 0
+      },
+      {
+       "rank": 10,
+       "market": "AE",
+       "region": "MENA",
+       "hit": 0
+      }
+     ],
+     "B1": [
+      {
+       "rank": 1,
+       "market": "MY",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 2,
+       "market": "MQ",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 3,
+       "market": "GP",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 4,
+       "market": "NC",
+       "region": "Oceania",
+       "hit": 1
+      },
+      {
+       "rank": 5,
+       "market": "MU",
+       "region": "SSA",
+       "hit": 1
+      },
+      {
+       "rank": 6,
+       "market": "RE",
+       "region": "SSA",
+       "hit": 0
+      },
+      {
+       "rank": 7,
+       "market": "KE",
+       "region": "SSA",
+       "hit": 0
+      },
+      {
+       "rank": 8,
+       "market": "QA",
+       "region": "MENA",
+       "hit": 0
+      },
+      {
+       "rank": 9,
+       "market": "RO",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 10,
+       "market": "FR",
+       "region": "Europe",
+       "hit": 0
+      }
+     ],
+     "I1": [
+      {
+       "rank": 1,
+       "market": "MY",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 2,
+       "market": "SG",
+       "region": "EAsia",
+       "hit": 0
+      },
+      {
+       "rank": 3,
+       "market": "HK",
+       "region": "EAsia",
+       "hit": 0
+      },
+      {
+       "rank": 4,
+       "market": "PH",
+       "region": "EAsia",
+       "hit": 0
+      },
+      {
+       "rank": 5,
+       "market": "VN",
+       "region": "EAsia",
+       "hit": 0
+      },
+      {
+       "rank": 6,
+       "market": "MQ",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 7,
+       "market": "GP",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 8,
+       "market": "NC",
+       "region": "Oceania",
+       "hit": 1
+      },
+      {
+       "rank": 9,
+       "market": "MU",
+       "region": "SSA",
+       "hit": 1
+      },
+      {
+       "rank": 10,
+       "market": "RE",
+       "region": "SSA",
+       "hit": 0
+      }
+     ],
+     "I2": [
+      {
+       "rank": 1,
+       "market": "MY",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 2,
+       "market": "VN",
+       "region": "EAsia",
+       "hit": 0
+      },
+      {
+       "rank": 3,
+       "market": "PH",
+       "region": "EAsia",
+       "hit": 0
+      },
+      {
+       "rank": 4,
+       "market": "SG",
+       "region": "EAsia",
+       "hit": 0
+      },
+      {
+       "rank": 5,
+       "market": "HK",
+       "region": "EAsia",
+       "hit": 0
+      },
+      {
+       "rank": 6,
+       "market": "RE",
+       "region": "SSA",
+       "hit": 0
+      },
+      {
+       "rank": 7,
+       "market": "MU",
+       "region": "SSA",
+       "hit": 1
+      },
+      {
+       "rank": 8,
+       "market": "GP",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 9,
+       "market": "MQ",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 10,
+       "market": "RO",
+       "region": "Europe",
+       "hit": 1
+      }
+     ],
+     "I3": [
+      {
+       "rank": 1,
+       "market": "MY",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 2,
+       "market": "SG",
+       "region": "EAsia",
+       "hit": 0
+      },
+      {
+       "rank": 3,
+       "market": "VN",
+       "region": "EAsia",
+       "hit": 0
+      },
+      {
+       "rank": 4,
+       "market": "PH",
+       "region": "EAsia",
+       "hit": 0
+      },
+      {
+       "rank": 5,
+       "market": "HK",
+       "region": "EAsia",
+       "hit": 0
+      },
+      {
+       "rank": 6,
+       "market": "MU",
+       "region": "SSA",
+       "hit": 1
+      },
+      {
+       "rank": 7,
+       "market": "VE",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 8,
+       "market": "QA",
+       "region": "MENA",
+       "hit": 0
+      },
+      {
+       "rank": 9,
+       "market": "TH",
+       "region": "EAsia",
+       "hit": 0
+      },
+      {
+       "rank": 10,
+       "market": "RE",
+       "region": "SSA",
+       "hit": 0
+      }
+     ],
+     "I4": [
+      {
+       "rank": 1,
+       "market": "MY",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 2,
+       "market": "MU",
+       "region": "SSA",
+       "hit": 1
+      },
+      {
+       "rank": 3,
+       "market": "RO",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 4,
+       "market": "CR",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 5,
+       "market": "RE",
+       "region": "SSA",
+       "hit": 0
+      },
+      {
+       "rank": 6,
+       "market": "PH",
+       "region": "EAsia",
+       "hit": 0
+      },
+      {
+       "rank": 7,
+       "market": "HK",
+       "region": "EAsia",
+       "hit": 0
+      },
+      {
+       "rank": 8,
+       "market": "SG",
+       "region": "EAsia",
+       "hit": 0
+      },
+      {
+       "rank": 9,
+       "market": "VE",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 10,
+       "market": "KE",
+       "region": "SSA",
+       "hit": 0
+      }
+     ]
+    },
+    "entered_markets": [
+     "AR",
+     "BO",
+     "BR",
+     "CL",
+     "CO",
+     "CR",
+     "CZ",
+     "DO",
+     "EC",
+     "GP",
+     "GT",
+     "HN",
+     "HU",
+     "IL",
+     "MQ",
+     "MU",
+     "MX",
+     "MY",
+     "NC",
+     "PA",
+     "PE",
+     "PL",
+     "PY",
+     "RO",
+     "SK",
+     "SV",
+     "TT",
+     "UY",
+     "VE"
+    ]
+   },
+   "332282": {
+    "role": "kept",
+    "basis": "pre-registered auxiliary case (s5 rule, 50% quantile); kept, not shown",
+    "tmdb_id": 332282,
+    "name": "Physical 100: Mexico",
+    "original_name": "Habilidad física: 100-México",
+    "lang": "es",
+    "origin": "MX",
+    "genres": "Reality",
+    "release": "2026-09-16",
+    "decision_date": "2026-07-01",
+    "poster": "/vPsjiq0O8PCX9vdMCmXbbvVQmlC.jpg",
+    "overseas_markets": 92,
+    "entries": 13,
+    "ceiling": 10,
+    "hits": {
+     "B0": 1,
+     "B1": 5,
+     "I1": 7,
+     "I2": 7,
+     "I3": 6,
+     "I4": 6
+    },
+    "final_model": "I3",
+    "final_percentile": 0.5,
+    "similar": {
+     "nnLG": [
+      {
+       "tmdb_id": 253028,
+       "name": "Love Is Blind: Mexico",
+       "lang": "es",
+       "genres": "Reality",
+       "release": "2024-08-01",
+       "overseas_entries": 3
+      },
+      {
+       "tmdb_id": 229736,
+       "name": "Sugar Rush: The Baking Point",
+       "lang": "es",
+       "genres": "Reality",
+       "release": "2023-07-12",
+       "overseas_entries": 7
+      },
+      {
+       "tmdb_id": 221744,
+       "name": "The Law of the Jungle",
+       "lang": "es",
+       "genres": "Reality",
+       "release": "2023-03-15",
+       "overseas_entries": 0
+      },
+      {
+       "tmdb_id": 215091,
+       "name": "Piñata Masters!",
+       "lang": "es",
+       "genres": "Reality",
+       "release": "2022-12-23",
+       "overseas_entries": 0
+      },
+      {
+       "tmdb_id": 211664,
+       "name": "Siempre Reinas",
+       "lang": "es",
+       "genres": "Reality",
+       "release": "2022-10-02",
+       "overseas_entries": 0
+      }
+     ],
+     "nnLGT": [
+      {
+       "tmdb_id": 211664,
+       "name": "Siempre Reinas",
+       "lang": "es",
+       "genres": "Reality",
+       "release": "2022-10-02",
+       "overseas_entries": 0
+      },
+      {
+       "tmdb_id": 207941,
+       "name": "Iron Chef: Mexico",
+       "lang": "es",
+       "genres": "Reality",
+       "release": "2022-09-21",
+       "overseas_entries": 0
+      },
+      {
+       "tmdb_id": 215091,
+       "name": "Piñata Masters!",
+       "lang": "es",
+       "genres": "Reality",
+       "release": "2022-12-23",
+       "overseas_entries": 0
+      },
+      {
+       "tmdb_id": 253028,
+       "name": "Love Is Blind: Mexico",
+       "lang": "es",
+       "genres": "Reality",
+       "release": "2024-08-01",
+       "overseas_entries": 3
+      },
+      {
+       "tmdb_id": 229736,
+       "name": "Sugar Rush: The Baking Point",
+       "lang": "es",
+       "genres": "Reality",
+       "release": "2023-07-12",
+       "overseas_entries": 7
+      }
+     ]
+    },
+    "top10": {
+     "B0": [
+      {
+       "rank": 1,
+       "market": "MT",
+       "region": "Europe",
+       "hit": 0
+      },
+      {
+       "rank": 2,
+       "market": "MQ",
+       "region": "LatAm",
+       "hit": 0
+      },
+      {
+       "rank": 3,
+       "market": "SK",
+       "region": "Europe",
+       "hit": 0
+      },
+      {
+       "rank": 4,
+       "market": "GP",
+       "region": "LatAm",
+       "hit": 0
+      },
+      {
+       "rank": 5,
+       "market": "MU",
+       "region": "SSA",
+       "hit": 1
+      },
+      {
+       "rank": 6,
+       "market": "HU",
+       "region": "Europe",
+       "hit": 0
+      },
+      {
+       "rank": 7,
+       "market": "NC",
+       "region": "Oceania",
+       "hit": 0
+      },
+      {
+       "rank": 8,
+       "market": "LU",
+       "region": "Europe",
+       "hit": 0
+      },
+      {
+       "rank": 9,
+       "market": "RE",
+       "region": "SSA",
+       "hit": 0
+      },
+      {
+       "rank": 10,
+       "market": "AE",
+       "region": "MENA",
+       "hit": 0
+      }
+     ],
+     "B1": [
+      {
+       "rank": 1,
+       "market": "UY",
+       "region": "LatAm",
+       "hit": 0
+      },
+      {
+       "rank": 2,
+       "market": "VE",
+       "region": "LatAm",
+       "hit": 0
+      },
+      {
+       "rank": 3,
+       "market": "PY",
+       "region": "LatAm",
+       "hit": 0
+      },
+      {
+       "rank": 4,
+       "market": "PA",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 5,
+       "market": "AR",
+       "region": "LatAm",
+       "hit": 0
+      },
+      {
+       "rank": 6,
+       "market": "CR",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 7,
+       "market": "GT",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 8,
+       "market": "SV",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 9,
+       "market": "CL",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 10,
+       "market": "PT",
+       "region": "Europe",
+       "hit": 0
+      }
+     ],
+     "I1": [
+      {
+       "rank": 1,
+       "market": "VE",
+       "region": "LatAm",
+       "hit": 0
+      },
+      {
+       "rank": 2,
+       "market": "PA",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 3,
+       "market": "UY",
+       "region": "LatAm",
+       "hit": 0
+      },
+      {
+       "rank": 4,
+       "market": "PY",
+       "region": "LatAm",
+       "hit": 0
+      },
+      {
+       "rank": 5,
+       "market": "GT",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 6,
+       "market": "CR",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 7,
+       "market": "SV",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 8,
+       "market": "EC",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 9,
+       "market": "HN",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 10,
+       "market": "CO",
+       "region": "LatAm",
+       "hit": 1
+      }
+     ],
+     "I2": [
+      {
+       "rank": 1,
+       "market": "GT",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 2,
+       "market": "EC",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 3,
+       "market": "CR",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 4,
+       "market": "SV",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 5,
+       "market": "VE",
+       "region": "LatAm",
+       "hit": 0
+      },
+      {
+       "rank": 6,
+       "market": "PA",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 7,
+       "market": "PY",
+       "region": "LatAm",
+       "hit": 0
+      },
+      {
+       "rank": 8,
+       "market": "HN",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 9,
+       "market": "NI",
+       "region": "LatAm",
+       "hit": 0
+      },
+      {
+       "rank": 10,
+       "market": "CO",
+       "region": "LatAm",
+       "hit": 1
+      }
+     ],
+     "I3": [
+      {
+       "rank": 1,
+       "market": "CR",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 2,
+       "market": "PY",
+       "region": "LatAm",
+       "hit": 0
+      },
+      {
+       "rank": 3,
+       "market": "GT",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 4,
+       "market": "EC",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 5,
+       "market": "SV",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 6,
+       "market": "VE",
+       "region": "LatAm",
+       "hit": 0
+      },
+      {
+       "rank": 7,
+       "market": "PA",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 8,
+       "market": "HN",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 9,
+       "market": "UY",
+       "region": "LatAm",
+       "hit": 0
+      },
+      {
+       "rank": 10,
+       "market": "NI",
+       "region": "LatAm",
+       "hit": 0
+      }
+     ],
+     "I4": [
+      {
+       "rank": 1,
+       "market": "CR",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 2,
+       "market": "PY",
+       "region": "LatAm",
+       "hit": 0
+      },
+      {
+       "rank": 3,
+       "market": "GT",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 4,
+       "market": "EC",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 5,
+       "market": "SV",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 6,
+       "market": "VE",
+       "region": "LatAm",
+       "hit": 0
+      },
+      {
+       "rank": 7,
+       "market": "PA",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 8,
+       "market": "UY",
+       "region": "LatAm",
+       "hit": 0
+      },
+      {
+       "rank": 9,
+       "market": "HN",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 10,
+       "market": "NI",
+       "region": "LatAm",
+       "hit": 0
+      }
+     ]
+    },
+    "entered_markets": [
+     "BO",
+     "CL",
+     "CO",
+     "CR",
+     "EC",
+     "GT",
+     "HN",
+     "KW",
+     "LT",
+     "MU",
+     "PA",
+     "SG",
+     "SV"
+    ]
+   },
+   "273977": {
+    "role": "kept",
+    "basis": "pre-registered lead case (plan 10); kept, figures in s5",
+    "tmdb_id": 273977,
+    "name": "The Art of Sarah",
+    "original_name": "레이디 두아",
+    "lang": "ko",
+    "origin": "KR",
+    "genres": "Crime|Mystery|Drama",
+    "release": "2026-02-13",
+    "decision_date": "2026-01-01",
+    "poster": "/8hZqZB4DAC1Ebzbk80zc0H80SNa.jpg",
+    "overseas_markets": 92,
+    "entries": 64,
+    "ceiling": 10,
+    "hits": {
+     "B0": 9,
+     "B1": 10,
+     "I1": 10,
+     "I2": 10,
+     "I3": 10,
+     "I4": 10
+    },
+    "final_model": "I3",
+    "final_percentile": 0.8318777292576419,
+    "similar": {
+     "nnLG": [
+      {
+       "tmdb_id": 219652,
+       "name": "The Frog",
+       "lang": "ko",
+       "genres": "Mystery|Crime|Drama",
+       "release": "2024-08-23",
+       "overseas_entries": 38
+      },
+      {
+       "tmdb_id": 212553,
+       "name": "The Bequeathed",
+       "lang": "ko",
+       "genres": "Drama|Mystery|Crime",
+       "release": "2024-01-19",
+       "overseas_entries": 28
+      },
+      {
+       "tmdb_id": 112837,
+       "name": "Somebody",
+       "lang": "ko",
+       "genres": "Drama|Crime|Mystery",
+       "release": "2022-11-18",
+       "overseas_entries": 10
+      },
+      {
+       "tmdb_id": 110356,
+       "name": "My Name",
+       "lang": "ko",
+       "genres": "Crime|Drama|Mystery",
+       "release": "2021-10-15",
+       "overseas_entries": 90
+      },
+      {
+       "tmdb_id": 202783,
+       "name": "A Killer Paradox",
+       "lang": "ko",
+       "genres": "Crime|Comedy|Mystery|Drama",
+       "release": "2024-02-09",
+       "overseas_entries": 43
+      }
+     ],
+     "nnLGT": [
+      {
+       "tmdb_id": 212553,
+       "name": "The Bequeathed",
+       "lang": "ko",
+       "genres": "Drama|Mystery|Crime",
+       "release": "2024-01-19",
+       "overseas_entries": 28
+      },
+      {
+       "tmdb_id": 110356,
+       "name": "My Name",
+       "lang": "ko",
+       "genres": "Crime|Drama|Mystery",
+       "release": "2021-10-15",
+       "overseas_entries": 90
+      },
+      {
+       "tmdb_id": 112837,
+       "name": "Somebody",
+       "lang": "ko",
+       "genres": "Drama|Crime|Mystery",
+       "release": "2022-11-18",
+       "overseas_entries": 10
+      },
+      {
+       "tmdb_id": 219652,
+       "name": "The Frog",
+       "lang": "ko",
+       "genres": "Mystery|Crime|Drama",
+       "release": "2024-08-23",
+       "overseas_entries": 38
+      },
+      {
+       "tmdb_id": 202783,
+       "name": "A Killer Paradox",
+       "lang": "ko",
+       "genres": "Crime|Comedy|Mystery|Drama",
+       "release": "2024-02-09",
+       "overseas_entries": 43
+      }
+     ]
+    },
+    "top10": {
+     "B0": [
+      {
+       "rank": 1,
+       "market": "MT",
+       "region": "Europe",
+       "hit": 0
+      },
+      {
+       "rank": 2,
+       "market": "MQ",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 3,
+       "market": "SK",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 4,
+       "market": "MU",
+       "region": "SSA",
+       "hit": 1
+      },
+      {
+       "rank": 5,
+       "market": "NC",
+       "region": "Oceania",
+       "hit": 1
+      },
+      {
+       "rank": 6,
+       "market": "GP",
+       "region": "LatAm",
+       "hit": 1
+      },
+      {
+       "rank": 7,
+       "market": "AE",
+       "region": "MENA",
+       "hit": 1
+      },
+      {
+       "rank": 8,
+       "market": "HU",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 9,
+       "market": "LU",
+       "region": "Europe",
+       "hit": 1
+      },
+      {
+       "rank": 10,
+       "market": "RE",
+       "region": "SSA",
+       "hit": 1
+      }
+     ],
+     "B1": [
+      {
+       "rank": 1,
+       "market": "SG",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 2,
+       "market": "HK",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 3,
+       "market": "ID",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 4,
+       "market": "MY",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 5,
+       "market": "TW",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 6,
+       "market": "PH",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 7,
+       "market": "TH",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 8,
+       "market": "VN",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 9,
+       "market": "QA",
+       "region": "MENA",
+       "hit": 1
+      },
+      {
+       "rank": 10,
+       "market": "AE",
+       "region": "MENA",
+       "hit": 1
+      }
+     ],
+     "I1": [
+      {
+       "rank": 1,
+       "market": "SG",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 2,
+       "market": "HK",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 3,
+       "market": "ID",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 4,
+       "market": "MY",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 5,
+       "market": "PH",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 6,
+       "market": "TH",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 7,
+       "market": "VN",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 8,
+       "market": "TW",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 9,
+       "market": "JP",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 10,
+       "market": "QA",
+       "region": "MENA",
+       "hit": 1
+      }
+     ],
+     "I2": [
+      {
+       "rank": 1,
+       "market": "SG",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 2,
+       "market": "HK",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 3,
+       "market": "ID",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 4,
+       "market": "MY",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 5,
+       "market": "TH",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 6,
+       "market": "PH",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 7,
+       "market": "VN",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 8,
+       "market": "QA",
+       "region": "MENA",
+       "hit": 1
+      },
+      {
+       "rank": 9,
+       "market": "TW",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 10,
+       "market": "KW",
+       "region": "MENA",
+       "hit": 1
+      }
+     ],
+     "I3": [
+      {
+       "rank": 1,
+       "market": "SG",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 2,
+       "market": "HK",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 3,
+       "market": "ID",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 4,
+       "market": "MY",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 5,
+       "market": "TH",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 6,
+       "market": "PH",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 7,
+       "market": "VN",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 8,
+       "market": "TW",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 9,
+       "market": "QA",
+       "region": "MENA",
+       "hit": 1
+      },
+      {
+       "rank": 10,
+       "market": "SA",
+       "region": "MENA",
+       "hit": 1
+      }
+     ],
+     "I4": [
+      {
+       "rank": 1,
+       "market": "HK",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 2,
+       "market": "SG",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 3,
+       "market": "ID",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 4,
+       "market": "MY",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 5,
+       "market": "TH",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 6,
+       "market": "PH",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 7,
+       "market": "VN",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 8,
+       "market": "TW",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 9,
+       "market": "JP",
+       "region": "EAsia",
+       "hit": 1
+      },
+      {
+       "rank": 10,
+       "market": "QA",
+       "region": "MENA",
+       "hit": 1
+      }
+     ]
+    },
+    "entered_markets": [
+     "AE",
+     "AU",
+     "BD",
+     "BG",
+     "BH",
+     "BO",
+     "BR",
+     "CH",
+     "CL",
+     "CO",
+     "CR",
+     "CY",
+     "CZ",
+     "DO",
+     "EC",
+     "EG",
+     "FR",
+     "GP",
+     "GR",
+     "GT",
+     "HK",
+     "HN",
+     "HU",
+     "ID",
+     "IN",
+     "IT",
+     "JO",
+     "JP",
+     "KE",
+     "KW",
+     "LB",
+     "LK",
+     "LU",
+     "MA",
+     "MQ",
+     "MU",
+     "MV",
+     "MX",
+     "MY",
+     "NC",
+     "NG",
+     "NI",
+     "NZ",
+     "OM",
+     "PA",
+     "PE",
+     "PH",
+     "PK",
+     "PL",
+     "PT",
+     "PY",
+     "QA",
+     "RE",
+     "RO",
+     "SA",
+     "SG",
+     "SK",
+     "SV",
+     "TH",
+     "TR",
+     "TW",
+     "VE",
+     "VN",
+     "ZA"
+    ]
+   }
+  }
  }
 }

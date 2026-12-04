@@ -113,6 +113,21 @@ def load_holdout(token, T26, dry=False):
         rng = np.random.default_rng(123)
         return (rng.random((len(T26), len(C))) < 0.2).astype(float), pd.Series(rng.choice(["Yes", "No", "NA"], len(T26)), index=T26.tmdb_id)
     assert "s5" not in J, "the 2026 holdout has already been evaluated: rerun refused"
+    return _read_holdout(T26, C)
+
+
+CASE_TOKEN = "s6_cases: illustrative per-title predictions after the frozen evaluation"
+
+
+def load_holdout_cases(token, T26):
+    """Illustrative case screening only (decision_log 2026-12-04): re-reads the 2026 outcomes AFTER the one evaluation is saved.
+    Nothing read here may change results.json['s5'], the model or the design; callers must check they reproduce s5 exactly."""
+    J = json.loads(RESULTS.read_text(encoding="utf-8"))
+    assert token == CASE_TOKEN and "s5" in J, "only after the frozen 2026 evaluation"
+    return _read_holdout(T26, markets())
+
+
+def _read_holdout(T26, C):
     E = pd.read_parquet(HOLD / "entries_2026.parquet")
     assert {"tmdb_id", "country_iso2", "week"} <= set(E.columns), "unexpected entries_2026 columns"
     E = E[E.tmdb_id.isin(T26.tmdb_id)].merge(T26[["tmdb_id", "w1"]], on="tmdb_id")

@@ -7,7 +7,8 @@ CLAUDE.md → docs/STATUS.md → 이 문서 → docs/project_plan.md → docs/de
 - 이번이 마지막 설계 보완(사용자). 중대한 오류가 없는 한 설계를 바꾸지 않는다.
 - 레이디 두아(tmdb 273977, 2026 Q1) 유지. 결과 노출 2편 포함 여부는 확인 불가(기록됨).
 
-## Step 5 완료 (2026 평가 1회, results.json s5) → 다음: Step 5 Codex 검토 → Step 6 슬라이드
+## Step 5 완료·검토 반영 (results.json s5) + 설명용 사례 완료 (results.json illustrative_cases, s6_cases.py·s6_figures.py) → 다음: Step 6 슬라이드(사용자 지시 대기)
+- 설명용 사례는 2026 결과를 본 뒤 고름: 사전 고정(레이디 두아·The Final Problem·Made with Love·Physical 100: Mexico) vs 새로 고름(맨 끝줄 소년·솔로지옥 리유니언) 구분은 decision_log 마지막 항목.
 
 ## (기록) Step 5 계획
 - Step 3·4 Codex 검토 반영 완료 → **사용자 승인 대기** → s5_evaluate(core.load_holdout 구현, 최종 모델·B0·B1만 2026 평가, 분기 층화), 레이디 두아 I1~I4 모델(LR, 각 칸 설정)

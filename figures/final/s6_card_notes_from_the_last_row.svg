@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1220.75625pt" height="662.4pt" viewBox="0 0 1220.75625 662.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T22:47:32.160987</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 662.4 
+L 1220.75625 662.4 
+L 1220.75625 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 36 349.2 
+L 223.2 349.2 
+Q 226.8 349.2 226.8 345.6 
+L 226.8 64.8 
+Q 226.8 61.2 223.2 61.2 
+L 36 61.2 
+Q 32.4 61.2 32.4 64.8 
+L 32.4 345.6 
+Q 32.4 349.2 36 349.2 
+z
+" clip-path="url(#pc420f54932)" style="fill: #f2f2f2; stroke: #e6e6e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 597.6 457.2 
+L 694.8 457.2 
+L 694.8 403.2 
+L 597.6 403.2 
+z
+" clip-path="url(#pc420f54932)" style="fill: #c8102e; opacity: 0.2; stroke: #e6e6e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 705.6 457.2 
+L 802.8 457.2 
+L 802.8 403.2 
+L 705.6 403.2 
+z
+" clip-path="url(#pc420f54932)" style="fill: #c8102e; opacity: 0.2; stroke: #e6e6e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 813.6 457.2 
+L 910.8 457.2 
+L 910.8 403.2 
+L 813.6 403.2 
+z
+" clip-path="url(#pc420f54932)" style="fill: #c8102e; opacity: 0.2; stroke: #e6e6e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 921.6 457.2 
+L 1018.8 457.2 
+L 1018.8 403.2 
+L 921.6 403.2 
+z
+" clip-path="url(#pc420f54932)" style="fill: #c8102e; opacity: 0.2; stroke: #e6e6e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 1029.6 457.2 
+L 1126.8 457.2 
+L 1126.8 403.2 
+L 1029.6 403.2 
+z
+" clip-path="url(#pc420f54932)" style="fill: #c8102e; opacity: 0.2; stroke: #e6e6e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 597.6 529.2 
+L 694.8 529.2 
+L 694.8 475.2 
+L 597.6 475.2 
+z
+" clip-path="url(#pc420f54932)" style="fill: #c8102e; opacity: 0.2; stroke: #e6e6e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 705.6 529.2 
+L 802.8 529.2 
+L 802.8 475.2 
+L 705.6 475.2 
+z
+" clip-path="url(#pc420f54932)" style="fill: #c8102e; opacity: 0.2; stroke: #e6e6e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 813.6 529.2 
+L 910.8 529.2 
+L 910.8 475.2 
+L 813.6 475.2 
+z
+" clip-path="url(#pc420f54932)" style="fill: #c8102e; opacity: 0.2; stroke: #e6e6e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 921.6 529.2 
+L 1018.8 529.2 
+L 1018.8 475.2 
+L 921.6 475.2 
+z
+" clip-path="url(#pc420f54932)" style="fill: #c8102e; opacity: 0.2; stroke: #e6e6e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 1029.6 529.2 
+L 1126.8 529.2 
+L 1126.8 475.2 
+L 1029.6 475.2 
+z
+" clip-path="url(#pc420f54932)" style="fill: #c8102e; opacity: 0.2; stroke: #e6e6e6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Malgun Gothic'; fill: #666666" transform="translate(110.483437 201.116016)">poster</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Malgun Gothic'; fill: #666666" transform="translate(107.34 215.518359)">(TMDB)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans', 'Malgun Gothic'; text-anchor: start; fill: #c8102e" x="36" y="39.6" transform="rotate(-0 36 39.6)">MAIN ILLUSTRATIVE CASE</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 24px; font-family: 'DejaVu Sans', 'Malgun Gothic'; text-anchor: start; fill: #191919" x="244.8" y="82.8" transform="rotate(-0 244.8 82.8)">Notes from the Last Row</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans', 'Malgun Gothic'; text-anchor: start; fill: #191919" x="244.8" y="126" transform="rotate(-0 244.8 126)">맨 끝줄 소년  ·  ko / KR  ·  Mystery, Drama</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Malgun Gothic'; text-anchor: start; fill: #666666" x="244.8" y="162" transform="rotate(-0 244.8 162)">Released 2026-06-26  ·  decision date 2026-04-01  ·  final model I3-LR</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 15px; font-family: 'DejaVu Sans', 'Malgun Gothic'; text-anchor: start; fill: #191919" x="244.8" y="219.6" transform="rotate(-0 244.8 219.6)">Entered 20 of 92 overseas markets within 8 weeks   (ceiling 10/10)</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans', 'Malgun Gothic'; text-anchor: start; fill: #191919" x="244.8" y="262.8" transform="rotate(-0 244.8 262.8)">Hits in the top 10:  B0 0   B1 9   I1 10   I2 9   I3 10   I4 10</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans', 'Malgun Gothic'; text-anchor: start; fill: #666666" x="244.8" y="306" transform="rotate(-0 244.8 306)">Final model 10/10 vs B1 9/10 vs B0 0/10   ·   percentile 83 of 229 titles</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Malgun Gothic'; text-anchor: start; fill: #666666" x="36" y="378" transform="rotate(-0 36 378)">Similar past titles (language/origin + genre)</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Malgun Gothic'; text-anchor: start; fill: #191919" x="36" y="414" transform="rotate(-0 36 414)">The Price of Confession (2025) — 38 markets</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Malgun Gothic'; text-anchor: start; fill: #191919" x="36" y="450" transform="rotate(-0 36 450)">Dear Hongrang (2025) — 39 markets</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Malgun Gothic'; text-anchor: start; fill: #191919" x="36" y="486" transform="rotate(-0 36 486)">The Trunk (2024) — 40 markets</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Malgun Gothic'; text-anchor: start; fill: #666666" x="597.6" y="378" transform="rotate(-0 597.6 378)">Final model's top 10 (shaded = entered)</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans', 'Malgun Gothic'; text-anchor: middle; fill: #191919" x="646.2" y="426.24" transform="rotate(-0 646.2 426.24)">1. HK</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Malgun Gothic'; text-anchor: middle; fill: #666666" x="646.2" y="447.84" transform="rotate(-0 646.2 447.84)">EAsia</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans', 'Malgun Gothic'; text-anchor: middle; fill: #191919" x="754.2" y="426.24" transform="rotate(-0 754.2 426.24)">2. ID</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Malgun Gothic'; text-anchor: middle; fill: #666666" x="754.2" y="447.84" transform="rotate(-0 754.2 447.84)">EAsia</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans', 'Malgun Gothic'; text-anchor: middle; fill: #191919" x="862.2" y="426.24" transform="rotate(-0 862.2 426.24)">3. SG</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Malgun Gothic'; text-anchor: middle; fill: #666666" x="862.2" y="447.84" transform="rotate(-0 862.2 447.84)">EAsia</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans', 'Malgun Gothic'; text-anchor: middle; fill: #191919" x="970.2" y="426.24" transform="rotate(-0 970.2 426.24)">4. PH</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Malgun Gothic'; text-anchor: middle; fill: #666666" x="970.2" y="447.84" transform="rotate(-0 970.2 447.84)">EAsia</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans', 'Malgun Gothic'; text-anchor: middle; fill: #191919" x="1078.2" y="426.24" transform="rotate(-0 1078.2 426.24)">5. VN</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Malgun Gothic'; text-anchor: middle; fill: #666666" x="1078.2" y="447.84" transform="rotate(-0 1078.2 447.84)">EAsia</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans', 'Malgun Gothic'; text-anchor: middle; fill: #191919" x="646.2" y="498.24" transform="rotate(-0 646.2 498.24)">6. MY</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Malgun Gothic'; text-anchor: middle; fill: #666666" x="646.2" y="519.84" transform="rotate(-0 646.2 519.84)">EAsia</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans', 'Malgun Gothic'; text-anchor: middle; fill: #191919" x="754.2" y="498.24" transform="rotate(-0 754.2 498.24)">7. TH</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Malgun Gothic'; text-anchor: middle; fill: #666666" x="754.2" y="519.84" transform="rotate(-0 754.2 519.84)">EAsia</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans', 'Malgun Gothic'; text-anchor: middle; fill: #191919" x="862.2" y="498.24" transform="rotate(-0 862.2 498.24)">8. TW</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Malgun Gothic'; text-anchor: middle; fill: #666666" x="862.2" y="519.84" transform="rotate(-0 862.2 519.84)">EAsia</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans', 'Malgun Gothic'; text-anchor: middle; fill: #191919" x="970.2" y="498.24" transform="rotate(-0 970.2 498.24)">9. BD</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Malgun Gothic'; text-anchor: middle; fill: #666666" x="970.2" y="519.84" transform="rotate(-0 970.2 519.84)">SAsia</text>
+   </g>
+   <g id="text_32">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans', 'Malgun Gothic'; text-anchor: middle; fill: #191919" x="1078.2" y="498.24" transform="rotate(-0 1078.2 498.24)">10. JP</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Malgun Gothic'; text-anchor: middle; fill: #666666" x="1078.2" y="519.84" transform="rotate(-0 1078.2 519.84)">EAsia</text>
+   </g>
+   <g id="text_34">
+    <text style="font-style: italic; font-size: 12px; font-family: 'DejaVu Sans', 'Malgun Gothic'; text-anchor: start; fill: #666666" x="36" y="622.8" transform="rotate(-0 36 622.8)">Illustrative case chosen after the 2026 results to explain the method. Its gain over B1 (+1) is larger than the 2026 average (+0.15).  A review order for market discussions, not a demand forecast.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc420f54932">
+   <rect x="7.2" y="7.2" width="1152" height="648"/>
+  </clipPath>
+ </defs>
+</svg>

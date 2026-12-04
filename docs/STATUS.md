@@ -3,7 +3,8 @@
 - Step 2 구현 완료: features.py·models.py·s2_features.py·s2_check.py. 검사 3개 통과(미래 불변, 결과 섞기 이상 징후 없음, 손계산 일치).
 - Codex 검토(판정: 꼭 고칠 것 수정 후 동결, 누수 없음) 반영 → **최종 설계 동결.**
 - **Step 3·4 완료 (동결 설계 그대로):** 68개 설정 × 3폴드 학습, 고정 비교·구간, 선정 = **I3-LR (C=0.1)**, 합친 Validation P@10 0.567(B1 0.535, B0 0.382). 최종 모델 1,083편으로 재학습·해시 저장(results.json selection). 2026 결과 열지 않음. Step 3·4 Codex 검토(일부 수정 후 진행, 26/30) 반영 완료: 해석 문구, 정수 적중 부트스트랩(0 경계), 기획서 표기. 
-- **Step 5 완료 (2026 1회 평가, 사용자 승인 후):** 최종 − B1 +0.015 [0.003, 0.028] → B1보다 높음 확인, 최종 − B0 +0.171. 레이디 두아 10/10(B1도 10/10). 최종 그림 3개(figures/final/s5_*). 다음: Step 5 Codex 검토(docs/review_step5_prompt.md) → Step 6 슬라이드.
+- **Step 5 완료 (2026 1회 평가, 사용자 승인 후):** 최종 − B1 +0.015 [0.003, 0.028] → B1보다 높음 확인, 최종 − B0 +0.171. 레이디 두아 10/10(B1도 10/10). 최종 그림 3개(figures/final/s5_*). Step 5 Codex 검토 반영, 완료 확정.
+- **설명용 사례 완료 (2026 결과를 본 뒤, s5 불변):** 주 = 맨 끝줄 소년, 보조 = The Final Problem·솔로지옥 리유니언, 반례 = Made with Love(figures/final/s6_*, results.json illustrative_cases). 레이디 두아·Physical 100: Mexico 자료 보존. 다음: Step 6 슬라이드(사용자 지시 전까지 PDF·슬라이드 제작 안 함).
 
 | 단계 | 상태 |
 |---|---|
