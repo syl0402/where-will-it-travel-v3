@@ -1,0 +1,8 @@
+{
+ "model": "sentence-transformers/all-MiniLM-L6-v2",
+ "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+ "n_titles": 229,
+ "n_empty": 1,
+ "max_abs_diff_vs_stored_dev_50": 9.685754776000977e-08,
+ "words_median": 26.0
+}

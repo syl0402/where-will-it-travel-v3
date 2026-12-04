@@ -1,0 +1,2704 @@
+{
+ "data": {
+  "markets": {
+   "n": 93,
+   "dropped": [
+    "RU"
+   ],
+   "chart_weeks": [
+    "2021-07-04",
+    "2026-11-22"
+   ]
+  },
+  "undated_only_kept": 55,
+  "sample_steps": [
+   [
+    "source table (matched Netflix TV season 1)",
+    1274
+   ],
+   [
+    "TMDB network Netflix only, dated, no duplicate",
+    1274
+   ],
+   [
+    "released 2021-07-01 to 2025-12-31",
+    1274
+   ],
+   [
+    "genre present",
+    1267
+   ]
+  ],
+  "entry_rows_outside_window": 0,
+  "entries": {
+   "title_market_pairs": 31724,
+   "titles_with_any_entry": 1059
+  },
+  "embeddings": {
+   "missing_row": 7,
+   "empty_overview": 7,
+   "model": "sentence-transformers/all-MiniLM-L6-v2"
+  },
+  "counts": {
+   "history_2021H2": 149,
+   "development_2022_25": 1118,
+   "by_year": {
+    "2022": 319,
+    "2023": 269,
+    "2024": 246,
+    "2025": 284
+   },
+   "folds": {
+    "2023": {
+     "train": 269,
+     "valid": 269
+    },
+    "2024": {
+     "train": 541,
+     "valid": 246
+    },
+    "2025": {
+     "train": 791,
+     "valid": 284
+    }
+   },
+   "final_train": 1083,
+   "avail_no_dev": 117,
+   "holdout_2026": 229
+  },
+  "lead": {
+   "tmdb_id": 273977,
+   "name": "The Art of Sarah",
+   "original_name": "레이디 두아",
+   "lang": "ko",
+   "origin": "KR",
+   "genres": "Crime|Mystery|Drama",
+   "s1_episodes": 8,
+   "release": "2026-02-13",
+   "qs": "2026-01-01"
+  }
+ },
+ "eda": {
+  "E1_outcome": {
+   "n": 1118,
+   "zero": 260,
+   "under10": 531,
+   "median": 11.0,
+   "bins": {
+    "0": 260,
+    "1-4": 168,
+    "5-9": 103,
+    "10-19": 141,
+    "20-49": 179,
+    "50+": 267
+   },
+   "p10_ceiling": 0.6198568872987478,
+   "p10_random": 0.28215848409711675,
+   "by_year": {
+    "2022": {
+     "n": 319,
+     "entry_rate": 0.198501540105738,
+     "entry_rate_ci": [
+      0.16710429625347165,
+      0.23002685886493984
+     ],
+     "ceiling": 0.49749216300940435,
+     "ceiling_ci": [
+      0.44826802507836994,
+      0.5479623824451411
+     ],
+     "zero_share": 0.3448275862068966
+    },
+    "2023": {
+     "n": 269,
+     "entry_rate": 0.2845626133649409,
+     "entry_rate_ci": [
+      0.2460380636819137,
+      0.32561845626133645
+     ],
+     "ceiling": 0.6327137546468401,
+     "ceiling_ci": [
+      0.5814126394052045,
+      0.6858828996282528
+     ],
+     "zero_share": 0.22304832713754646
+    },
+    "2024": {
+     "n": 246,
+     "entry_rate": 0.3477789884205579,
+     "entry_rate_ci": [
+      0.30741063902516713,
+      0.39184929488150594
+     ],
+     "ceiling": 0.7142276422764228,
+     "ceiling_ci": [
+      0.6646341463414634,
+      0.7658536585365854
+     ],
+     "zero_share": 0.14227642276422764
+    },
+    "2025": {
+     "n": 284,
+     "entry_rate": 0.31700781612753437,
+     "entry_rate_ci": [
+      0.27821156664064656,
+      0.3539292191274738
+     ],
+     "ceiling": 0.663380281690141,
+     "ceiling_ci": [
+      0.6154929577464789,
+      0.7126848591549296
+     ],
+     "zero_share": 0.1936619718309859
+    }
+   }
+  },
+  "E2_market": {
+   "by_year": {
+    "2022": {
+     "history_titles": 98,
+     "rho_base_vs_realized": 0.7078413612403837,
+     "level_ratio": 1.5817500446878672,
+     "markets_above_base_max": 43
+    },
+    "2023": {
+     "history_titles": 418,
+     "rho_base_vs_realized": 0.7991977331218172,
+     "level_ratio": 1.6487784870639073,
+     "markets_above_base_max": 70
+    },
+    "2024": {
+     "history_titles": 690,
+     "rho_base_vs_realized": 0.8114475553533821,
+     "level_ratio": 1.6733054061661825,
+     "markets_above_base_max": 79
+    },
+    "2025": {
+     "history_titles": 940,
+     "rho_base_vs_realized": 0.831543624333388,
+     "level_ratio": 1.2876635279907502,
+     "markets_above_base_max": 53
+    }
+   },
+   "realized_year_pairs": {
+    "2022-2023": 0.7879268542194994,
+    "2022-2024": 0.7752650493208042,
+    "2022-2025": 0.7156185515798046,
+    "2023-2024": 0.8460229393276751,
+    "2023-2025": 0.8114743393939647,
+    "2024-2025": 0.889840123897583
+   }
+  },
+  "E3_language": {
+   "rate": [
+    {
+     "language": "en",
+     "region": "LatAm",
+     "n_titles": 517,
+     "n_cells": 11891,
+     "rate": 0.2919,
+     "ci_lo": 0.2583,
+     "ci_hi": 0.3262
+    },
+    {
+     "language": "en",
+     "region": "NorthAm",
+     "n_titles": 517,
+     "n_cells": 657,
+     "rate": 0.5099,
+     "ci_lo": 0.4651,
+     "ci_hi": 0.5556
+    },
+    {
+     "language": "en",
+     "region": "Europe",
+     "n_titles": 517,
+     "n_cells": 16961,
+     "rate": 0.4152,
+     "ci_lo": 0.3789,
+     "ci_hi": 0.4526
+    },
+    {
+     "language": "en",
+     "region": "MENA",
+     "n_titles": 517,
+     "n_cells": 6203,
+     "rate": 0.3266,
+     "ci_lo": 0.2906,
+     "ci_hi": 0.3626
+    },
+    {
+     "language": "en",
+     "region": "SAsia",
+     "n_titles": 517,
+     "n_cells": 2580,
+     "rate": 0.2585,
+     "ci_lo": 0.2248,
+     "ci_hi": 0.2935
+    },
+    {
+     "language": "en",
+     "region": "EAsia",
+     "n_titles": 517,
+     "n_cells": 5163,
+     "rate": 0.1476,
+     "ci_lo": 0.1244,
+     "ci_hi": 0.1709
+    },
+    {
+     "language": "en",
+     "region": "SSA",
+     "n_titles": 517,
+     "n_cells": 2550,
+     "rate": 0.3898,
+     "ci_lo": 0.3562,
+     "ci_hi": 0.4248
+    },
+    {
+     "language": "en",
+     "region": "Oceania",
+     "n_titles": 517,
+     "n_cells": 1539,
+     "rate": 0.4834,
+     "ci_lo": 0.4443,
+     "ci_hi": 0.5221
+    },
+    {
+     "language": "es",
+     "region": "LatAm",
+     "n_titles": 134,
+     "n_cells": 3008,
+     "rate": 0.4731,
+     "ci_lo": 0.402,
+     "ci_hi": 0.5428
+    },
+    {
+     "language": "es",
+     "region": "NorthAm",
+     "n_titles": 134,
+     "n_cells": 267,
+     "rate": 0.1948,
+     "ci_lo": 0.1343,
+     "ci_hi": 0.2575
+    },
+    {
+     "language": "es",
+     "region": "Europe",
+     "n_titles": 134,
+     "n_cells": 4361,
+     "rate": 0.3139,
+     "ci_lo": 0.2528,
+     "ci_hi": 0.3761
+    },
+    {
+     "language": "es",
+     "region": "MENA",
+     "n_titles": 134,
+     "n_cells": 1608,
+     "rate": 0.334,
+     "ci_lo": 0.2618,
+     "ci_hi": 0.4061
+    },
+    {
+     "language": "es",
+     "region": "SAsia",
+     "n_titles": 134,
+     "n_cells": 670,
+     "rate": 0.2104,
+     "ci_lo": 0.1493,
+     "ci_hi": 0.2747
+    },
+    {
+     "language": "es",
+     "region": "EAsia",
+     "n_titles": 134,
+     "n_cells": 1340,
+     "rate": 0.0478,
+     "ci_lo": 0.0254,
+     "ci_hi": 0.0709
+    },
+    {
+     "language": "es",
+     "region": "SSA",
+     "n_titles": 134,
+     "n_cells": 670,
+     "rate": 0.3433,
+     "ci_lo": 0.2746,
+     "ci_hi": 0.4149
+    },
+    {
+     "language": "es",
+     "region": "Oceania",
+     "n_titles": 134,
+     "n_cells": 402,
+     "rate": 0.2438,
+     "ci_lo": 0.1866,
+     "ci_hi": 0.301
+    },
+    {
+     "language": "ko",
+     "region": "LatAm",
+     "n_titles": 86,
+     "n_cells": 1978,
+     "rate": 0.3337,
+     "ci_lo": 0.2533,
+     "ci_hi": 0.4136
+    },
+    {
+     "language": "ko",
+     "region": "NorthAm",
+     "n_titles": 86,
+     "n_cells": 172,
+     "rate": 0.093,
+     "ci_lo": 0.0465,
+     "ci_hi": 0.1512
+    },
+    {
+     "language": "ko",
+     "region": "Europe",
+     "n_titles": 86,
+     "n_cells": 2838,
+     "rate": 0.129,
+     "ci_lo": 0.0807,
+     "ci_hi": 0.1839
+    },
+    {
+     "language": "ko",
+     "region": "MENA",
+     "n_titles": 86,
+     "n_cells": 1032,
+     "rate": 0.3895,
+     "ci_lo": 0.3033,
+     "ci_hi": 0.4729
+    },
+    {
+     "language": "ko",
+     "region": "SAsia",
+     "n_titles": 86,
+     "n_cells": 430,
+     "rate": 0.4,
+     "ci_lo": 0.3047,
+     "ci_hi": 0.5
+    },
+    {
+     "language": "ko",
+     "region": "EAsia",
+     "n_titles": 86,
+     "n_cells": 775,
+     "rate": 0.6232,
+     "ci_lo": 0.5374,
+     "ci_hi": 0.708
+    },
+    {
+     "language": "ko",
+     "region": "SSA",
+     "n_titles": 86,
+     "n_cells": 430,
+     "rate": 0.3163,
+     "ci_lo": 0.2349,
+     "ci_hi": 0.3953
+    },
+    {
+     "language": "ko",
+     "region": "Oceania",
+     "n_titles": 86,
+     "n_cells": 258,
+     "rate": 0.2481,
+     "ci_lo": 0.1782,
+     "ci_hi": 0.3256
+    },
+    {
+     "language": "ja",
+     "region": "LatAm",
+     "n_titles": 65,
+     "n_cells": 1495,
+     "rate": 0.1204,
+     "ci_lo": 0.0602,
+     "ci_hi": 0.192
+    },
+    {
+     "language": "ja",
+     "region": "NorthAm",
+     "n_titles": 65,
+     "n_cells": 130,
+     "rate": 0.0692,
+     "ci_lo": 0.0154,
+     "ci_hi": 0.1385
+    },
+    {
+     "language": "ja",
+     "region": "Europe",
+     "n_titles": 65,
+     "n_cells": 2145,
+     "rate": 0.055,
+     "ci_lo": 0.0159,
+     "ci_hi": 0.1016
+    },
+    {
+     "language": "ja",
+     "region": "MENA",
+     "n_titles": 65,
+     "n_cells": 780,
+     "rate": 0.0974,
+     "ci_lo": 0.0397,
+     "ci_hi": 0.1654
+    },
+    {
+     "language": "ja",
+     "region": "SAsia",
+     "n_titles": 65,
+     "n_cells": 325,
+     "rate": 0.0677,
+     "ci_lo": 0.0185,
+     "ci_hi": 0.1262
+    },
+    {
+     "language": "ja",
+     "region": "EAsia",
+     "n_titles": 65,
+     "n_cells": 584,
+     "rate": 0.2414,
+     "ci_lo": 0.1607,
+     "ci_hi": 0.3247
+    },
+    {
+     "language": "ja",
+     "region": "SSA",
+     "n_titles": 65,
+     "n_cells": 325,
+     "rate": 0.0954,
+     "ci_lo": 0.0462,
+     "ci_hi": 0.1539
+    },
+    {
+     "language": "ja",
+     "region": "Oceania",
+     "n_titles": 65,
+     "n_cells": 195,
+     "rate": 0.1231,
+     "ci_lo": 0.0667,
+     "ci_hi": 0.1897
+    },
+    {
+     "language": "hi",
+     "region": "LatAm",
+     "n_titles": 39,
+     "n_cells": 897,
+     "rate": 0.0624,
+     "ci_lo": 0.0123,
+     "ci_hi": 0.1271
+    },
+    {
+     "language": "hi",
+     "region": "NorthAm",
+     "n_titles": 39,
+     "n_cells": 77,
+     "rate": 0.0909,
+     "ci_lo": 0.0385,
+     "ci_hi": 0.1538
+    },
+    {
+     "language": "hi",
+     "region": "Europe",
+     "n_titles": 39,
+     "n_cells": 1287,
+     "rate": 0.0241,
+     "ci_lo": 0.0008,
+     "ci_hi": 0.0528
+    },
+    {
+     "language": "hi",
+     "region": "MENA",
+     "n_titles": 39,
+     "n_cells": 468,
+     "rate": 0.3632,
+     "ci_lo": 0.2927,
+     "ci_hi": 0.4316
+    },
+    {
+     "language": "hi",
+     "region": "SAsia",
+     "n_titles": 39,
+     "n_cells": 157,
+     "rate": 0.8025,
+     "ci_lo": 0.6792,
+     "ci_hi": 0.9045
+    },
+    {
+     "language": "hi",
+     "region": "EAsia",
+     "n_titles": 39,
+     "n_cells": 390,
+     "rate": 0.0692,
+     "ci_lo": 0.0333,
+     "ci_hi": 0.1128
+    },
+    {
+     "language": "hi",
+     "region": "SSA",
+     "n_titles": 39,
+     "n_cells": 195,
+     "rate": 0.2718,
+     "ci_lo": 0.2,
+     "ci_hi": 0.3538
+    },
+    {
+     "language": "hi",
+     "region": "Oceania",
+     "n_titles": 39,
+     "n_cells": 117,
+     "rate": 0.1624,
+     "ci_lo": 0.0855,
+     "ci_hi": 0.2479
+    },
+    {
+     "language": "it",
+     "region": "LatAm",
+     "n_titles": 37,
+     "n_cells": 851,
+     "rate": 0.2186,
+     "ci_lo": 0.1175,
+     "ci_hi": 0.3349
+    },
+    {
+     "language": "it",
+     "region": "NorthAm",
+     "n_titles": 37,
+     "n_cells": 74,
+     "rate": 0.0946,
+     "ci_lo": 0.027,
+     "ci_hi": 0.1757
+    },
+    {
+     "language": "it",
+     "region": "Europe",
+     "n_titles": 37,
+     "n_cells": 1183,
+     "rate": 0.284,
+     "ci_lo": 0.1766,
+     "ci_hi": 0.3902
+    },
+    {
+     "language": "it",
+     "region": "MENA",
+     "n_titles": 37,
+     "n_cells": 444,
+     "rate": 0.2095,
+     "ci_lo": 0.1013,
+     "ci_hi": 0.3356
+    },
+    {
+     "language": "it",
+     "region": "SAsia",
+     "n_titles": 37,
+     "n_cells": 185,
+     "rate": 0.1405,
+     "ci_lo": 0.0378,
+     "ci_hi": 0.2541
+    },
+    {
+     "language": "it",
+     "region": "EAsia",
+     "n_titles": 37,
+     "n_cells": 370,
+     "rate": 0.0459,
+     "ci_lo": 0.0054,
+     "ci_hi": 0.1
+    },
+    {
+     "language": "it",
+     "region": "SSA",
+     "n_titles": 37,
+     "n_cells": 185,
+     "rate": 0.2,
+     "ci_lo": 0.1027,
+     "ci_hi": 0.3135
+    },
+    {
+     "language": "it",
+     "region": "Oceania",
+     "n_titles": 37,
+     "n_cells": 111,
+     "rate": 0.1532,
+     "ci_lo": 0.0721,
+     "ci_hi": 0.2613
+    },
+    {
+     "language": "pt",
+     "region": "LatAm",
+     "n_titles": 32,
+     "n_cells": 705,
+     "rate": 0.2255,
+     "ci_lo": 0.1136,
+     "ci_hi": 0.3447
+    },
+    {
+     "language": "pt",
+     "region": "NorthAm",
+     "n_titles": 32,
+     "n_cells": 63,
+     "rate": 0.1111,
+     "ci_lo": 0.0159,
+     "ci_hi": 0.2222
+    },
+    {
+     "language": "pt",
+     "region": "Europe",
+     "n_titles": 32,
+     "n_cells": 1055,
+     "rate": 0.1972,
+     "ci_lo": 0.0975,
+     "ci_hi": 0.3036
+    },
+    {
+     "language": "pt",
+     "region": "MENA",
+     "n_titles": 32,
+     "n_cells": 384,
+     "rate": 0.1745,
+     "ci_lo": 0.0729,
+     "ci_hi": 0.2943
+    },
+    {
+     "language": "pt",
+     "region": "SAsia",
+     "n_titles": 32,
+     "n_cells": 160,
+     "rate": 0.0812,
+     "ci_lo": 0.0188,
+     "ci_hi": 0.1625
+    },
+    {
+     "language": "pt",
+     "region": "EAsia",
+     "n_titles": 32,
+     "n_cells": 320,
+     "rate": 0.0219,
+     "ci_lo": 0.0,
+     "ci_hi": 0.0531
+    },
+    {
+     "language": "pt",
+     "region": "SSA",
+     "n_titles": 32,
+     "n_cells": 160,
+     "rate": 0.2438,
+     "ci_lo": 0.125,
+     "ci_hi": 0.375
+    },
+    {
+     "language": "pt",
+     "region": "Oceania",
+     "n_titles": 32,
+     "n_cells": 96,
+     "rate": 0.1354,
+     "ci_lo": 0.0625,
+     "ci_hi": 0.2188
+    },
+    {
+     "language": "fr",
+     "region": "LatAm",
+     "n_titles": 32,
+     "n_cells": 736,
+     "rate": 0.3383,
+     "ci_lo": 0.2092,
+     "ci_hi": 0.4837
+    },
+    {
+     "language": "fr",
+     "region": "NorthAm",
+     "n_titles": 32,
+     "n_cells": 64,
+     "rate": 0.2031,
+     "ci_lo": 0.0938,
+     "ci_hi": 0.3281
+    },
+    {
+     "language": "fr",
+     "region": "Europe",
+     "n_titles": 32,
+     "n_cells": 1024,
+     "rate": 0.3965,
+     "ci_lo": 0.2685,
+     "ci_hi": 0.5313
+    },
+    {
+     "language": "fr",
+     "region": "MENA",
+     "n_titles": 32,
+     "n_cells": 384,
+     "rate": 0.3047,
+     "ci_lo": 0.1849,
+     "ci_hi": 0.4427
+    },
+    {
+     "language": "fr",
+     "region": "SAsia",
+     "n_titles": 32,
+     "n_cells": 160,
+     "rate": 0.1625,
+     "ci_lo": 0.0625,
+     "ci_hi": 0.2812
+    },
+    {
+     "language": "fr",
+     "region": "EAsia",
+     "n_titles": 32,
+     "n_cells": 320,
+     "rate": 0.0719,
+     "ci_lo": 0.025,
+     "ci_hi": 0.1344
+    },
+    {
+     "language": "fr",
+     "region": "SSA",
+     "n_titles": 32,
+     "n_cells": 160,
+     "rate": 0.4312,
+     "ci_lo": 0.3125,
+     "ci_hi": 0.5688
+    },
+    {
+     "language": "fr",
+     "region": "Oceania",
+     "n_titles": 32,
+     "n_cells": 96,
+     "rate": 0.4062,
+     "ci_lo": 0.3021,
+     "ci_hi": 0.5211
+    },
+    {
+     "language": "pl",
+     "region": "LatAm",
+     "n_titles": 27,
+     "n_cells": 621,
+     "rate": 0.153,
+     "ci_lo": 0.0628,
+     "ci_hi": 0.2625
+    },
+    {
+     "language": "pl",
+     "region": "NorthAm",
+     "n_titles": 27,
+     "n_cells": 54,
+     "rate": 0.0741,
+     "ci_lo": 0.0,
+     "ci_hi": 0.1852
+    },
+    {
+     "language": "pl",
+     "region": "Europe",
+     "n_titles": 27,
+     "n_cells": 864,
+     "rate": 0.2361,
+     "ci_lo": 0.1215,
+     "ci_hi": 0.3681
+    },
+    {
+     "language": "pl",
+     "region": "MENA",
+     "n_titles": 27,
+     "n_cells": 324,
+     "rate": 0.142,
+     "ci_lo": 0.0494,
+     "ci_hi": 0.2562
+    },
+    {
+     "language": "pl",
+     "region": "SAsia",
+     "n_titles": 27,
+     "n_cells": 135,
+     "rate": 0.0593,
+     "ci_lo": 0.0,
+     "ci_hi": 0.1407
+    },
+    {
+     "language": "pl",
+     "region": "EAsia",
+     "n_titles": 27,
+     "n_cells": 270,
+     "rate": 0.0222,
+     "ci_lo": 0.0,
+     "ci_hi": 0.0667
+    },
+    {
+     "language": "pl",
+     "region": "SSA",
+     "n_titles": 27,
+     "n_cells": 135,
+     "rate": 0.2,
+     "ci_lo": 0.0889,
+     "ci_hi": 0.3259
+    },
+    {
+     "language": "pl",
+     "region": "Oceania",
+     "n_titles": 27,
+     "n_cells": 81,
+     "rate": 0.1605,
+     "ci_lo": 0.0617,
+     "ci_hi": 0.2716
+    },
+    {
+     "language": "tr",
+     "region": "LatAm",
+     "n_titles": 26,
+     "n_cells": 598,
+     "rate": 0.2341,
+     "ci_lo": 0.112,
+     "ci_hi": 0.373
+    },
+    {
+     "language": "tr",
+     "region": "NorthAm",
+     "n_titles": 26,
+     "n_cells": 52,
+     "rate": 0.0577,
+     "ci_lo": 0.0,
+     "ci_hi": 0.1538
+    },
+    {
+     "language": "tr",
+     "region": "Europe",
+     "n_titles": 26,
+     "n_cells": 858,
+     "rate": 0.2704,
+     "ci_lo": 0.1631,
+     "ci_hi": 0.3847
+    },
+    {
+     "language": "tr",
+     "region": "MENA",
+     "n_titles": 26,
+     "n_cells": 286,
+     "rate": 0.4615,
+     "ci_lo": 0.2937,
+     "ci_hi": 0.6399
+    },
+    {
+     "language": "tr",
+     "region": "SAsia",
+     "n_titles": 26,
+     "n_cells": 130,
+     "rate": 0.1692,
+     "ci_lo": 0.0692,
+     "ci_hi": 0.2846
+    },
+    {
+     "language": "tr",
+     "region": "EAsia",
+     "n_titles": 26,
+     "n_cells": 260,
+     "rate": 0.0115,
+     "ci_lo": 0.0,
+     "ci_hi": 0.0308
+    },
+    {
+     "language": "tr",
+     "region": "SSA",
+     "n_titles": 26,
+     "n_cells": 130,
+     "rate": 0.3077,
+     "ci_lo": 0.1769,
+     "ci_hi": 0.4538
+    },
+    {
+     "language": "tr",
+     "region": "Oceania",
+     "n_titles": 26,
+     "n_cells": 78,
+     "rate": 0.2179,
+     "ci_lo": 0.1154,
+     "ci_hi": 0.3333
+    },
+    {
+     "language": "de",
+     "region": "LatAm",
+     "n_titles": 20,
+     "n_cells": 460,
+     "rate": 0.4043,
+     "ci_lo": 0.2087,
+     "ci_hi": 0.6022
+    },
+    {
+     "language": "de",
+     "region": "NorthAm",
+     "n_titles": 20,
+     "n_cells": 40,
+     "rate": 0.425,
+     "ci_lo": 0.225,
+     "ci_hi": 0.65
+    },
+    {
+     "language": "de",
+     "region": "Europe",
+     "n_titles": 20,
+     "n_cells": 640,
+     "rate": 0.5562,
+     "ci_lo": 0.3781,
+     "ci_hi": 0.7359
+    },
+    {
+     "language": "de",
+     "region": "MENA",
+     "n_titles": 20,
+     "n_cells": 240,
+     "rate": 0.4333,
+     "ci_lo": 0.2374,
+     "ci_hi": 0.625
+    },
+    {
+     "language": "de",
+     "region": "SAsia",
+     "n_titles": 20,
+     "n_cells": 100,
+     "rate": 0.37,
+     "ci_lo": 0.17,
+     "ci_hi": 0.57
+    },
+    {
+     "language": "de",
+     "region": "EAsia",
+     "n_titles": 20,
+     "n_cells": 200,
+     "rate": 0.19,
+     "ci_lo": 0.08,
+     "ci_hi": 0.31
+    },
+    {
+     "language": "de",
+     "region": "SSA",
+     "n_titles": 20,
+     "n_cells": 100,
+     "rate": 0.42,
+     "ci_lo": 0.22,
+     "ci_hi": 0.62
+    },
+    {
+     "language": "de",
+     "region": "Oceania",
+     "n_titles": 20,
+     "n_cells": 60,
+     "rate": 0.4167,
+     "ci_lo": 0.25,
+     "ci_hi": 0.6
+    },
+    {
+     "language": "th",
+     "region": "LatAm",
+     "n_titles": 17,
+     "n_cells": 391,
+     "rate": 0.2404,
+     "ci_lo": 0.0895,
+     "ci_hi": 0.4195
+    },
+    {
+     "language": "th",
+     "region": "NorthAm",
+     "n_titles": 17,
+     "n_cells": 34,
+     "rate": 0.0588,
+     "ci_lo": 0.0,
+     "ci_hi": 0.1765
+    },
+    {
+     "language": "th",
+     "region": "Europe",
+     "n_titles": 17,
+     "n_cells": 561,
+     "rate": 0.0285,
+     "ci_lo": 0.0,
+     "ci_hi": 0.082
+    },
+    {
+     "language": "th",
+     "region": "MENA",
+     "n_titles": 17,
+     "n_cells": 204,
+     "rate": 0.1324,
+     "ci_lo": 0.0245,
+     "ci_hi": 0.2746
+    },
+    {
+     "language": "th",
+     "region": "SAsia",
+     "n_titles": 17,
+     "n_cells": 85,
+     "rate": 0.1294,
+     "ci_lo": 0.0235,
+     "ci_hi": 0.2706
+    },
+    {
+     "language": "th",
+     "region": "EAsia",
+     "n_titles": 17,
+     "n_cells": 153,
+     "rate": 0.3333,
+     "ci_lo": 0.209,
+     "ci_hi": 0.4641
+    },
+    {
+     "language": "th",
+     "region": "SSA",
+     "n_titles": 17,
+     "n_cells": 85,
+     "rate": 0.1294,
+     "ci_lo": 0.0353,
+     "ci_hi": 0.2474
+    },
+    {
+     "language": "th",
+     "region": "Oceania",
+     "n_titles": 17,
+     "n_cells": 51,
+     "rate": 0.0392,
+     "ci_lo": 0.0,
+     "ci_hi": 0.098
+    }
+   ],
+   "lift": [
+    {
+     "language": "en",
+     "n_titles": 517,
+     "same_language_titles": 517,
+     "same_language_ratio": 1.2159,
+     "same_language_lo": 1.1739,
+     "same_language_hi": 1.2642,
+     "same_region_titles": 517,
+     "same_region_ratio": 1.7404,
+     "same_region_lo": 1.512,
+     "same_region_hi": 1.9783,
+     "rho_with_overall_order": 0.7551
+    },
+    {
+     "language": "es",
+     "n_titles": 134,
+     "same_language_titles": 134,
+     "same_language_ratio": 1.8002,
+     "same_language_lo": 1.5988,
+     "same_language_hi": 2.0558,
+     "same_region_titles": 134,
+     "same_region_ratio": 1.7421,
+     "same_region_lo": 1.5572,
+     "same_region_hi": 1.9836,
+     "rho_with_overall_order": 0.354
+    },
+    {
+     "language": "ko",
+     "n_titles": 86,
+     "same_language_titles": 1,
+     "same_language_ratio": NaN,
+     "same_language_lo": NaN,
+     "same_language_hi": NaN,
+     "same_region_titles": 85,
+     "same_region_ratio": 2.4528,
+     "same_region_lo": 2.1012,
+     "same_region_hi": 3.01,
+     "rho_with_overall_order": -0.2996
+    },
+    {
+     "language": "ja",
+     "n_titles": 65,
+     "same_language_titles": 0,
+     "same_language_ratio": NaN,
+     "same_language_lo": NaN,
+     "same_language_hi": NaN,
+     "same_region_titles": 65,
+     "same_region_ratio": 2.8317,
+     "same_region_lo": 1.9251,
+     "same_region_hi": 5.1113,
+     "rho_with_overall_order": -0.2059
+    },
+    {
+     "language": "hi",
+     "n_titles": 39,
+     "same_language_titles": 1,
+     "same_language_ratio": NaN,
+     "same_language_lo": NaN,
+     "same_language_hi": NaN,
+     "same_region_titles": 39,
+     "same_region_ratio": 7.7929,
+     "same_region_lo": 5.6461,
+     "same_region_hi": 11.4828,
+     "rho_with_overall_order": 0.1422
+    },
+    {
+     "language": "it",
+     "n_titles": 37,
+     "same_language_titles": 37,
+     "same_language_ratio": 2.0705,
+     "same_language_lo": 1.5635,
+     "same_language_hi": 2.8664,
+     "same_region_titles": 37,
+     "same_region_ratio": 1.6463,
+     "same_region_lo": 1.2939,
+     "same_region_hi": 2.4101,
+     "rho_with_overall_order": 0.6651
+    },
+    {
+     "language": "pt",
+     "n_titles": 32,
+     "same_language_titles": 32,
+     "same_language_ratio": 3.308,
+     "same_language_lo": 2.2105,
+     "same_language_hi": 6.0124,
+     "same_region_titles": 32,
+     "same_region_ratio": 1.4643,
+     "same_region_lo": 1.1321,
+     "same_region_hi": 1.9633,
+     "rho_with_overall_order": 0.649
+    },
+    {
+     "language": "fr",
+     "n_titles": 32,
+     "same_language_titles": 32,
+     "same_language_ratio": 2.3288,
+     "same_language_lo": 1.7943,
+     "same_language_hi": 3.4323,
+     "same_region_titles": 32,
+     "same_region_ratio": 1.4202,
+     "same_region_lo": 1.235,
+     "same_region_hi": 1.7192,
+     "rho_with_overall_order": 0.7439
+    },
+    {
+     "language": "pl",
+     "n_titles": 27,
+     "same_language_titles": 0,
+     "same_language_ratio": NaN,
+     "same_language_lo": NaN,
+     "same_language_hi": NaN,
+     "same_region_titles": 27,
+     "same_region_ratio": 1.9221,
+     "same_region_lo": 1.3904,
+     "same_region_hi": 3.2292,
+     "rho_with_overall_order": 0.6599
+    },
+    {
+     "language": "tr",
+     "n_titles": 26,
+     "same_language_titles": 0,
+     "same_language_ratio": NaN,
+     "same_language_lo": NaN,
+     "same_language_hi": NaN,
+     "same_region_titles": 26,
+     "same_region_ratio": 2.1269,
+     "same_region_lo": 1.6583,
+     "same_region_hi": 2.9522,
+     "rho_with_overall_order": 0.5765
+    },
+    {
+     "language": "de",
+     "n_titles": 20,
+     "same_language_titles": 20,
+     "same_language_ratio": 1.8811,
+     "same_language_lo": 1.4022,
+     "same_language_hi": 2.8481,
+     "same_region_titles": 20,
+     "same_region_ratio": 1.4866,
+     "same_region_lo": 1.1939,
+     "same_region_hi": 2.1379,
+     "rho_with_overall_order": 0.6802
+    },
+    {
+     "language": "th",
+     "n_titles": 17,
+     "same_language_titles": 0,
+     "same_language_ratio": NaN,
+     "same_language_lo": NaN,
+     "same_language_hi": NaN,
+     "same_region_titles": 17,
+     "same_region_ratio": 2.8855,
+     "same_region_lo": 1.7077,
+     "same_region_hi": 7.8756,
+     "rho_with_overall_order": -0.3101
+    },
+    {
+     "language": "all",
+     "n_titles": 1118,
+     "same_language_titles": 808,
+     "same_language_ratio": 1.462,
+     "same_language_lo": 1.3919,
+     "same_language_hi": 1.539,
+     "same_region_titles": 1117,
+     "same_region_ratio": 1.7421,
+     "same_region_lo": 1.6118,
+     "same_region_hi": 1.8793,
+     "rho_with_overall_order": 1.0
+    }
+   ]
+  },
+  "E4_language_origin": {
+   "groups": {
+    "en-US": 350,
+    "en-GB": 85,
+    "ko-KR": 85,
+    "ja-JP": 64,
+    "es-ES": 61,
+    "es-MX": 43,
+    "hi-IN": 38,
+    "it-IT": 36,
+    "fr-FR": 31,
+    "pt-BR": 30,
+    "pl-PL": 27,
+    "tr-TR": 26,
+    "de-DE": 20,
+    "en-ZA": 20,
+    "th-TH": 17
+   },
+   "same_language_pairs": [
+    {
+     "a": "en-US",
+     "b": "en-GB",
+     "same_language": true,
+     "same_origin": false,
+     "rho": 0.929
+    },
+    {
+     "a": "en-US",
+     "b": "en-ZA",
+     "same_language": true,
+     "same_origin": false,
+     "rho": 0.4869
+    },
+    {
+     "a": "en-GB",
+     "b": "en-ZA",
+     "same_language": true,
+     "same_origin": false,
+     "rho": 0.3483
+    },
+    {
+     "a": "es-ES",
+     "b": "es-MX",
+     "same_language": true,
+     "same_origin": false,
+     "rho": 0.6931
+    }
+   ],
+   "mean_rho_same_language": 0.6143456320803606,
+   "mean_rho_different_language": 0.20789556911339407,
+   "multi_origin_titles": 25
+  },
+  "E5_genre": {
+   "same_language_diff_genre": {
+    "n_pairs": 86,
+    "median": 0.6679056770277996,
+    "by_lang": {
+     "en": 0.6725,
+     "es": 0.5828,
+     "ja": 0.6832,
+     "ko": 0.9349
+    }
+   },
+   "same_genre_diff_language": {
+    "n_pairs": 55,
+    "median": 0.0655489281124408
+   },
+   "reach_by_genre": [
+    {
+     "genre": "Reality",
+     "n": 175,
+     "mean_markets": 9.2171,
+     "ci": [
+      6.965428571428571,
+      11.651428571428571
+     ],
+     "zero_share": 0.3314
+    },
+    {
+     "genre": "Animation",
+     "n": 125,
+     "mean_markets": 11.024,
+     "ci": [
+      7.9517999999999995,
+      14.416
+     ],
+     "zero_share": 0.472
+    },
+    {
+     "genre": "Kids",
+     "n": 56,
+     "mean_markets": 14.8214,
+     "ci": [
+      9.37455357142857,
+      20.53705357142856
+     ],
+     "zero_share": 0.4821
+    },
+    {
+     "genre": "Comedy",
+     "n": 226,
+     "mean_markets": 19.0885,
+     "ci": [
+      15.579314159292036,
+      22.65508849557522
+     ],
+     "zero_share": 0.2832
+    },
+    {
+     "genre": "Family",
+     "n": 41,
+     "mean_markets": 20.8049,
+     "ci": [
+      12.853048780487805,
+      29.53841463414633
+     ],
+     "zero_share": 0.2683
+    },
+    {
+     "genre": "Documentary",
+     "n": 247,
+     "mean_markets": 21.6842,
+     "ci": [
+      18.485728744939273,
+      25.081072874493927
+     ],
+     "zero_share": 0.2834
+    },
+    {
+     "genre": "Sci-Fi & Fantasy",
+     "n": 114,
+     "mean_markets": 31.6491,
+     "ci": [
+      25.2890350877193,
+      38.23771929824561
+     ],
+     "zero_share": 0.2719
+    },
+    {
+     "genre": "Drama",
+     "n": 498,
+     "mean_markets": 37.9779,
+     "ci": [
+      34.97966867469879,
+      40.84754016064257
+     ],
+     "zero_share": 0.1205
+    },
+    {
+     "genre": "Action & Adventure",
+     "n": 125,
+     "mean_markets": 38.784,
+     "ci": [
+      32.839800000000004,
+      45.2082
+     ],
+     "zero_share": 0.216
+    },
+    {
+     "genre": "Crime",
+     "n": 238,
+     "mean_markets": 41.1597,
+     "ci": [
+      36.94485294117647,
+      45.06313025210084
+     ],
+     "zero_share": 0.0882
+    },
+    {
+     "genre": "Mystery",
+     "n": 138,
+     "mean_markets": 46.058,
+     "ci": [
+      40.579166666666666,
+      51.67391304347826
+     ],
+     "zero_share": 0.087
+    }
+   ],
+   "episodes_vs_reach": {
+    "all": -0.031199122229891893,
+    "scripted": -0.05097143000441525,
+    "unscripted": -0.2284986307655184
+   },
+   "unscripted_titles": 416
+  },
+  "E6_reach": {
+   "all": {
+    "n": {
+     "1-4": 168,
+     "5-19": 244,
+     "20+": 446
+    },
+    "rho_low_mid": 0.48703507082703934,
+    "rho_mid_high": 0.3318894031172905,
+    "rho_low_high": 0.05963912274486853
+   },
+   "ko-KR": {
+    "n": {
+     "1-4": 16,
+     "5-19": 12,
+     "20+": 43
+    },
+    "rho_low_mid": 0.6184823841493028,
+    "rho_mid_high": 0.6698694981517833,
+    "rho_low_high": 0.48628689929403446
+   },
+   "en-US": {
+    "n": {
+     "1-4": 33,
+     "5-19": 70,
+     "20+": 162
+    },
+    "rho_low_mid": 0.7206259267437946,
+    "rho_mid_high": 0.8005339573308929,
+    "rho_low_high": 0.5313308590095358
+   },
+   "es": {
+    "n": {
+     "1-4": 14,
+     "5-19": 28,
+     "20+": 60
+    },
+    "rho_low_mid": 0.5005882415350592,
+    "rho_mid_high": 0.7974235541801111,
+    "rho_low_high": 0.46522669721505083
+   }
+  }
+ },
+ "eda_similar": {
+  "n_titles_auc": 847,
+  "E7_reference": {
+   "base": {
+    "mean": 0.655871843811364,
+    "ci": [
+     0.6388635314192983,
+     0.6730567018511349
+    ],
+    "by_year": {
+     "2022": 0.6701755735522049,
+     "2023": 0.641187756398016,
+     "2024": 0.6609519435872749,
+     "2025": 0.6516842134905427
+    }
+   },
+   "lang_all": {
+    "mean": 0.8380534736582178,
+    "ci": [
+     0.8253785087129168,
+     0.8476623502888473
+    ],
+    "by_year": {
+     "2022": 0.7990665556798153,
+     "2023": 0.8391880525571748,
+     "2024": 0.8450954797618586,
+     "2025": 0.8654101978858325
+    }
+   }
+  },
+  "E7b_reach": {
+   "L": {
+    "rho_all": 0.22335279217584142,
+    "rho_within_year_mean": 0.18188152532506924
+   },
+   "G": {
+    "rho_all": 0.4251907092793602,
+    "rho_within_year_mean": 0.3788730463697411
+   },
+   "T": {
+    "rho_all": 0.3882402740091469,
+    "rho_within_year_mean": 0.35422122148598917
+   },
+   "L+G": {
+    "rho_all": 0.49214783142308877,
+    "rho_within_year_mean": 0.4641703760603618
+   },
+   "L+T": {
+    "rho_all": 0.40051135156993617,
+    "rho_within_year_mean": 0.3857539230915415
+   },
+   "G+T": {
+    "rho_all": 0.4509912864888225,
+    "rho_within_year_mean": 0.41908158526745576
+   },
+   "L+G+T": {
+    "rho_all": 0.5280988553710786,
+    "rho_within_year_mean": 0.5110644917435856
+   },
+   "lang_all": {
+    "rho_all": 0.23047301755517327,
+    "rho_within_year_mean": 0.14104355989769884
+   },
+   "history_all": {
+    "rho_all": 0.16751390432989063,
+    "rho_within_year_mean": 0.0007799073545556052
+   }
+  },
+  "E7_similarity": {
+   "curve": [
+    {
+     "variant": "L",
+     "k": 1,
+     "auc": 0.7291,
+     "auc_2022": 0.7291,
+     "auc_2023": 0.702,
+     "auc_2024": 0.7309,
+     "auc_2025": 0.7519
+    },
+    {
+     "variant": "L",
+     "k": 2,
+     "auc": 0.7648,
+     "auc_2022": 0.7475,
+     "auc_2023": 0.7617,
+     "auc_2024": 0.7702,
+     "auc_2025": 0.778
+    },
+    {
+     "variant": "L",
+     "k": 3,
+     "auc": 0.7828,
+     "auc_2022": 0.7551,
+     "auc_2023": 0.7837,
+     "auc_2024": 0.7915,
+     "auc_2025": 0.7989
+    },
+    {
+     "variant": "L",
+     "k": 5,
+     "auc": 0.8076,
+     "auc_2022": 0.771,
+     "auc_2023": 0.8031,
+     "auc_2024": 0.8219,
+     "auc_2025": 0.8312
+    },
+    {
+     "variant": "L",
+     "k": 7,
+     "auc": 0.8141,
+     "auc_2022": 0.7685,
+     "auc_2023": 0.8109,
+     "auc_2024": 0.835,
+     "auc_2025": 0.8384
+    },
+    {
+     "variant": "L",
+     "k": 10,
+     "auc": 0.8227,
+     "auc_2022": 0.7791,
+     "auc_2023": 0.8224,
+     "auc_2024": 0.8394,
+     "auc_2025": 0.8466
+    },
+    {
+     "variant": "L",
+     "k": 15,
+     "auc": 0.8308,
+     "auc_2022": 0.7856,
+     "auc_2023": 0.8358,
+     "auc_2024": 0.8479,
+     "auc_2025": 0.8513
+    },
+    {
+     "variant": "L",
+     "k": 20,
+     "auc": 0.8295,
+     "auc_2022": 0.783,
+     "auc_2023": 0.8368,
+     "auc_2024": 0.837,
+     "auc_2025": 0.8576
+    },
+    {
+     "variant": "L",
+     "k": 30,
+     "auc": 0.8284,
+     "auc_2022": 0.7727,
+     "auc_2023": 0.8389,
+     "auc_2024": 0.8388,
+     "auc_2025": 0.8593
+    },
+    {
+     "variant": "L",
+     "k": 50,
+     "auc": 0.8122,
+     "auc_2022": 0.7492,
+     "auc_2023": 0.8104,
+     "auc_2024": 0.8305,
+     "auc_2025": 0.8535
+    },
+    {
+     "variant": "G",
+     "k": 1,
+     "auc": 0.6625,
+     "auc_2022": 0.6624,
+     "auc_2023": 0.6539,
+     "auc_2024": 0.6645,
+     "auc_2025": 0.6684
+    },
+    {
+     "variant": "G",
+     "k": 2,
+     "auc": 0.6737,
+     "auc_2022": 0.6736,
+     "auc_2023": 0.6602,
+     "auc_2024": 0.688,
+     "auc_2025": 0.6728
+    },
+    {
+     "variant": "G",
+     "k": 3,
+     "auc": 0.6804,
+     "auc_2022": 0.674,
+     "auc_2023": 0.6714,
+     "auc_2024": 0.6938,
+     "auc_2025": 0.682
+    },
+    {
+     "variant": "G",
+     "k": 5,
+     "auc": 0.6908,
+     "auc_2022": 0.6825,
+     "auc_2023": 0.6778,
+     "auc_2024": 0.7058,
+     "auc_2025": 0.6962
+    },
+    {
+     "variant": "G",
+     "k": 7,
+     "auc": 0.6981,
+     "auc_2022": 0.6815,
+     "auc_2023": 0.691,
+     "auc_2024": 0.7118,
+     "auc_2025": 0.7068
+    },
+    {
+     "variant": "G",
+     "k": 10,
+     "auc": 0.7014,
+     "auc_2022": 0.6792,
+     "auc_2023": 0.6969,
+     "auc_2024": 0.7153,
+     "auc_2025": 0.7126
+    },
+    {
+     "variant": "G",
+     "k": 15,
+     "auc": 0.7039,
+     "auc_2022": 0.6714,
+     "auc_2023": 0.7071,
+     "auc_2024": 0.7255,
+     "auc_2025": 0.7102
+    },
+    {
+     "variant": "G",
+     "k": 20,
+     "auc": 0.712,
+     "auc_2022": 0.6883,
+     "auc_2023": 0.7174,
+     "auc_2024": 0.7229,
+     "auc_2025": 0.7183
+    },
+    {
+     "variant": "G",
+     "k": 30,
+     "auc": 0.7171,
+     "auc_2022": 0.6942,
+     "auc_2023": 0.72,
+     "auc_2024": 0.7313,
+     "auc_2025": 0.722
+    },
+    {
+     "variant": "G",
+     "k": 50,
+     "auc": 0.724,
+     "auc_2022": 0.7051,
+     "auc_2023": 0.7162,
+     "auc_2024": 0.7403,
+     "auc_2025": 0.733
+    },
+    {
+     "variant": "T",
+     "k": 1,
+     "auc": 0.6655,
+     "auc_2022": 0.67,
+     "auc_2023": 0.6509,
+     "auc_2024": 0.6633,
+     "auc_2025": 0.6768
+    },
+    {
+     "variant": "T",
+     "k": 2,
+     "auc": 0.6741,
+     "auc_2022": 0.6741,
+     "auc_2023": 0.6651,
+     "auc_2024": 0.6757,
+     "auc_2025": 0.6807
+    },
+    {
+     "variant": "T",
+     "k": 3,
+     "auc": 0.6762,
+     "auc_2022": 0.6722,
+     "auc_2023": 0.6704,
+     "auc_2024": 0.6849,
+     "auc_2025": 0.6771
+    },
+    {
+     "variant": "T",
+     "k": 5,
+     "auc": 0.6887,
+     "auc_2022": 0.6733,
+     "auc_2023": 0.6878,
+     "auc_2024": 0.6997,
+     "auc_2025": 0.6934
+    },
+    {
+     "variant": "T",
+     "k": 7,
+     "auc": 0.6924,
+     "auc_2022": 0.677,
+     "auc_2023": 0.6858,
+     "auc_2024": 0.7039,
+     "auc_2025": 0.7017
+    },
+    {
+     "variant": "T",
+     "k": 10,
+     "auc": 0.7026,
+     "auc_2022": 0.6782,
+     "auc_2023": 0.6961,
+     "auc_2024": 0.7133,
+     "auc_2025": 0.7204
+    },
+    {
+     "variant": "T",
+     "k": 15,
+     "auc": 0.7022,
+     "auc_2022": 0.6778,
+     "auc_2023": 0.7,
+     "auc_2024": 0.7107,
+     "auc_2025": 0.7184
+    },
+    {
+     "variant": "T",
+     "k": 20,
+     "auc": 0.7024,
+     "auc_2022": 0.6865,
+     "auc_2023": 0.7005,
+     "auc_2024": 0.7068,
+     "auc_2025": 0.7141
+    },
+    {
+     "variant": "T",
+     "k": 30,
+     "auc": 0.7089,
+     "auc_2022": 0.6954,
+     "auc_2023": 0.7048,
+     "auc_2024": 0.7161,
+     "auc_2025": 0.7182
+    },
+    {
+     "variant": "T",
+     "k": 50,
+     "auc": 0.7101,
+     "auc_2022": 0.6957,
+     "auc_2023": 0.7063,
+     "auc_2024": 0.719,
+     "auc_2025": 0.7184
+    },
+    {
+     "variant": "L+G",
+     "k": 1,
+     "auc": 0.7357,
+     "auc_2022": 0.7191,
+     "auc_2023": 0.7111,
+     "auc_2024": 0.7539,
+     "auc_2025": 0.7561
+    },
+    {
+     "variant": "L+G",
+     "k": 2,
+     "auc": 0.77,
+     "auc_2022": 0.7401,
+     "auc_2023": 0.7411,
+     "auc_2024": 0.7974,
+     "auc_2025": 0.7978
+    },
+    {
+     "variant": "L+G",
+     "k": 3,
+     "auc": 0.7904,
+     "auc_2022": 0.7551,
+     "auc_2023": 0.7703,
+     "auc_2024": 0.8089,
+     "auc_2025": 0.8231
+    },
+    {
+     "variant": "L+G",
+     "k": 5,
+     "auc": 0.8188,
+     "auc_2022": 0.7718,
+     "auc_2023": 0.811,
+     "auc_2024": 0.8312,
+     "auc_2025": 0.8565
+    },
+    {
+     "variant": "L+G",
+     "k": 7,
+     "auc": 0.8258,
+     "auc_2022": 0.7803,
+     "auc_2023": 0.817,
+     "auc_2024": 0.84,
+     "auc_2025": 0.8613
+    },
+    {
+     "variant": "L+G",
+     "k": 10,
+     "auc": 0.8315,
+     "auc_2022": 0.7755,
+     "auc_2023": 0.834,
+     "auc_2024": 0.8451,
+     "auc_2025": 0.8669
+    },
+    {
+     "variant": "L+G",
+     "k": 15,
+     "auc": 0.8381,
+     "auc_2022": 0.7824,
+     "auc_2023": 0.8425,
+     "auc_2024": 0.8446,
+     "auc_2025": 0.8779
+    },
+    {
+     "variant": "L+G",
+     "k": 20,
+     "auc": 0.8376,
+     "auc_2022": 0.7801,
+     "auc_2023": 0.8452,
+     "auc_2024": 0.8428,
+     "auc_2025": 0.8773
+    },
+    {
+     "variant": "L+G",
+     "k": 30,
+     "auc": 0.8346,
+     "auc_2022": 0.7744,
+     "auc_2023": 0.8411,
+     "auc_2024": 0.8439,
+     "auc_2025": 0.8741
+    },
+    {
+     "variant": "L+G",
+     "k": 50,
+     "auc": 0.8228,
+     "auc_2022": 0.757,
+     "auc_2023": 0.8261,
+     "auc_2024": 0.8376,
+     "auc_2025": 0.8649
+    },
+    {
+     "variant": "L+T",
+     "k": 1,
+     "auc": 0.7258,
+     "auc_2022": 0.7169,
+     "auc_2023": 0.7161,
+     "auc_2024": 0.7229,
+     "auc_2025": 0.7452
+    },
+    {
+     "variant": "L+T",
+     "k": 2,
+     "auc": 0.758,
+     "auc_2022": 0.742,
+     "auc_2023": 0.7533,
+     "auc_2024": 0.7623,
+     "auc_2025": 0.7729
+    },
+    {
+     "variant": "L+T",
+     "k": 3,
+     "auc": 0.7799,
+     "auc_2022": 0.7581,
+     "auc_2023": 0.7741,
+     "auc_2024": 0.7945,
+     "auc_2025": 0.7912
+    },
+    {
+     "variant": "L+T",
+     "k": 5,
+     "auc": 0.8055,
+     "auc_2022": 0.7741,
+     "auc_2023": 0.8032,
+     "auc_2024": 0.8234,
+     "auc_2025": 0.8192
+    },
+    {
+     "variant": "L+T",
+     "k": 7,
+     "auc": 0.8236,
+     "auc_2022": 0.7867,
+     "auc_2023": 0.8238,
+     "auc_2024": 0.8397,
+     "auc_2025": 0.8416
+    },
+    {
+     "variant": "L+T",
+     "k": 10,
+     "auc": 0.8341,
+     "auc_2022": 0.7942,
+     "auc_2023": 0.8373,
+     "auc_2024": 0.8404,
+     "auc_2025": 0.8612
+    },
+    {
+     "variant": "L+T",
+     "k": 15,
+     "auc": 0.8388,
+     "auc_2022": 0.7885,
+     "auc_2023": 0.8447,
+     "auc_2024": 0.8482,
+     "auc_2025": 0.8698
+    },
+    {
+     "variant": "L+T",
+     "k": 20,
+     "auc": 0.8404,
+     "auc_2022": 0.7864,
+     "auc_2023": 0.848,
+     "auc_2024": 0.8474,
+     "auc_2025": 0.8753
+    },
+    {
+     "variant": "L+T",
+     "k": 30,
+     "auc": 0.8349,
+     "auc_2022": 0.7731,
+     "auc_2023": 0.8461,
+     "auc_2024": 0.8447,
+     "auc_2025": 0.8713
+    },
+    {
+     "variant": "L+T",
+     "k": 50,
+     "auc": 0.8242,
+     "auc_2022": 0.7527,
+     "auc_2023": 0.8289,
+     "auc_2024": 0.8416,
+     "auc_2025": 0.868
+    },
+    {
+     "variant": "G+T",
+     "k": 1,
+     "auc": 0.6643,
+     "auc_2022": 0.6653,
+     "auc_2023": 0.6423,
+     "auc_2024": 0.6797,
+     "auc_2025": 0.6691
+    },
+    {
+     "variant": "G+T",
+     "k": 2,
+     "auc": 0.6779,
+     "auc_2022": 0.6716,
+     "auc_2023": 0.6599,
+     "auc_2024": 0.6973,
+     "auc_2025": 0.6818
+    },
+    {
+     "variant": "G+T",
+     "k": 3,
+     "auc": 0.6898,
+     "auc_2022": 0.6762,
+     "auc_2023": 0.6763,
+     "auc_2024": 0.7134,
+     "auc_2025": 0.6923
+    },
+    {
+     "variant": "G+T",
+     "k": 5,
+     "auc": 0.7046,
+     "auc_2022": 0.6844,
+     "auc_2023": 0.6952,
+     "auc_2024": 0.7342,
+     "auc_2025": 0.7039
+    },
+    {
+     "variant": "G+T",
+     "k": 7,
+     "auc": 0.7099,
+     "auc_2022": 0.6848,
+     "auc_2023": 0.7048,
+     "auc_2024": 0.7358,
+     "auc_2025": 0.7134
+    },
+    {
+     "variant": "G+T",
+     "k": 10,
+     "auc": 0.7156,
+     "auc_2022": 0.6886,
+     "auc_2023": 0.709,
+     "auc_2024": 0.7369,
+     "auc_2025": 0.7261
+    },
+    {
+     "variant": "G+T",
+     "k": 15,
+     "auc": 0.7194,
+     "auc_2022": 0.6859,
+     "auc_2023": 0.7142,
+     "auc_2024": 0.7437,
+     "auc_2025": 0.7319
+    },
+    {
+     "variant": "G+T",
+     "k": 20,
+     "auc": 0.724,
+     "auc_2022": 0.6875,
+     "auc_2023": 0.7189,
+     "auc_2024": 0.7486,
+     "auc_2025": 0.7388
+    },
+    {
+     "variant": "G+T",
+     "k": 30,
+     "auc": 0.7283,
+     "auc_2022": 0.7031,
+     "auc_2023": 0.7177,
+     "auc_2024": 0.7565,
+     "auc_2025": 0.7345
+    },
+    {
+     "variant": "G+T",
+     "k": 50,
+     "auc": 0.7312,
+     "auc_2022": 0.7038,
+     "auc_2023": 0.7258,
+     "auc_2024": 0.7534,
+     "auc_2025": 0.7401
+    },
+    {
+     "variant": "L+G+T",
+     "k": 1,
+     "auc": 0.7352,
+     "auc_2022": 0.7164,
+     "auc_2023": 0.7222,
+     "auc_2024": 0.7444,
+     "auc_2025": 0.7555
+    },
+    {
+     "variant": "L+G+T",
+     "k": 2,
+     "auc": 0.7686,
+     "auc_2022": 0.7333,
+     "auc_2023": 0.7729,
+     "auc_2024": 0.7764,
+     "auc_2025": 0.789
+    },
+    {
+     "variant": "L+G+T",
+     "k": 3,
+     "auc": 0.7934,
+     "auc_2022": 0.7551,
+     "auc_2023": 0.7857,
+     "auc_2024": 0.8077,
+     "auc_2025": 0.8213
+    },
+    {
+     "variant": "L+G+T",
+     "k": 5,
+     "auc": 0.8171,
+     "auc_2022": 0.7666,
+     "auc_2023": 0.8076,
+     "auc_2024": 0.8321,
+     "auc_2025": 0.857
+    },
+    {
+     "variant": "L+G+T",
+     "k": 7,
+     "auc": 0.8284,
+     "auc_2022": 0.7804,
+     "auc_2023": 0.8185,
+     "auc_2024": 0.8443,
+     "auc_2025": 0.8657
+    },
+    {
+     "variant": "L+G+T",
+     "k": 10,
+     "auc": 0.831,
+     "auc_2022": 0.7809,
+     "auc_2023": 0.8264,
+     "auc_2024": 0.8473,
+     "auc_2025": 0.8651
+    },
+    {
+     "variant": "L+G+T",
+     "k": 15,
+     "auc": 0.8328,
+     "auc_2022": 0.7754,
+     "auc_2023": 0.8296,
+     "auc_2024": 0.8471,
+     "auc_2025": 0.8739
+    },
+    {
+     "variant": "L+G+T",
+     "k": 20,
+     "auc": 0.8316,
+     "auc_2022": 0.7764,
+     "auc_2023": 0.8278,
+     "auc_2024": 0.8431,
+     "auc_2025": 0.8738
+    },
+    {
+     "variant": "L+G+T",
+     "k": 30,
+     "auc": 0.8286,
+     "auc_2022": 0.7683,
+     "auc_2023": 0.8251,
+     "auc_2024": 0.8436,
+     "auc_2025": 0.8719
+    },
+    {
+     "variant": "L+G+T",
+     "k": 50,
+     "auc": 0.8181,
+     "auc_2022": 0.7524,
+     "auc_2023": 0.813,
+     "auc_2024": 0.8383,
+     "auc_2025": 0.8631
+    }
+   ],
+   "best": {
+    "variant": "L+T",
+    "k": "20",
+    "auc": 0.8403741140979377,
+    "auc_2022": 0.7863751467392222,
+    "auc_2023": 0.8480345277671911,
+    "auc_2024": 0.8473804436885088,
+    "auc_2025": 0.8753452598912818
+   },
+   "rule_pick": {
+    "variant": "L+G",
+    "k": 15,
+    "auc": 0.8380928770311141
+   },
+   "smallest_k_within_0005_per_variant": {
+    "L": 15,
+    "G": 50,
+    "T": 30,
+    "L+G": 15,
+    "L+T": 15,
+    "G+T": 30,
+    "L+G+T": 7
+   },
+   "at_k10": {
+    "L": {
+     "mean": 0.8227033972185692,
+     "ci": [
+      0.8113200370915107,
+      0.8334908139725632
+     ],
+     "by_year": {
+      "2022": 0.7791400218262191,
+      "2023": 0.8224285400777699,
+      "2024": 0.839417532635455,
+      "2025": 0.8466081991874946
+     }
+    },
+    "G": {
+     "mean": 0.7014030496065798,
+     "ci": [
+      0.6856655403336986,
+      0.7175191001989414
+     ],
+     "by_year": {
+      "2022": 0.6792194854670675,
+      "2023": 0.6969014933504946,
+      "2024": 0.7152871571110594,
+      "2025": 0.7125915987503423
+     }
+    },
+    "T": {
+     "mean": 0.7025923822248603,
+     "ci": [
+      0.6875435015032195,
+      0.7177473908494739
+     ],
+     "by_year": {
+      "2022": 0.6782252945083012,
+      "2023": 0.6960856355477422,
+      "2024": 0.7133092380594834,
+      "2025": 0.7204496315241069
+     }
+    },
+    "L+G": {
+     "mean": 0.8315025219951981,
+     "ci": [
+      0.8205165792905285,
+      0.8424362628563182
+     ],
+     "by_year": {
+      "2022": 0.7755126773619817,
+      "2023": 0.8339649462137404,
+      "2024": 0.845129334138945,
+      "2025": 0.8668826324255194
+     }
+    },
+    "L+T": {
+     "mean": 0.8341493682324155,
+     "ci": [
+      0.8231772809309355,
+      0.8443596401821606
+     ],
+     "by_year": {
+      "2022": 0.7942416777482355,
+      "2023": 0.8373318764924306,
+      "2024": 0.8404359232126585,
+      "2025": 0.8612181496637262
+     }
+    },
+    "G+T": {
+     "mean": 0.7155726998133418,
+     "ci": [
+      0.7004287354080015,
+      0.7302700253263555
+     ],
+     "by_year": {
+      "2022": 0.6886209625854431,
+      "2023": 0.7089670726919097,
+      "2024": 0.7369459973616442,
+      "2025": 0.726063464698917
+     }
+    },
+    "L+G+T": {
+     "mean": 0.8309978830019988,
+     "ci": [
+      0.8201749918431432,
+      0.8421129244792326
+     ],
+     "by_year": {
+      "2022": 0.780853705144938,
+      "2023": 0.8264042074713247,
+      "2024": 0.8472674983451924,
+      "2025": 0.8651003384205597
+     }
+    }
+   },
+   "diff_LGT_minus_LG_k10": {
+    "mean": -0.000504638993199188,
+    "ci": [
+     -0.007143091372792144,
+     0.005530576379219373
+    ],
+    "n": 847
+   },
+   "diff_LG_k10_minus_lang_all": {
+    "mean": -0.00589672630516818,
+    "ci": [
+     -0.013581393963382178,
+     0.002312079477618615
+    ],
+    "n": 844
+   },
+   "diff_LT_k15_minus_lang_all": {
+    "mean": 0.000978179665581687,
+    "ci": [
+     -0.00520596850624129,
+     0.0076894429246494944
+    ],
+    "n": 844
+   },
+   "diff_LG_k15_minus_L_k15": {
+    "mean": 0.00724705955513431,
+    "ci": [
+     -0.0005873683653084847,
+     0.015090917288649135
+    ],
+    "n": 847
+   }
+  },
+  "E8_signals": {
+   "correlation": {
+    "base": {
+     "base": 1.0,
+     "same_lang": 0.0758,
+     "same_region": 0.0597,
+     "lang_hist": 0.6395,
+     "origin_hist": 0.6492,
+     "genre_hist": 0.7951,
+     "nn_LG": 0.423,
+     "nn_LGT": 0.4277
+    },
+    "same_lang": {
+     "base": 0.0758,
+     "same_lang": 1.0,
+     "same_region": 0.1595,
+     "lang_hist": 0.3162,
+     "origin_hist": 0.2322,
+     "genre_hist": 0.0499,
+     "nn_LG": 0.2094,
+     "nn_LGT": 0.2242
+    },
+    "same_region": {
+     "base": 0.0597,
+     "same_lang": 0.1595,
+     "same_region": 1.0,
+     "lang_hist": 0.2913,
+     "origin_hist": 0.3224,
+     "genre_hist": 0.0511,
+     "nn_LG": 0.2641,
+     "nn_LGT": 0.2504
+    },
+    "lang_hist": {
+     "base": 0.6395,
+     "same_lang": 0.3162,
+     "same_region": 0.2913,
+     "lang_hist": 1.0,
+     "origin_hist": 0.9399,
+     "genre_hist": 0.578,
+     "nn_LG": 0.7125,
+     "nn_LGT": 0.685
+    },
+    "origin_hist": {
+     "base": 0.6492,
+     "same_lang": 0.2322,
+     "same_region": 0.3224,
+     "lang_hist": 0.9399,
+     "origin_hist": 1.0,
+     "genre_hist": 0.5957,
+     "nn_LG": 0.7175,
+     "nn_LGT": 0.6862
+    },
+    "genre_hist": {
+     "base": 0.7951,
+     "same_lang": 0.0499,
+     "same_region": 0.0511,
+     "lang_hist": 0.578,
+     "origin_hist": 0.5957,
+     "genre_hist": 1.0,
+     "nn_LG": 0.5548,
+     "nn_LGT": 0.5555
+    },
+    "nn_LG": {
+     "base": 0.423,
+     "same_lang": 0.2094,
+     "same_region": 0.2641,
+     "lang_hist": 0.7125,
+     "origin_hist": 0.7175,
+     "genre_hist": 0.5548,
+     "nn_LG": 1.0,
+     "nn_LGT": 0.7815
+    },
+    "nn_LGT": {
+     "base": 0.4277,
+     "same_lang": 0.2242,
+     "same_region": 0.2504,
+     "lang_hist": 0.685,
+     "origin_hist": 0.6862,
+     "genre_hist": 0.5555,
+     "nn_LG": 0.7815,
+     "nn_LGT": 1.0
+    }
+   },
+   "single_auc": [
+    {
+     "signal": "base",
+     "mean": 0.6559,
+     "ci_lo": 0.6389,
+     "ci_hi": 0.6731,
+     "auc_2022": 0.6702,
+     "auc_2023": 0.6412,
+     "auc_2024": 0.661,
+     "auc_2025": 0.6517
+    },
+    {
+     "signal": "same_lang",
+     "mean": 0.5895,
+     "ci_lo": 0.5797,
+     "ci_hi": 0.5994,
+     "auc_2022": 0.6017,
+     "auc_2023": 0.589,
+     "auc_2024": 0.5787,
+     "auc_2025": 0.589
+    },
+    {
+     "signal": "same_region",
+     "mean": 0.6358,
+     "ci_lo": 0.6246,
+     "ci_hi": 0.6465,
+     "auc_2022": 0.607,
+     "auc_2023": 0.6375,
+     "auc_2024": 0.6382,
+     "auc_2025": 0.6579
+    },
+    {
+     "signal": "lang_hist",
+     "mean": 0.8381,
+     "ci_lo": 0.8268,
+     "ci_hi": 0.8488,
+     "auc_2022": 0.799,
+     "auc_2023": 0.8395,
+     "auc_2024": 0.8449,
+     "auc_2025": 0.8657
+    },
+    {
+     "signal": "origin_hist",
+     "mean": 0.8462,
+     "ci_lo": 0.8351,
+     "ci_hi": 0.8566,
+     "auc_2022": 0.801,
+     "auc_2023": 0.8522,
+     "auc_2024": 0.8567,
+     "auc_2025": 0.8714
+    },
+    {
+     "signal": "genre_hist",
+     "mean": 0.7186,
+     "ci_lo": 0.7018,
+     "ci_hi": 0.7348,
+     "auc_2022": 0.6999,
+     "auc_2023": 0.7157,
+     "auc_2024": 0.7332,
+     "auc_2025": 0.7246
+    },
+    {
+     "signal": "nn_LG",
+     "mean": 0.8208,
+     "ci_lo": 0.8103,
+     "ci_hi": 0.8313,
+     "auc_2022": 0.7569,
+     "auc_2023": 0.8254,
+     "auc_2024": 0.8368,
+     "auc_2025": 0.859
+    },
+    {
+     "signal": "nn_LGT",
+     "mean": 0.8195,
+     "ci_lo": 0.8091,
+     "ci_hi": 0.8301,
+     "auc_2022": 0.7573,
+     "auc_2023": 0.8212,
+     "auc_2024": 0.8402,
+     "auc_2025": 0.8548
+    }
+   ],
+   "shrinkage": [
+    {
+     "signal": "lang_hist",
+     "m": 1,
+     "auc": 0.8383
+    },
+    {
+     "signal": "lang_hist",
+     "m": 5,
+     "auc": 0.8381
+    },
+    {
+     "signal": "lang_hist",
+     "m": 20,
+     "auc": 0.8277
+    },
+    {
+     "signal": "origin_hist",
+     "m": 1,
+     "auc": 0.8463
+    },
+    {
+     "signal": "origin_hist",
+     "m": 5,
+     "auc": 0.8462
+    },
+    {
+     "signal": "origin_hist",
+     "m": 20,
+     "auc": 0.8338
+    },
+    {
+     "signal": "genre_hist",
+     "m": 1,
+     "auc": 0.7189
+    },
+    {
+     "signal": "genre_hist",
+     "m": 5,
+     "auc": 0.7186
+    },
+    {
+     "signal": "genre_hist",
+     "m": 20,
+     "auc": 0.7167
+    }
+   ],
+   "m_rule": {
+    "genre_hist": 1,
+    "lang_hist": 1,
+    "origin_hist": 1
+   },
+   "sparsity": {
+    "same_lang_median": 79.0,
+    "same_lang_under5": 0.08139534883720931,
+    "same_lang_under20": 0.24508050089445438,
+    "same_origin_under5": 0.12432915921288014,
+    "history_by_year": {
+     "2022": 244.0,
+     "2023": 554.0,
+     "2024": 760.0,
+     "2025": 1011.0
+    }
+   }
+  },
+  "E9_lead": {
+   "lead": {
+    "tmdb_id": 273977,
+    "name": "The Art of Sarah",
+    "original_name": "레이디 두아",
+    "genres": "Crime|Mystery|Drama",
+    "release": "2026-02-13",
+    "qs": "2026-01-01"
+   },
+   "history_titles": 1232,
+   "comparables": [
+    {
+     "method": "Genre only (G)",
+     "rank": 1,
+     "tmdb_id": 247756,
+     "name": "The Monster of Florence",
+     "lang": "it",
+     "origin": "IT",
+     "genres": "Crime|Mystery|Drama",
+     "release": "2025-10-22",
+     "L": 0.0,
+     "G": 1.0,
+     "T": 0.957,
+     "overseas_entered": 84,
+     "top_regions": "Europe 32, LatAm 23, MENA 12"
+    },
+    {
+     "method": "Genre only (G)",
+     "rank": 2,
+     "tmdb_id": 252135,
+     "name": "The Resurrected",
+     "lang": "zh",
+     "origin": "TW",
+     "genres": "Crime|Drama|Mystery",
+     "release": "2025-10-09",
+     "L": 0.0,
+     "G": 1.0,
+     "T": 0.696,
+     "overseas_entered": 5,
+     "top_regions": "EAsia 5"
+    },
+    {
+     "method": "Genre only (G)",
+     "rank": 3,
+     "tmdb_id": 280888,
+     "name": "Two Graves",
+     "lang": "es",
+     "origin": "ES",
+     "genres": "Mystery|Crime|Drama",
+     "release": "2025-08-29",
+     "L": 0.0,
+     "G": 1.0,
+     "T": 0.984,
+     "overseas_entered": 84,
+     "top_regions": "Europe 31, LatAm 23, MENA 12"
+    },
+    {
+     "method": "Genre only (G)",
+     "rank": 4,
+     "tmdb_id": 247831,
+     "name": "Mandala Murders",
+     "lang": "hi",
+     "origin": "IN",
+     "genres": "Crime|Drama|Mystery",
+     "release": "2025-07-25",
+     "L": 0.0,
+     "G": 1.0,
+     "T": 1.0,
+     "overseas_entered": 16,
+     "top_regions": "MENA 6, SAsia 4, Oceania 2"
+    },
+    {
+     "method": "Genre only (G)",
+     "rank": 5,
+     "tmdb_id": 272466,
+     "name": "Under a Dark Sun",
+     "lang": "fr",
+     "origin": "FR",
+     "genres": "Crime|Mystery|Drama",
+     "release": "2025-07-09",
+     "L": 0.0,
+     "G": 1.0,
+     "T": 0.864,
+     "overseas_entered": 78,
+     "top_regions": "Europe 31, LatAm 23, MENA 12"
+    },
+    {
+     "method": "Language + genre + synopsis (L+G+T)",
+     "rank": 1,
+     "tmdb_id": 212553,
+     "name": "The Bequeathed",
+     "lang": "ko",
+     "origin": "KR",
+     "genres": "Drama|Mystery|Crime",
+     "release": "2024-01-19",
+     "L": 1.0,
+     "G": 1.0,
+     "T": 0.989,
+     "overseas_entered": 28,
+     "top_regions": "MENA 8, EAsia 8, Europe 4"
+    },
+    {
+     "method": "Language + genre + synopsis (L+G+T)",
+     "rank": 2,
+     "tmdb_id": 110356,
+     "name": "My Name",
+     "lang": "ko",
+     "origin": "KR",
+     "genres": "Crime|Drama|Mystery",
+     "release": "2021-10-15",
+     "L": 1.0,
+     "G": 1.0,
+     "T": 0.942,
+     "overseas_entered": 90,
+     "top_regions": "Europe 31, LatAm 23, MENA 12"
+    },
+    {
+     "method": "Language + genre + synopsis (L+G+T)",
+     "rank": 3,
+     "tmdb_id": 112837,
+     "name": "Somebody",
+     "lang": "ko",
+     "origin": "KR",
+     "genres": "Drama|Crime|Mystery",
+     "release": "2022-11-18",
+     "L": 1.0,
+     "G": 1.0,
+     "T": 0.939,
+     "overseas_entered": 10,
+     "top_regions": "EAsia 9, SAsia 1"
+    },
+    {
+     "method": "Language + genre + synopsis (L+G+T)",
+     "rank": 4,
+     "tmdb_id": 219652,
+     "name": "The Frog",
+     "lang": "ko",
+     "origin": "KR",
+     "genres": "Mystery|Crime|Drama",
+     "release": "2024-08-23",
+     "L": 1.0,
+     "G": 1.0,
+     "T": 0.891,
+     "overseas_entered": 38,
+     "top_regions": "LatAm 13, MENA 9, EAsia 9"
+    },
+    {
+     "method": "Language + genre + synopsis (L+G+T)",
+     "rank": 5,
+     "tmdb_id": 202783,
+     "name": "A Killer Paradox",
+     "lang": "ko",
+     "origin": "KR",
+     "genres": "Crime|Comedy|Mystery|Drama",
+     "release": "2024-02-09",
+     "L": 1.0,
+     "G": 0.75,
+     "T": 0.924,
+     "overseas_entered": 43,
+     "top_regions": "LatAm 12, MENA 9, EAsia 9"
+    }
+   ]
+  }
+ }
+}

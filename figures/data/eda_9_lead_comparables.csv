@@ -1,0 +1,11 @@
+﻿method,rank,tmdb_id,name,original_name,lang,origin,genres,release,L,G,T,overseas_entered,top_regions
+Genre only (G),1,247756,The Monster of Florence,Il Mostro,it,IT,Crime|Mystery|Drama,2025-10-22,0.0,1.0,0.9567346938775511,84,"Europe 32, LatAm 23, MENA 12"
+Genre only (G),2,252135,The Resurrected,回魂計,zh,TW,Crime|Drama|Mystery,2025-10-09,0.0,1.0,0.6955102040816327,5,EAsia 5
+Genre only (G),3,280888,Two Graves,Dos tumbas,es,ES,Mystery|Crime|Drama,2025-08-29,0.0,1.0,0.9836734693877551,84,"Europe 31, LatAm 23, MENA 12"
+Genre only (G),4,247831,Mandala Murders,मंडला मर्डर्स,hi,IN,Crime|Drama|Mystery,2025-07-25,0.0,1.0,1.0,16,"MENA 6, SAsia 4, Oceania 2"
+Genre only (G),5,272466,Under a Dark Sun,Soleil noir,fr,FR,Crime|Mystery|Drama,2025-07-09,0.0,1.0,0.8644897959183674,78,"Europe 31, LatAm 23, MENA 12"
+Language + genre + synopsis (L+G+T),1,212553,The Bequeathed,선산,ko,KR,Drama|Mystery|Crime,2024-01-19,1.0,1.0,0.9893877551020408,28,"MENA 8, EAsia 8, Europe 4"
+Language + genre + synopsis (L+G+T),2,110356,My Name,마이 네임,ko,KR,Crime|Drama|Mystery,2021-10-15,1.0,1.0,0.9420408163265306,90,"Europe 31, LatAm 23, MENA 12"
+Language + genre + synopsis (L+G+T),3,112837,Somebody,썸바디,ko,KR,Drama|Crime|Mystery,2022-11-18,1.0,1.0,0.9387755102040817,10,"EAsia 9, SAsia 1"
+Language + genre + synopsis (L+G+T),4,219652,The Frog,아무도 없는 숲속에서,ko,KR,Mystery|Crime|Drama,2024-08-23,1.0,1.0,0.8906122448979592,38,"LatAm 13, MENA 9, EAsia 9"
+Language + genre + synopsis (L+G+T),5,202783,A Killer Paradox,살인자ㅇ난감,ko,KR,Crime|Comedy|Mystery|Drama,2024-02-09,1.0,0.75,0.9240816326530612,43,"LatAm 12, MENA 9, EAsia 9"

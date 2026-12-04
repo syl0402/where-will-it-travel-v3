@@ -1,0 +1,87 @@
+﻿lang,a,b,rho
+en,Action & Adventure,Animation,0.8870729401460032
+en,Action & Adventure,Comedy,0.7012829575258097
+en,Action & Adventure,Crime,0.41574225760523154
+en,Action & Adventure,Documentary,0.27091037975549104
+en,Action & Adventure,Drama,0.6848009213110419
+en,Action & Adventure,Family,0.8552667431714169
+en,Action & Adventure,Kids,0.8024730552427557
+en,Action & Adventure,Mystery,0.5288323159130486
+en,Action & Adventure,Reality,0.41552891270747555
+en,Action & Adventure,Sci-Fi & Fantasy,0.9515733296869555
+en,Animation,Comedy,0.6790378497770584
+en,Animation,Crime,0.38093783683747995
+en,Animation,Documentary,0.2792270809377919
+en,Animation,Drama,0.6142347051042047
+en,Animation,Family,0.8566958911060575
+en,Animation,Kids,0.850700342702244
+en,Animation,Mystery,0.428701041679587
+en,Animation,Reality,0.42880231772368355
+en,Animation,Sci-Fi & Fantasy,0.8807773859649356
+en,Comedy,Crime,0.7972458322168705
+en,Comedy,Documentary,0.6822579709583999
+en,Comedy,Drama,0.9162579612044585
+en,Comedy,Family,0.7207474942909966
+en,Comedy,Kids,0.6286623316401633
+en,Comedy,Mystery,0.7760426661157052
+en,Comedy,Reality,0.820002567872539
+en,Comedy,Sci-Fi & Fantasy,0.6633220182412063
+en,Crime,Documentary,0.9624427387306397
+en,Crime,Drama,0.7698515094998881
+en,Crime,Family,0.48801147107528786
+en,Crime,Kids,0.42984779640726734
+en,Crime,Mystery,0.825173226812228
+en,Crime,Reality,0.8313450976430559
+en,Crime,Sci-Fi & Fantasy,0.3550893352774502
+en,Documentary,Drama,0.631809321371856
+en,Documentary,Family,0.36668558456103645
+en,Documentary,Kids,0.3205965623795496
+en,Documentary,Mystery,0.7512576740668364
+en,Documentary,Reality,0.7978015392952822
+en,Documentary,Sci-Fi & Fantasy,0.2249288908810392
+en,Drama,Family,0.6724893358143929
+en,Drama,Kids,0.5906830911798391
+en,Drama,Mystery,0.8496805927577944
+en,Drama,Reality,0.6874126640114073
+en,Drama,Sci-Fi & Fantasy,0.6362352150256899
+en,Family,Kids,0.9102914776111355
+en,Family,Mystery,0.532101295313844
+en,Family,Reality,0.47146329466185866
+en,Family,Sci-Fi & Fantasy,0.8087603596675521
+en,Kids,Mystery,0.4803103417151782
+en,Kids,Reality,0.42967372168559326
+en,Kids,Sci-Fi & Fantasy,0.738589805228978
+en,Mystery,Reality,0.5780976394920813
+en,Mystery,Sci-Fi & Fantasy,0.469283958653179
+en,Reality,Sci-Fi & Fantasy,0.36117820906833836
+es,Comedy,Crime,0.8352696726474401
+es,Comedy,Documentary,0.6285662880583485
+es,Comedy,Drama,0.9377726187585661
+es,Comedy,Mystery,0.7351041230108006
+es,Comedy,Reality,0.5490835434920016
+es,Crime,Documentary,0.523015653980671
+es,Crime,Drama,0.9299708114496272
+es,Crime,Mystery,0.8713680700003663
+es,Crime,Reality,0.5342317939707804
+es,Documentary,Drama,0.5828398422036023
+es,Documentary,Mystery,0.3899122078570602
+es,Documentary,Reality,0.5297242644282746
+es,Drama,Mystery,0.7975071128983445
+es,Drama,Reality,0.5706797967592693
+es,Mystery,Reality,0.46415649623774374
+ko,Comedy,Crime,0.9143795050583517
+ko,Comedy,Drama,0.9606637435746288
+ko,Comedy,Mystery,0.955419227905345
+ko,Comedy,Reality,0.41310508605167695
+ko,Crime,Drama,0.9620276293893839
+ko,Crime,Mystery,0.9621069450643338
+ko,Crime,Reality,0.4832839598554451
+ko,Drama,Mystery,0.9775845329949108
+ko,Drama,Reality,0.44316037250444124
+ko,Mystery,Reality,0.4690063864681919
+ja,Action & Adventure,Animation,0.5201880824169421
+ja,Action & Adventure,Drama,0.6453409475710035
+ja,Action & Adventure,Sci-Fi & Fantasy,0.7266749556426474
+ja,Animation,Drama,0.6230201602236577
+ja,Animation,Sci-Fi & Fantasy,0.8900459216411535
+ja,Drama,Sci-Fi & Fantasy,0.7211019817255214
