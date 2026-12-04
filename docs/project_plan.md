@@ -124,7 +124,7 @@ EDA는 데이터 소개가 아니라 Step 2의 결정 하나하나에 근거를 
 - Step 3의 같은 정보 조합 안 알고리즘별 차이와, 4 × 4 표에서 정보를 더한 이득이 알고리즘마다 어떻게 다른지(기술적 해석)가 이 가설과 관련된 자료를 준다. 공개 전 도달 범위 변수는 실제 도달 범위와 약하게만 관련되므로(E7b 0.14~0.51) 이득은 작거나 없을 수 있다. **트리·ANN이 LR보다 나아도 그 이유를 작품 수준 변수의 상호작용으로 단정하지 않는다.** "알고리즘 차이가 있다"까지만 말하고, 상호작용은 가능한 설명 중 하나로 둔다.
 
 ## 8. Step 3: 정보 × 알고리즘 비교
-- I1~I4 각각에 같은 특성 행렬, 같은 세 폴드로 네 알고리즘을 Train 작품에 학습한다. 칸마다 하이퍼파라미터는 합친 Validation Precision@10으로 고르고, 동점이면 더 단순한 설정.
+- I1~I4 각각에 같은 특성 행렬, 같은 세 폴드로 네 알고리즘을 Train 작품에 학습한다. 칸마다 하이퍼파라미터는 합친 Validation Precision@10으로 고르고, 정확한 동점이면 더 단순한 설정(더 강한 규제·더 작은 모델): LR은 C가 작은 쪽, RF는 min_samples_leaf가 큰 쪽 → max_features가 sqrt인 쪽, XGBoost는 max_depth가 작은 쪽 → n_estimators가 적은 쪽, ANN은 노드가 적은 쪽 → alpha가 큰 쪽.
 - 탐색 범위: LR C ∈ {0.01, 0.1, 1}; RF 500그루, max_features ∈ {sqrt, 0.5} × min_samples_leaf ∈ {50, 200}; XGBoost 학습률 0.05, subsample·colsample 0.8, max_depth ∈ {2, 4} × n_estimators ∈ {300, 800}; ANN 은닉층 1개, ReLU, Adam 0.001, 배치 512, 30 epoch 고정, 시드 5개 평균, 노드 ∈ {8, 16, 32} × alpha ∈ {0.01, 1}. 조기 종료 없음.
 - 지표: **Precision@10**(핵심, 0곳 진입작 포함), 작품 안 ROC-AUC·NDCG@10(보조), 연도별 Validation P@10(안정성), Train − Validation P@10(과적합 진단).
 - B0·B1의 검증 P@10도 같은 표에 보고한다(튜닝 없음, 선정에 쓰지 않음).

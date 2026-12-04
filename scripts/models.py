@@ -18,6 +18,10 @@ GRID = {"LR": [dict(C=x) for x in (0.01, 0.1, 1)],
 SIMPLEST = {"LR": dict(C=0.01), "RF": dict(max_features="sqrt", min_samples_leaf=200),
             "XGB": dict(max_depth=2, n_estimators=300), "ANN": dict(nodes=8, alpha=1)}
 SEEDS = range(5)
+# Tie rule within a cell (plan 8): prefer the simpler setting = stronger regularisation, smaller model. Lower key = simpler.
+SIMPLER = {"LR": lambda p: (p["C"],), "RF": lambda p: (-p["min_samples_leaf"], p["max_features"] != "sqrt"),
+           "XGB": lambda p: (p["max_depth"], p["n_estimators"]), "ANN": lambda p: (p["nodes"], -p["alpha"])}
+assert all(min(GRID[a], key=SIMPLER[a]) == SIMPLEST[a] for a in ALGS)
 
 
 def fit_predict(alg, p, Xtr, ytr, Xte):
