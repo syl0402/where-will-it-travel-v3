@@ -27,3 +27,4 @@
 | 수업 | course_guidelines.md, course_topics.md |
 
 실행(프로젝트 루트): `../where-will-it-travel/.venv/Scripts/python -u -X utf8 scripts/s0_prepare.py` → `s1_eda.py` → `s1_similar.py` → `s1_design_check.py` → `s1_data_audit.py` → `s1_sesoi_check.py` → `s2_features.py` → `s2_check.py`(약 2분) → `s3_tune.py`(약 14분, 칸별 저장·이어하기) → `s3_analyze.py` → `s4_select.py` → `s5_evaluate.py`(1회만, 재실행 거부; `--dry 폴더`는 가짜 결과 시험) → `s5_figures.py`
+- **발표 자료 (2026-12-04):** slides/Where_Will_It_Travel_v3_Slides_with_Script_KO.pdf (27쪽, 본 발표 16장 + 부록 10장, 배정 18:20, 대본 추정 17:50 @300음절/분). 확정 결과(results.json)만 사용, 새 모델·분석 없음. 스크립트 s7_deck_charts.py → s7_deck.py. 미커밋.

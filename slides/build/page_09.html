@@ -1,0 +1,19 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>@page{size:297mm 210mm;margin:0} *{box-sizing:border-box} body{margin:0;font-family:'Malgun Gothic','Segoe UI',sans-serif;color:#22261F}
+.pg{width:297mm;height:210mm;padding:9mm 11mm 7mm 11mm;display:flex;flex-direction:column;page-break-after:always;background:#fff}
+.hd{font-size:8pt;color:#6B7068;display:flex;justify-content:space-between;border-bottom:0.6pt solid #DCD8CE;padding-bottom:2mm;margin-bottom:4mm}
+.mn{flex:1;display:flex;gap:7mm;min-height:0}
+.lf{width:168mm;display:flex;flex-direction:column;gap:3mm;justify-content:flex-start}
+.lf img{width:100%;border:0.5pt solid #DCD8CE}
+.nt{background:#F4F1EA;border-left:2.2pt solid #2E5E45;padding:2.5mm 3.5mm;font-size:9pt;line-height:1.6;margin-top:1mm}
+.nt b{color:#2E5E45}
+.rt{flex:1;display:flex;flex-direction:column;min-width:0}
+.rt h2{font-size:12.5pt;color:#2E5E45;margin:0 0 3mm 0}
+.sc{font-size:10.6pt;line-height:1.75;text-align:left;word-break:keep-all}
+.sc p{margin:0 0 2.2mm 0}.flip{display:block;color:#B07A00;font-weight:700;font-size:9pt;margin:2mm 0}
+.ft{font-size:8.5pt;color:#6B7068;display:flex;justify-content:space-between;border-top:0.6pt solid #DCD8CE;padding-top:2mm;margin-top:3mm}
+.tag{background:#F2D58A;color:#22261F;border-radius:3px;padding:0.5mm 2mm;font-weight:700}
+table.run{border-collapse:collapse;width:100%;font-size:7.6pt} table.run td,table.run th{border-bottom:0.5pt solid #E2DED5;padding:0.7mm 1.4mm;text-align:left}
+table.run th{background:#EEF2EC}
+</style></head><body><div class="pg"><div class="hd"><span>Where Will It Travel? · v3 Mock Presentation</span><span>본 발표</span></div>
+<div class="mn"><div class="lf" style="width:168mm"><img src="file:///C:/Users/abovq/projects/where-will-it-travel-v3/figures/slides/slide_09.png"><div class="nt"><b>핵심</b>: 가장 큰 계단은 B0→B1(+1.53, 학습 없음). 장르·유사작은 +0.1곳씩 확인, 줄거리는 개선 근거 없음.<br><b>연결</b>: 그럼 알고리즘은? → 10장.</div></div><div class="rt"><h2>9장 대본</h2><div class="sc"><p>왼쪽은 Logistic Regression을 기준으로 정보를 하나씩 더할 때의 성과이고, 오른쪽은 한 단계씩의 차이와 95% 구간입니다. 점이 채워져 있으면 구간이 0보다 위에 있어, 개선 근거가 확인됐다는 뜻입니다. 가장 큰 계단은 맨 위, 시장 인기순에서 언어 이력으로 넘어갈 때입니다. 학습도 없이 열 곳 중 1.53곳이 늘어납니다. 그 뒤로 제작국·지역 정보와 학습을 더하면 0.11곳, 장르가 0.10곳, 유사작이 0.12곳을 더했습니다. 작지만 모두 개선 근거가 확인됐습니다. 그런데 줄거리를 더한 I4는 I3보다 0.01곳 낮았고, 구간이 0을 포함합니다. EDA에서는 줄거리가 도달 범위 신호를 조금 올렸지만, 그것이 시장 순위 예측의 개선으로는 이어지지 않은 것입니다. 정리하면 언어 이력이 대부분의 일을 하고, 나머지 정보는 조금씩 다듬는 역할입니다. 한 가지 주의할 점은, 이것이 정보 묶음을 더했을 때의 효과이지 변수 하나하나의 중요도는 아니라는 것입니다.</p></div></div></div>
+<div class="ft"><span><span class="tag">9</span> &nbsp;Models · RQ1 which information helped</span><span>배정 1:15 · 대본 기준 약 1:11</span></div></div></body></html>

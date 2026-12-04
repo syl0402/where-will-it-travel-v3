@@ -1,0 +1,19 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>@page{size:297mm 210mm;margin:0} *{box-sizing:border-box} body{margin:0;font-family:'Malgun Gothic','Segoe UI',sans-serif;color:#22261F}
+.pg{width:297mm;height:210mm;padding:9mm 11mm 7mm 11mm;display:flex;flex-direction:column;page-break-after:always;background:#fff}
+.hd{font-size:8pt;color:#6B7068;display:flex;justify-content:space-between;border-bottom:0.6pt solid #DCD8CE;padding-bottom:2mm;margin-bottom:4mm}
+.mn{flex:1;display:flex;gap:7mm;min-height:0}
+.lf{width:168mm;display:flex;flex-direction:column;gap:3mm;justify-content:flex-start}
+.lf img{width:100%;border:0.5pt solid #DCD8CE}
+.nt{background:#F4F1EA;border-left:2.2pt solid #2E5E45;padding:2.5mm 3.5mm;font-size:9pt;line-height:1.6;margin-top:1mm}
+.nt b{color:#2E5E45}
+.rt{flex:1;display:flex;flex-direction:column;min-width:0}
+.rt h2{font-size:12.5pt;color:#2E5E45;margin:0 0 3mm 0}
+.sc{font-size:10.6pt;line-height:1.75;text-align:left;word-break:keep-all}
+.sc p{margin:0 0 2.2mm 0}.flip{display:block;color:#B07A00;font-weight:700;font-size:9pt;margin:2mm 0}
+.ft{font-size:8.5pt;color:#6B7068;display:flex;justify-content:space-between;border-top:0.6pt solid #DCD8CE;padding-top:2mm;margin-top:3mm}
+.tag{background:#F2D58A;color:#22261F;border-radius:3px;padding:0.5mm 2mm;font-weight:700}
+table.run{border-collapse:collapse;width:100%;font-size:7.6pt} table.run td,table.run th{border-bottom:0.5pt solid #E2DED5;padding:0.7mm 1.4mm;text-align:left}
+table.run th{background:#EEF2EC}
+</style></head><body><div class="pg"><div class="hd"><span>Where Will It Travel? · v3 Mock Presentation</span><span>본 발표</span></div>
+<div class="mn"><div class="lf" style="width:168mm"><img src="file:///C:/Users/abovq/projects/where-will-it-travel-v3/figures/slides/slide_07.png"><div class="nt"><b>핵심</b>: 작품 × 시장 행으로 펼쳐 시장별 Feature를 만든다. B0·B1은 학습 없는 규칙, I1–I4는 정보를 쌓은 ML 입력.<br><b>연결</b>: 네 정보 조합 × 네 알고리즘 = 16개 비교 → 8장.</div></div><div class="rt"><h2>7장 대본</h2><div class="sc"><p>여기서부터 Feature Engineering입니다. 핵심 아이디어는 작품 하나를 시장 수만큼의 행으로 펼치는 것입니다. 작품 × 시장 한 쌍마다 그 시장 Top 10에 들었는지를 0과 1로 두는 분류 문제로 만들고, 그 시장에 대해 계산한 과거 기록을 Feature로 넣습니다. 예를 들어 &#x27;맨 끝줄 소년 × 일본&#x27; 행에는 일본 시장의 전반적인 인기, 과거 한국어 작품이 일본에 들어간 비율, 같은 장르 작품과 닮은 작품 15편이 일본에 들어간 비율이 들어갑니다. 이렇게 시장마다 값이 달라야 한 작품 안에서 시장의 순서가 생깁니다. 모델이 시장마다 낸 점수로 아흔두 곳을 줄 세우고, 위의 열 곳을 추천합니다. 오른쪽은 비교할 정보 조합입니다. B0는 시장 인기순, B1은 같은 언어 작품의 진입률 순서로, 둘 다 학습이 없는 단순 규칙입니다. 특히 B1은 엑셀로도 만들 수 있는 강한 기준선입니다. I1은 언어·제작국·지역, I2는 장르를 더하고, I3는 언어와 장르로 찾은 유사작, I4는 줄거리까지 써서 찾은 유사작을 더합니다.</p></div></div></div>
+<div class="ft"><span><span class="tag">7</span> &nbsp;Feature engineering · B0, B1, I1–I4</span><span>배정 1:15 · 대본 기준 약 1:15</span></div></div></body></html>

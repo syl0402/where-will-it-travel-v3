@@ -39,3 +39,9 @@ analysis/ 분석용, final/ 발표용(PNG+SVG), data/ 그림에 쓰는 숫자. �
 | s6_case_position | 229편 최종 모델 적중 분포에서 주·보조·반례 사례 위치(최종·B1 적중 병기). 주 사례 10/10은 83번째 백분위, 평균 5.26 |
 | s6_card_* (4장) | 맨 끝줄 소년·The Final Problem·솔로지옥 리유니언·Made with Love 사례 카드(포스터 자리, 진입 수, 방법별 적중, 유사작, 최종 모델 상위 10곳) |
 | s6_support_final_problem_rank_change | The Final Problem: B1 7 → I1 10, 목록이 중남미 → 유럽으로 이동(변수 묶음 전체의 결과) |
+
+## slides (발표 덱, s7_deck_charts.py·s7_deck.py — 확정 결과만 사용, 새 분석 없음)
+- `figures/slides/charts/*.png`: 슬라이드용 차트(eda_language_region, eda_genre_reach, s3_grid, s3_info_gain, s3_alg_vs_lr, s5_test, cases_hits, cases_position). 수치는 results.json·figures/data/s7_*.csv.
+- `figures/slides/slide_*.png`: 1920×1080 슬라이드 이미지(본 발표 1–16, 12a/12b 공개 전·후, 부록 A1–A10).
+- `slides/Where_Will_It_Travel_v3_Slides_with_Script_KO.pdf`: 왼쪽 슬라이드 + 오른쪽 한국어 대본, 27쪽. 대본 원문은 docs/slide_script_ko.md.
+- 포스터: TMDB 공개 이미지(figures/posters).

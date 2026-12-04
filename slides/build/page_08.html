@@ -1,0 +1,19 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>@page{size:297mm 210mm;margin:0} *{box-sizing:border-box} body{margin:0;font-family:'Malgun Gothic','Segoe UI',sans-serif;color:#22261F}
+.pg{width:297mm;height:210mm;padding:9mm 11mm 7mm 11mm;display:flex;flex-direction:column;page-break-after:always;background:#fff}
+.hd{font-size:8pt;color:#6B7068;display:flex;justify-content:space-between;border-bottom:0.6pt solid #DCD8CE;padding-bottom:2mm;margin-bottom:4mm}
+.mn{flex:1;display:flex;gap:7mm;min-height:0}
+.lf{width:168mm;display:flex;flex-direction:column;gap:3mm;justify-content:flex-start}
+.lf img{width:100%;border:0.5pt solid #DCD8CE}
+.nt{background:#F4F1EA;border-left:2.2pt solid #2E5E45;padding:2.5mm 3.5mm;font-size:9pt;line-height:1.6;margin-top:1mm}
+.nt b{color:#2E5E45}
+.rt{flex:1;display:flex;flex-direction:column;min-width:0}
+.rt h2{font-size:12.5pt;color:#2E5E45;margin:0 0 3mm 0}
+.sc{font-size:10.6pt;line-height:1.75;text-align:left;word-break:keep-all}
+.sc p{margin:0 0 2.2mm 0}.flip{display:block;color:#B07A00;font-weight:700;font-size:9pt;margin:2mm 0}
+.ft{font-size:8.5pt;color:#6B7068;display:flex;justify-content:space-between;border-top:0.6pt solid #DCD8CE;padding-top:2mm;margin-top:3mm}
+.tag{background:#F2D58A;color:#22261F;border-radius:3px;padding:0.5mm 2mm;font-weight:700}
+table.run{border-collapse:collapse;width:100%;font-size:7.6pt} table.run td,table.run th{border-bottom:0.5pt solid #E2DED5;padding:0.7mm 1.4mm;text-align:left}
+table.run th{background:#EEF2EC}
+</style></head><body><div class="pg"><div class="hd"><span>Where Will It Travel? · v3 Mock Presentation</span><span>본 발표</span></div>
+<div class="mn"><div class="lf" style="width:168mm"><img src="file:///C:/Users/abovq/projects/where-will-it-travel-v3/figures/slides/slide_08.png"><div class="nt"><b>핵심</b>: 16개 조합 모두 B0보다 약 1.5곳 높지만, B1과는 0.3곳 안쪽. 조합 간 차이는 0.36곳.<br><b>연결</b>: 이 작은 차이를 정보(9장)와 알고리즘(10장)으로 나눠 본다.</div></div><div class="rt"><h2>8장 대본</h2><div class="sc"><p>이 네 가지 정보 조합을 Logistic Regression, Random Forest, XGBoost, ANN 네 알고리즘에 모두 넣어 16개 조합을 비교했습니다. 표의 세로가 정보 조합, 가로가 알고리즘이고, 칸의 숫자는 Validation 799편에서 열 곳 중 평균 몇 곳을 맞혔는지입니다. 하이퍼파라미터는 알고리즘마다 3~6개, 모두 68개 설정을 같은 시간순 검증으로 비교해 골랐습니다. 먼저 오른쪽의 기준선을 보면, 시장 인기순은 3.82곳, 언어 이력은 5.35곳입니다. 16개 조합은 모두 5.31곳에서 5.67곳 사이에 있습니다. 즉 어떤 조합이든 시장 인기순보다는 1.5곳 가까이 더 맞히지만, 언어 이력과 비교하면 0.3곳 안쪽 차이이고, 조합끼리의 차이는 그보다도 작습니다. 처음 예상보다 훨씬 좁은 싸움이었습니다. 그럼 이 작은 차이를 만든 것이 정보인지 알고리즘인지 나눠서 보겠습니다.</p></div></div></div>
+<div class="ft"><span><span class="tag">8</span> &nbsp;Models · RQ2 information × algorithm</span><span>배정 1:10 · 대본 기준 약 1:07</span></div></div></body></html>
