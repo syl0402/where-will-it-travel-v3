@@ -44,3 +44,7 @@ tmdb 306662 Zanmang Loopy, 2025-11-25 공개. TMDB 제작국이 KP이나 한국�
 - `data/processed/s3_runs/{I1..I4}_{LR,RF,XGB,ANN}.parquet`: 설정(setting = models.GRID 순번) × 폴드(검증 연도) × part(train/valid) × 작품별 지표. hits(상위 10곳 적중, 정수), p10, auc(작품 안, 0 < 진입 < 해외 시장 수인 작품만), ndcg(진입 1곳 이상만), n_pos(해외 진입 수). `baselines.parquet`: B0·B1의 같은 지표(valid만).
 - `data/processed/final_model.joblib`: Step 4 최종 모델(I3-LR, C=0.1, 1,083편 학습). dict(info, alg, setting, features, model). SHA-256은 results.json `selection.model_sha256`.
 - results.json `s3`(16칸·B0·B1 표, 설정별 적중 합계, 고정 비교와 95% 구간, 연도별 달성률, 언어권), `selection`(선정 칸·순위·최종 학습·해시, holdout_read=false).
+
+## Step 5 산출물
+- results.json `s5`: 평가(세 방법 P@10·구간·AUC·NDCG·달성률, 최종 − B1·B0와 판정 문구, 분기별, 미진입 비율), 언어권, 제공 No 민감도, 레이디 두아 카드(상위 10곳 × B0·B1·I1~I4, 적중, 유사작 3편, 백분위), 보조 사례 3편 카드, 누수 검사 2개.
+- `data/processed/s5_titles.parquet`: 2026 229편 × 세 방법의 작품별 hits·p10·auc·ndcg·n_pos. `s5_lead_scores.parquet`: 레이디 두아 92개 시장의 B0·B1·ML·I1~I4 점수와 실제 진입.

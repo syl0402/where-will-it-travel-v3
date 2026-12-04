@@ -5093,5 +5093,1547 @@
   "model_file": "data/processed/final_model.joblib",
   "model_sha256": "18cd4a1a2b6e6adf3f69a4fa611ffedb0b1de98aa6d4d0c8028c8970b54e5a99",
   "holdout_read": false
+ },
+ "s5": {
+  "dry_run": false,
+  "titles": 229,
+  "by_quarter": {
+   "1": 70,
+   "2": 74,
+   "3": 85
+  },
+  "missing_origin": [
+   316324
+  ],
+  "check_q1_independent_of_2026": true,
+  "check_lead_equals_prerelease": true,
+  "evaluation": {
+   "titles": 229,
+   "ceiling": 0.5960698689956332,
+   "ML": {
+    "p10": 0.525764192139738,
+    "ci": [
+     0.46899563318777293,
+     0.5777401746724891
+    ],
+    "auc": 0.9158244311249033,
+    "ndcg": 0.8649163360313843,
+    "hits_total": 1204,
+    "achievement": 0.8820512820512821
+   },
+   "B0": {
+    "p10": 0.35458515283842795,
+    "ci": [
+     0.30043668122270745,
+     0.4052510917030567
+    ],
+    "auc": 0.6425290682471242,
+    "ndcg": 0.5102565198504839,
+    "hits_total": 812,
+    "achievement": 0.5948717948717949
+   },
+   "B1": {
+    "p10": 0.5104803493449782,
+    "ci": [
+     0.45414847161572053,
+     0.5633296943231441
+    ],
+    "auc": 0.8927309881415563,
+    "ndcg": 0.8402946077633253,
+    "hits_total": 1169,
+    "achievement": 0.8564102564102565
+   },
+   "ML_minus_B1": {
+    "diff": 0.015283842794759825,
+    "ci": [
+     0.0026200873362445414,
+     0.02794759825327511
+    ],
+    "reading": "higher confirmed"
+   },
+   "ML_minus_B0": {
+    "diff": 0.17117903930131004,
+    "ci": [
+     0.13668122270742358,
+     0.2052401746724891
+    ],
+    "reading": "higher confirmed"
+   },
+   "no_entry_share": 0.30131004366812225,
+   "quarters": {
+    "1": {
+     "titles": 70,
+     "ceiling": 0.5914285714285715,
+     "ML": 0.5214285714285715,
+     "B0": 0.36142857142857143,
+     "B1": 0.5114285714285715
+    },
+    "2": {
+     "titles": 74,
+     "ceiling": 0.5783783783783784,
+     "ML": 0.5,
+     "B0": 0.33783783783783783,
+     "B1": 0.4905405405405405
+    },
+    "3": {
+     "titles": 85,
+     "ceiling": 0.6152941176470588,
+     "ML": 0.5517647058823529,
+     "B0": 0.3635294117647059,
+     "B1": 0.5270588235294118
+    }
+   }
+  },
+  "language_groups": {
+   "en": {
+    "titles": 108,
+    "ceiling": 0.4944444444444444,
+    "ML": {
+     "p10": 0.41203703703703703,
+     "ci": [
+      0.3296064814814815,
+      0.49444444444444446
+     ]
+    },
+    "B0": {
+     "p10": 0.3388888888888889,
+     "ci": [
+      0.2601851851851852,
+      0.4185185185185185
+     ]
+    },
+    "B1": {
+     "p10": 0.4111111111111111,
+     "ci": [
+      0.32685185185185184,
+      0.49537037037037035
+     ]
+    },
+    "ML_minus_B1": {
+     "diff": 0.000925925925925926,
+     "ci": [
+      -0.014814814814814815,
+      0.017592592592592594
+     ],
+     "reading": "no evidence of a difference"
+    },
+    "ML_minus_B0": {
+     "diff": 0.07314814814814814,
+     "ci": [
+      0.03611111111111111,
+      0.11203703703703703
+     ],
+     "reading": "higher confirmed"
+    }
+   },
+   "ko": {
+    "titles": 23,
+    "ceiling": 0.5869565217391305,
+    "ML": {
+     "p10": 0.5739130434782609,
+     "ci": [
+      0.391304347826087,
+      0.7478260869565218
+     ]
+    },
+    "B0": {
+     "p10": 0.3130434782608696,
+     "ci": [
+      0.1565217391304348,
+      0.4782608695652174
+     ]
+    },
+    "B1": {
+     "p10": 0.5652173913043478,
+     "ci": [
+      0.3826086956521739,
+      0.7347826086956522
+     ]
+    },
+    "ML_minus_B1": {
+     "diff": 0.008695652173913044,
+     "ci": [
+      -0.008695652173913044,
+      0.02608695652173913
+     ],
+     "reading": "no evidence of a difference"
+    },
+    "ML_minus_B0": {
+     "diff": 0.2608695652173913,
+     "ci": [
+      0.13478260869565217,
+      0.4043478260869565
+     ],
+     "reading": "higher confirmed"
+    }
+   },
+   "es": {
+    "titles": 28,
+    "ceiling": 0.8428571428571429,
+    "ML": {
+     "p10": 0.775,
+     "ci": [
+      0.6535714285714286,
+      0.8857142857142857
+     ]
+    },
+    "B0": {
+     "p10": 0.37857142857142856,
+     "ci": [
+      0.225,
+      0.5322321428571424
+     ]
+    },
+    "B1": {
+     "p10": 0.725,
+     "ci": [
+      0.6071428571428571,
+      0.8357142857142857
+     ]
+    },
+    "ML_minus_B1": {
+     "diff": 0.05,
+     "ci": [
+      0.017857142857142856,
+      0.08214285714285714
+     ],
+     "reading": "higher confirmed"
+    },
+    "ML_minus_B0": {
+     "diff": 0.3964285714285714,
+     "ci": [
+      0.2714285714285714,
+      0.5321428571428571
+     ],
+     "reading": "higher confirmed"
+    }
+   },
+   "ja": {
+    "titles": 11,
+    "ceiling": 0.5090909090909091,
+    "ML": {
+     "p10": 0.45454545454545453,
+     "ci": [
+      0.2636363636363636,
+      0.6636363636363637
+     ]
+    },
+    "B0": {
+     "p10": 0.21818181818181817,
+     "ci": [
+      0.07272727272727272,
+      0.38181818181818183
+     ]
+    },
+    "B1": {
+     "p10": 0.43636363636363634,
+     "ci": [
+      0.24545454545454545,
+      0.6454545454545455
+     ]
+    },
+    "ML_minus_B1": {
+     "diff": 0.01818181818181818,
+     "ci": [
+      -0.01818181818181818,
+      0.05454545454545454
+     ],
+     "reading": "no evidence of a difference"
+    },
+    "ML_minus_B0": {
+     "diff": 0.23636363636363636,
+     "ci": [
+      0.15454545454545454,
+      0.3181818181818182
+     ],
+     "reading": "higher confirmed"
+    }
+   },
+   "other": {
+    "titles": 59,
+    "ceiling": 0.6847457627118645,
+    "ML": {
+     "p10": 0.6101694915254238,
+     "ci": [
+      0.5186440677966102,
+      0.7016949152542373
+     ]
+    },
+    "B0": {
+     "p10": 0.4135593220338983,
+     "ci": [
+      0.32372881355932204,
+      0.5050847457627119
+     ]
+    },
+    "B1": {
+     "p10": 0.5830508474576271,
+     "ci": [
+      0.488135593220339,
+      0.6813559322033899
+     ]
+    },
+    "ML_minus_B1": {
+     "diff": 0.02711864406779661,
+     "ci": [
+      -0.003389830508474576,
+      0.06105932203389808
+     ],
+     "reading": "no evidence of a difference"
+    },
+    "ML_minus_B0": {
+     "diff": 0.19661016949152543,
+     "ci": [
+      0.13050847457627118,
+      0.26610169491525426
+     ],
+     "reading": "higher confirmed"
+    }
+   }
+  },
+  "availability_sensitivity": {
+   "note": "2026 Q1-Q2 titles with known availability; same predictions re-aggregated",
+   "no_titles": 15,
+   "with_no": {
+    "titles": 107,
+    "ceiling": 0.7616822429906542,
+    "ML": {
+     "p10": 0.6654205607476635,
+     "ci": [
+      0.5953271028037384,
+      0.7373831775700934
+     ]
+    },
+    "B0": {
+     "p10": 0.4616822429906542,
+     "ci": [
+      0.3841121495327103,
+      0.5402102803738317
+     ]
+    },
+    "B1": {
+     "p10": 0.6532710280373831,
+     "ci": [
+      0.5813084112149532,
+      0.7243224299065419
+     ]
+    },
+    "ML_minus_B1": {
+     "diff": 0.012149532710280374,
+     "ci": [
+      -0.004672897196261682,
+      0.0308411214953271
+     ],
+     "reading": "no evidence of a difference"
+    },
+    "ML_minus_B0": {
+     "diff": 0.20373831775700935,
+     "ci": [
+      0.14766355140186915,
+      0.2644859813084112
+     ],
+     "reading": "higher confirmed"
+    }
+   },
+   "without_no": {
+    "titles": 92,
+    "ceiling": 0.7999999999999999,
+    "ML": {
+     "p10": 0.6989130434782609,
+     "ci": [
+      0.6249728260869565,
+      0.7717663043478259
+     ]
+    },
+    "B0": {
+     "p10": 0.5130434782608696,
+     "ci": [
+      0.42717391304347824,
+      0.5967391304347827
+     ]
+    },
+    "B1": {
+     "p10": 0.6869565217391305,
+     "ci": [
+      0.6141032608695651,
+      0.7587228260869563
+     ]
+    },
+    "ML_minus_B1": {
+     "diff": 0.011956521739130435,
+     "ci": [
+      -0.006521739130434782,
+      0.03260869565217391
+     ],
+     "reading": "no evidence of a difference"
+    },
+    "ML_minus_B0": {
+     "diff": 0.1858695652173913,
+     "ci": [
+      0.12934782608695652,
+      0.24456521739130435
+     ],
+     "reading": "higher confirmed"
+    }
+   }
+  },
+  "lead": {
+   "tmdb_id": 273977,
+   "name": "The Art of Sarah",
+   "original_name": "레이디 두아",
+   "lang": "ko",
+   "origin": "KR",
+   "genres": "Crime|Mystery|Drama",
+   "release": "2026-02-13",
+   "poster": "/8hZqZB4DAC1Ebzbk80zc0H80SNa.jpg",
+   "overseas_markets": 92,
+   "entries": 64,
+   "ceiling": 1.0,
+   "similar": [
+    {
+     "tmdb_id": 219652,
+     "name": "The Frog",
+     "release": "2024-08-23"
+    },
+    {
+     "tmdb_id": 212553,
+     "name": "The Bequeathed",
+     "release": "2024-01-19"
+    },
+    {
+     "tmdb_id": 112837,
+     "name": "Somebody",
+     "release": "2022-11-18"
+    }
+   ],
+   "top10": {
+    "ML": [
+     {
+      "rank": 1,
+      "market": "SG",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 2,
+      "market": "HK",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 3,
+      "market": "ID",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 4,
+      "market": "MY",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 5,
+      "market": "TH",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 6,
+      "market": "PH",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 7,
+      "market": "VN",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 8,
+      "market": "TW",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 9,
+      "market": "QA",
+      "region": "MENA",
+      "hit": 1
+     },
+     {
+      "rank": 10,
+      "market": "SA",
+      "region": "MENA",
+      "hit": 1
+     }
+    ],
+    "B0": [
+     {
+      "rank": 1,
+      "market": "MT",
+      "region": "Europe",
+      "hit": 0
+     },
+     {
+      "rank": 2,
+      "market": "MQ",
+      "region": "LatAm",
+      "hit": 1
+     },
+     {
+      "rank": 3,
+      "market": "SK",
+      "region": "Europe",
+      "hit": 1
+     },
+     {
+      "rank": 4,
+      "market": "MU",
+      "region": "SSA",
+      "hit": 1
+     },
+     {
+      "rank": 5,
+      "market": "NC",
+      "region": "Oceania",
+      "hit": 1
+     },
+     {
+      "rank": 6,
+      "market": "GP",
+      "region": "LatAm",
+      "hit": 1
+     },
+     {
+      "rank": 7,
+      "market": "AE",
+      "region": "MENA",
+      "hit": 1
+     },
+     {
+      "rank": 8,
+      "market": "HU",
+      "region": "Europe",
+      "hit": 1
+     },
+     {
+      "rank": 9,
+      "market": "LU",
+      "region": "Europe",
+      "hit": 1
+     },
+     {
+      "rank": 10,
+      "market": "RE",
+      "region": "SSA",
+      "hit": 1
+     }
+    ],
+    "B1": [
+     {
+      "rank": 1,
+      "market": "SG",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 2,
+      "market": "HK",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 3,
+      "market": "ID",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 4,
+      "market": "MY",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 5,
+      "market": "TW",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 6,
+      "market": "PH",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 7,
+      "market": "TH",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 8,
+      "market": "VN",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 9,
+      "market": "QA",
+      "region": "MENA",
+      "hit": 1
+     },
+     {
+      "rank": 10,
+      "market": "AE",
+      "region": "MENA",
+      "hit": 1
+     }
+    ],
+    "I1": [
+     {
+      "rank": 1,
+      "market": "SG",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 2,
+      "market": "HK",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 3,
+      "market": "ID",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 4,
+      "market": "MY",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 5,
+      "market": "PH",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 6,
+      "market": "TH",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 7,
+      "market": "VN",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 8,
+      "market": "TW",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 9,
+      "market": "JP",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 10,
+      "market": "QA",
+      "region": "MENA",
+      "hit": 1
+     }
+    ],
+    "I2": [
+     {
+      "rank": 1,
+      "market": "SG",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 2,
+      "market": "HK",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 3,
+      "market": "ID",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 4,
+      "market": "MY",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 5,
+      "market": "TH",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 6,
+      "market": "PH",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 7,
+      "market": "VN",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 8,
+      "market": "QA",
+      "region": "MENA",
+      "hit": 1
+     },
+     {
+      "rank": 9,
+      "market": "TW",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 10,
+      "market": "KW",
+      "region": "MENA",
+      "hit": 1
+     }
+    ],
+    "I3": [
+     {
+      "rank": 1,
+      "market": "SG",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 2,
+      "market": "HK",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 3,
+      "market": "ID",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 4,
+      "market": "MY",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 5,
+      "market": "TH",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 6,
+      "market": "PH",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 7,
+      "market": "VN",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 8,
+      "market": "TW",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 9,
+      "market": "QA",
+      "region": "MENA",
+      "hit": 1
+     },
+     {
+      "rank": 10,
+      "market": "SA",
+      "region": "MENA",
+      "hit": 1
+     }
+    ],
+    "I4": [
+     {
+      "rank": 1,
+      "market": "HK",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 2,
+      "market": "SG",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 3,
+      "market": "ID",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 4,
+      "market": "MY",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 5,
+      "market": "TH",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 6,
+      "market": "PH",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 7,
+      "market": "VN",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 8,
+      "market": "TW",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 9,
+      "market": "JP",
+      "region": "EAsia",
+      "hit": 1
+     },
+     {
+      "rank": 10,
+      "market": "QA",
+      "region": "MENA",
+      "hit": 1
+     }
+    ]
+   },
+   "hits": {
+    "ML": 10,
+    "B0": 9,
+    "B1": 10,
+    "I1": 10,
+    "I2": 10,
+    "I3": 10,
+    "I4": 10
+   },
+   "percentile_ML_p10": 0.8318777292576419
+  },
+  "aux_cases": {
+   "candidates": 57,
+   "quantiles": [
+    0.25,
+    0.5,
+    0.75
+   ],
+   "cases": [
+    {
+     "quantile_value": 0.0,
+     "tmdb_id": 315595,
+     "name": "Made with Love",
+     "original_name": "Luka, Makan, Cinta",
+     "lang": "id",
+     "origin": "ID",
+     "genres": "Drama|Comedy",
+     "release": "2026-04-15",
+     "poster": "/xy77pRm1zBH4uyFN5iyB0uj3eQ.jpg",
+     "overseas_markets": 92,
+     "entries": 29,
+     "ceiling": 1.0,
+     "similar": [
+      {
+       "tmdb_id": 286162,
+       "name": "Ratu Ratu Queens: The Series",
+       "release": "2025-09-12"
+      },
+      {
+       "tmdb_id": 210461,
+       "name": "Ex-Addicts Club",
+       "release": "2023-04-20"
+      },
+      {
+       "tmdb_id": 300396,
+       "name": "Ejakulasi Dini",
+       "release": "2025-07-04"
+      }
+     ],
+     "top10": {
+      "ML": [
+       {
+        "rank": 1,
+        "market": "MY",
+        "region": "EAsia",
+        "hit": 1
+       },
+       {
+        "rank": 2,
+        "market": "SG",
+        "region": "EAsia",
+        "hit": 0
+       },
+       {
+        "rank": 3,
+        "market": "VN",
+        "region": "EAsia",
+        "hit": 0
+       },
+       {
+        "rank": 4,
+        "market": "PH",
+        "region": "EAsia",
+        "hit": 0
+       },
+       {
+        "rank": 5,
+        "market": "HK",
+        "region": "EAsia",
+        "hit": 0
+       },
+       {
+        "rank": 6,
+        "market": "MU",
+        "region": "SSA",
+        "hit": 1
+       },
+       {
+        "rank": 7,
+        "market": "VE",
+        "region": "LatAm",
+        "hit": 1
+       },
+       {
+        "rank": 8,
+        "market": "QA",
+        "region": "MENA",
+        "hit": 0
+       },
+       {
+        "rank": 9,
+        "market": "TH",
+        "region": "EAsia",
+        "hit": 0
+       },
+       {
+        "rank": 10,
+        "market": "RE",
+        "region": "SSA",
+        "hit": 0
+       }
+      ],
+      "B0": [
+       {
+        "rank": 1,
+        "market": "MT",
+        "region": "Europe",
+        "hit": 0
+       },
+       {
+        "rank": 2,
+        "market": "MQ",
+        "region": "LatAm",
+        "hit": 1
+       },
+       {
+        "rank": 3,
+        "market": "GP",
+        "region": "LatAm",
+        "hit": 1
+       },
+       {
+        "rank": 4,
+        "market": "NC",
+        "region": "Oceania",
+        "hit": 1
+       },
+       {
+        "rank": 5,
+        "market": "MU",
+        "region": "SSA",
+        "hit": 1
+       },
+       {
+        "rank": 6,
+        "market": "SK",
+        "region": "Europe",
+        "hit": 1
+       },
+       {
+        "rank": 7,
+        "market": "HU",
+        "region": "Europe",
+        "hit": 1
+       },
+       {
+        "rank": 8,
+        "market": "LU",
+        "region": "Europe",
+        "hit": 0
+       },
+       {
+        "rank": 9,
+        "market": "RE",
+        "region": "SSA",
+        "hit": 0
+       },
+       {
+        "rank": 10,
+        "market": "AE",
+        "region": "MENA",
+        "hit": 0
+       }
+      ],
+      "B1": [
+       {
+        "rank": 1,
+        "market": "MY",
+        "region": "EAsia",
+        "hit": 1
+       },
+       {
+        "rank": 2,
+        "market": "MQ",
+        "region": "LatAm",
+        "hit": 1
+       },
+       {
+        "rank": 3,
+        "market": "GP",
+        "region": "LatAm",
+        "hit": 1
+       },
+       {
+        "rank": 4,
+        "market": "NC",
+        "region": "Oceania",
+        "hit": 1
+       },
+       {
+        "rank": 5,
+        "market": "MU",
+        "region": "SSA",
+        "hit": 1
+       },
+       {
+        "rank": 6,
+        "market": "RE",
+        "region": "SSA",
+        "hit": 0
+       },
+       {
+        "rank": 7,
+        "market": "KE",
+        "region": "SSA",
+        "hit": 0
+       },
+       {
+        "rank": 8,
+        "market": "QA",
+        "region": "MENA",
+        "hit": 0
+       },
+       {
+        "rank": 9,
+        "market": "RO",
+        "region": "Europe",
+        "hit": 1
+       },
+       {
+        "rank": 10,
+        "market": "FR",
+        "region": "Europe",
+        "hit": 0
+       }
+      ]
+     },
+     "hits": {
+      "ML": 3,
+      "B0": 6,
+      "B1": 6
+     }
+    },
+    {
+     "quantile_value": 0.6,
+     "tmdb_id": 332282,
+     "name": "Physical 100: Mexico",
+     "original_name": "Habilidad física: 100-México",
+     "lang": "es",
+     "origin": "MX",
+     "genres": "Reality",
+     "release": "2026-09-16",
+     "poster": "/vPsjiq0O8PCX9vdMCmXbbvVQmlC.jpg",
+     "overseas_markets": 92,
+     "entries": 13,
+     "ceiling": 1.0,
+     "similar": [
+      {
+       "tmdb_id": 253028,
+       "name": "Love Is Blind: Mexico",
+       "release": "2024-08-01"
+      },
+      {
+       "tmdb_id": 229736,
+       "name": "Sugar Rush: The Baking Point",
+       "release": "2023-07-12"
+      },
+      {
+       "tmdb_id": 221744,
+       "name": "The Law of the Jungle",
+       "release": "2023-03-15"
+      }
+     ],
+     "top10": {
+      "ML": [
+       {
+        "rank": 1,
+        "market": "CR",
+        "region": "LatAm",
+        "hit": 1
+       },
+       {
+        "rank": 2,
+        "market": "PY",
+        "region": "LatAm",
+        "hit": 0
+       },
+       {
+        "rank": 3,
+        "market": "GT",
+        "region": "LatAm",
+        "hit": 1
+       },
+       {
+        "rank": 4,
+        "market": "EC",
+        "region": "LatAm",
+        "hit": 1
+       },
+       {
+        "rank": 5,
+        "market": "SV",
+        "region": "LatAm",
+        "hit": 1
+       },
+       {
+        "rank": 6,
+        "market": "VE",
+        "region": "LatAm",
+        "hit": 0
+       },
+       {
+        "rank": 7,
+        "market": "PA",
+        "region": "LatAm",
+        "hit": 1
+       },
+       {
+        "rank": 8,
+        "market": "HN",
+        "region": "LatAm",
+        "hit": 1
+       },
+       {
+        "rank": 9,
+        "market": "UY",
+        "region": "LatAm",
+        "hit": 0
+       },
+       {
+        "rank": 10,
+        "market": "NI",
+        "region": "LatAm",
+        "hit": 0
+       }
+      ],
+      "B0": [
+       {
+        "rank": 1,
+        "market": "MT",
+        "region": "Europe",
+        "hit": 0
+       },
+       {
+        "rank": 2,
+        "market": "MQ",
+        "region": "LatAm",
+        "hit": 0
+       },
+       {
+        "rank": 3,
+        "market": "SK",
+        "region": "Europe",
+        "hit": 0
+       },
+       {
+        "rank": 4,
+        "market": "GP",
+        "region": "LatAm",
+        "hit": 0
+       },
+       {
+        "rank": 5,
+        "market": "MU",
+        "region": "SSA",
+        "hit": 1
+       },
+       {
+        "rank": 6,
+        "market": "HU",
+        "region": "Europe",
+        "hit": 0
+       },
+       {
+        "rank": 7,
+        "market": "NC",
+        "region": "Oceania",
+        "hit": 0
+       },
+       {
+        "rank": 8,
+        "market": "LU",
+        "region": "Europe",
+        "hit": 0
+       },
+       {
+        "rank": 9,
+        "market": "RE",
+        "region": "SSA",
+        "hit": 0
+       },
+       {
+        "rank": 10,
+        "market": "AE",
+        "region": "MENA",
+        "hit": 0
+       }
+      ],
+      "B1": [
+       {
+        "rank": 1,
+        "market": "UY",
+        "region": "LatAm",
+        "hit": 0
+       },
+       {
+        "rank": 2,
+        "market": "VE",
+        "region": "LatAm",
+        "hit": 0
+       },
+       {
+        "rank": 3,
+        "market": "PY",
+        "region": "LatAm",
+        "hit": 0
+       },
+       {
+        "rank": 4,
+        "market": "PA",
+        "region": "LatAm",
+        "hit": 1
+       },
+       {
+        "rank": 5,
+        "market": "AR",
+        "region": "LatAm",
+        "hit": 0
+       },
+       {
+        "rank": 6,
+        "market": "CR",
+        "region": "LatAm",
+        "hit": 1
+       },
+       {
+        "rank": 7,
+        "market": "GT",
+        "region": "LatAm",
+        "hit": 1
+       },
+       {
+        "rank": 8,
+        "market": "SV",
+        "region": "LatAm",
+        "hit": 1
+       },
+       {
+        "rank": 9,
+        "market": "CL",
+        "region": "LatAm",
+        "hit": 1
+       },
+       {
+        "rank": 10,
+        "market": "PT",
+        "region": "Europe",
+        "hit": 0
+       }
+      ]
+     },
+     "hits": {
+      "ML": 6,
+      "B0": 1,
+      "B1": 5
+     }
+    },
+    {
+     "quantile_value": 1.0,
+     "tmdb_id": 290720,
+     "name": "The Final Problem",
+     "original_name": "El problema final",
+     "lang": "es",
+     "origin": "ES",
+     "genres": "Crime|Mystery",
+     "release": "2026-09-25",
+     "poster": "/v7LQJ8GUvvvKhGRNp8F4hiRzwiI.jpg",
+     "overseas_markets": 92,
+     "entries": 41,
+     "ceiling": 1.0,
+     "similar": [
+      {
+       "tmdb_id": 277752,
+       "name": "City of Shadows",
+       "release": "2025-12-12"
+      },
+      {
+       "tmdb_id": 215333,
+       "name": "The Snow Girl",
+       "release": "2023-01-27"
+      },
+      {
+       "tmdb_id": 283673,
+       "name": "That Night",
+       "release": "2026-03-13"
+      }
+     ],
+     "top10": {
+      "ML": [
+       {
+        "rank": 1,
+        "market": "UY",
+        "region": "LatAm",
+        "hit": 1
+       },
+       {
+        "rank": 2,
+        "market": "FR",
+        "region": "Europe",
+        "hit": 1
+       },
+       {
+        "rank": 3,
+        "market": "AR",
+        "region": "LatAm",
+        "hit": 1
+       },
+       {
+        "rank": 4,
+        "market": "GR",
+        "region": "Europe",
+        "hit": 1
+       },
+       {
+        "rank": 5,
+        "market": "PT",
+        "region": "Europe",
+        "hit": 1
+       },
+       {
+        "rank": 6,
+        "market": "LU",
+        "region": "Europe",
+        "hit": 1
+       },
+       {
+        "rank": 7,
+        "market": "MT",
+        "region": "Europe",
+        "hit": 1
+       },
+       {
+        "rank": 8,
+        "market": "RS",
+        "region": "Europe",
+        "hit": 1
+       },
+       {
+        "rank": 9,
+        "market": "SK",
+        "region": "Europe",
+        "hit": 1
+       },
+       {
+        "rank": 10,
+        "market": "IT",
+        "region": "Europe",
+        "hit": 1
+       }
+      ],
+      "B0": [
+       {
+        "rank": 1,
+        "market": "MT",
+        "region": "Europe",
+        "hit": 1
+       },
+       {
+        "rank": 2,
+        "market": "MQ",
+        "region": "LatAm",
+        "hit": 0
+       },
+       {
+        "rank": 3,
+        "market": "SK",
+        "region": "Europe",
+        "hit": 1
+       },
+       {
+        "rank": 4,
+        "market": "GP",
+        "region": "LatAm",
+        "hit": 0
+       },
+       {
+        "rank": 5,
+        "market": "MU",
+        "region": "SSA",
+        "hit": 0
+       },
+       {
+        "rank": 6,
+        "market": "HU",
+        "region": "Europe",
+        "hit": 1
+       },
+       {
+        "rank": 7,
+        "market": "NC",
+        "region": "Oceania",
+        "hit": 1
+       },
+       {
+        "rank": 8,
+        "market": "LU",
+        "region": "Europe",
+        "hit": 1
+       },
+       {
+        "rank": 9,
+        "market": "RE",
+        "region": "SSA",
+        "hit": 0
+       },
+       {
+        "rank": 10,
+        "market": "AE",
+        "region": "MENA",
+        "hit": 0
+       }
+      ],
+      "B1": [
+       {
+        "rank": 1,
+        "market": "UY",
+        "region": "LatAm",
+        "hit": 1
+       },
+       {
+        "rank": 2,
+        "market": "VE",
+        "region": "LatAm",
+        "hit": 1
+       },
+       {
+        "rank": 3,
+        "market": "PY",
+        "region": "LatAm",
+        "hit": 1
+       },
+       {
+        "rank": 4,
+        "market": "PA",
+        "region": "LatAm",
+        "hit": 0
+       },
+       {
+        "rank": 5,
+        "market": "AR",
+        "region": "LatAm",
+        "hit": 1
+       },
+       {
+        "rank": 6,
+        "market": "CR",
+        "region": "LatAm",
+        "hit": 1
+       },
+       {
+        "rank": 7,
+        "market": "GT",
+        "region": "LatAm",
+        "hit": 0
+       },
+       {
+        "rank": 8,
+        "market": "SV",
+        "region": "LatAm",
+        "hit": 0
+       },
+       {
+        "rank": 9,
+        "market": "CL",
+        "region": "LatAm",
+        "hit": 1
+       },
+       {
+        "rank": 10,
+        "market": "PT",
+        "region": "Europe",
+        "hit": 1
+       }
+      ]
+     },
+     "hits": {
+      "ML": 10,
+      "B0": 5,
+      "B1": 7
+     }
+    }
+   ]
+  }
  }
 }
