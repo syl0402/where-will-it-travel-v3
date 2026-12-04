@@ -102,6 +102,12 @@ def build_new(ctx, meta, emb):
     return frame(f, int(meta["tmdb_id"]), ~np.isin(ctx.C, origin), ctx.C)
 
 
+def hits_at_10(df, score, y="y"):
+    """Per-title integer hits in the top 10 (same order as p_at_10). Exact ties between settings or cells are judged on the sum."""
+    d = df.assign(_s=df[score]).sort_values(["tmdb_id", "_s", "market_pop", "market"], ascending=[True, False, False, True])
+    return d.groupby("tmdb_id", sort=False).head(10).groupby("tmdb_id")[y].sum().astype(int)
+
+
 def p_at_10(df, score, y="y"):
     """Per-title P@10: order by score desc, then market_pop desc, then market code. Zero-entry titles included."""
     d = df.assign(_s=df[score]).sort_values(["tmdb_id", "_s", "market_pop", "market"], ascending=[True, False, False, True])

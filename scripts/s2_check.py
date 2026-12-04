@@ -1,6 +1,7 @@
 """Step 2 checks before any real fit (plan 8, method_rationale). Writes results.json['step2_check'].
 1 future invariance (strict): outcomes of titles not closed by a decision date are randomised -> that quarter's features must not change.
-2 shuffled outcomes: outcomes permuted across titles within release year -> I4 x 4 algorithms (simplest settings) on the three folds;
+2 shuffled outcomes: outcome rows permuted across titles within release year (market/year totals kept before the overseas mask; the
+  receiving title's own origin markets are masked, so overseas levels can shift slightly) -> I4 x 4 algorithms (simplest settings);
   pooled validation P@10 above fake B0 + 0.01 is an anomaly to investigate (not an automatic failure).
 3 hand calculation: all variables of 3 random development titles recomputed with plain loops from the entry table."""
 import json
@@ -118,13 +119,15 @@ def naive(i):
                  lang_hist=rate(gl, m), country_hist=rate(go, m), genre_hist=np.mean([rate(g, m) for g in gg]),
                  lang_reach=reach(gl), genre_reach=np.mean([reach(g) for g in gg]))
         for name in ("LG", "LGT"):
-            nb = sorted(H, key=lambda d: (-round(sims[d["id"]][name], 12), -d["rel"].value, d["id"]))[:f.K]
+            nb = sorted(H, key=lambda d: (-round(sims[d["id"]][name], 12), -d["rel"].value, d["id"]))[:K_DESIGN]
             r[f"nn{name}_rate"] = rate(nb, m)
             r[f"nn{name}_reach"] = np.mean([d["share"] for d in nb]) / sbar
         rows.append(r)
     return pd.DataFrame(rows)
 
 
+K_DESIGN = 15                                           # design value written independently of features.K
+assert f.K == K_DESIGN
 pick = np.random.default_rng(0).choice(dev, 3, replace=False)
 diffs = {}
 for i in pick:
