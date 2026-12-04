@@ -22,24 +22,24 @@ lab = ["B0\nmarket popularity", "B1\nlanguage history", f"Final model\n{ML}"]
 keys = ["B0", "B1", "ML"]
 for k, (m, l) in enumerate(zip(keys, lab)):
     v = E[m]
-    a1.bar(k, v["p10"], color=vs.ACCENT if m == "ML" else vs.NEUTRAL, width=0.6)
-    a1.plot([k, k], v["ci"], color=vs.TEXT, lw=2)
-    a1.text(k, 0.03, f"{v['p10'] * 10:.2f}\nof 10", ha="center", va="bottom", fontsize=15, fontweight="bold", color="white")
-a1.axhline(E["ceiling"], color=vs.TEXT, ls="--", lw=1)
-a1.text(-0.42, E["ceiling"] + 0.008, f"ceiling {E['ceiling'] * 10:.2f} of 10 (many titles enter < 10 markets)", va="bottom", ha="left", fontsize=12, color=vs.MUTED)
+    a1.bar(k, v["p10"] * 10, color=vs.ACCENT if m == "ML" else vs.NEUTRAL, width=0.6)      # unit: hits per 10 reviewed markets
+    a1.plot([k, k], [x * 10 for x in v["ci"]], color=vs.TEXT, lw=2)
+    a1.text(k, 0.3, f"{v['p10'] * 10:.2f}\nof 10", ha="center", va="bottom", fontsize=15, fontweight="bold", color="white")
+a1.axhline(E["ceiling"] * 10, color=vs.TEXT, ls="--", lw=1)
+a1.text(-0.42, E["ceiling"] * 10 + 0.08, f"ceiling {E['ceiling'] * 10:.2f} of 10 (many titles enter < 10 markets)", va="bottom", ha="left", fontsize=12, color=vs.MUTED)
 a1.set_xticks(range(3), lab, fontsize=12)
-a1.set_ylim(0, 0.7)
-a1.set_ylabel("P@10 on 229 titles (95% CI)")
+a1.set_ylim(0, 7)
+a1.set_ylabel("Hits per 10 reviewed markets\n(mean of 229 titles, 95% CI)")
 a1.set_title("Hits in the top 10 markets, 2026 Jan–Sep", fontsize=15)
 d = [("Final − B1", E["ML_minus_B1"]), ("Final − B0", E["ML_minus_B0"])]
 for k, (l, x) in enumerate(d):
-    a2.plot(x["ci"], [k, k], color=vs.TEXT, lw=2.5)
-    a2.plot(x["diff"], k, "o", color=vs.ACCENT, ms=10)
-    a2.text(x["diff"], k - 0.22, f"+{x['diff'] * 10:.2f} markets  [{x['ci'][0] * 10:+.2f}, {x['ci'][1] * 10:+.2f}]", ha="center", fontsize=12)
+    a2.plot([z * 10 for z in x["ci"]], [k, k], color=vs.TEXT, lw=2.5)
+    a2.plot(x["diff"] * 10, k, "o", color=vs.ACCENT, ms=10)
+    a2.text(x["diff"] * 10, k - 0.22, f"+{x['diff'] * 10:.2f} markets  [{x['ci'][0] * 10:+.2f}, {x['ci'][1] * 10:+.2f}]", ha="center", fontsize=12)
 a2.axvline(0, color=vs.NEUTRAL, lw=1)
 a2.set_yticks(range(2), [l for l, _ in d])
 a2.set_ylim(1.6, -0.6)
-a2.set_xlabel("Difference in P@10 (95% CI, title bootstrap by quarter)")
+a2.set_xlabel("Extra hits per 10 markets (95% CI, title bootstrap by quarter)")
 a2.set_title("Difference per title", fontsize=15)
 fig.suptitle(f"2026: the final model beats language history by a small but confirmed margin (+{E['ML_minus_B1']['diff'] * 10:.2f} of 10)",
              x=0.01, ha="left", fontsize=18, fontweight="bold")
@@ -75,8 +75,8 @@ ax.set_ylim(11.2, -2.3)
 ax.set_yticks(range(1, 11), [f"#{k}" for k in range(1, 11)])
 ax.set_xticks([])
 ax.spines[["left", "bottom"]].set_visible(False)
-ax.set_title(f"Lady Dua: language history moves the list from small markets to Asia; added information only reorders it\n"
-             f"(shaded = entered the Top 10 within 8 weeks; she entered {L['entries']} of {L['overseas_markets']} overseas markets, so most lists hit 10/10)",
+ax.set_title(f"Lady Dua: language history moves the list from small markets to Asia; added information changes the order and some markets\n"
+             f"(shaded = entered the Top 10 within 8 weeks; she entered {L['entries']} of {L['overseas_markets']} overseas markets: B1 and every ML list 10/10, B0 9/10)",
              fontsize=15)
 vs.save_final(fig, "s5_lead_rank_change", pd.DataFrame(rows))
 plt.close(fig)
@@ -88,20 +88,20 @@ cnt = pd.Series(p).value_counts().sort_index()
 ax.bar(cnt.index * 10, cnt.values, width=0.7, color=vs.NEUTRAL)
 mean = p.mean()
 ax.axvline(mean * 10, color=vs.TEXT, ls="--", lw=1)
-ax.text(mean * 10 + 0.1, cnt.max() * 0.97, f"mean {mean * 10:.2f}\nceiling {E['ceiling'] * 10:.2f}\nB1 {E['B1']['p10'] * 10:.2f}", va="top", fontsize=12)
-marks = [(L["name"].replace("The Art of Sarah", "Lady Dua"), L["hits"]["ML"], vs.ACCENT)] + \
-        [(a["name"], a["hits"]["ML"], vs.SUPPORT) for a in R["aux_cases"]["cases"]]
-place = {0: (-1.6, 18), 1: (0, 10), 2: (0, 10), 3: (-1.6, 6)}            # label offsets so names at the same bar do not overlap
-for k, (n, h, col) in enumerate(marks):
+ax.text(mean * 10 + 0.1, cnt.max() * 0.97, f"final model mean {mean * 10:.2f}\nceiling {E['ceiling'] * 10:.2f}\nB1 {E['B1']['p10'] * 10:.2f}\nB0 {E['B0']['p10'] * 10:.2f}", va="top", fontsize=12)
+marks = [("Lady Dua", L["hits"]["ML"], L["hits"]["B1"], vs.ACCENT)] + \
+        [(a["name"], a["hits"]["ML"], a["hits"]["B1"], vs.SUPPORT) for a in R["aux_cases"]["cases"]]
+place = {0: (-1.6, 18), 1: (-0.8, 10), 2: (0.5, 4), 3: (-1.6, 6)}            # label offsets so names at the same bar do not overlap
+for k, (n, h, hb, col) in enumerate(marks):
     top = cnt.get(h / 10, 0)
     dx, dy = place[k]
-    ax.annotate(f"{n} ({h}/10)", (h, top), (h + dx, top + 6 + dy), ha="center", fontsize=12, color=col, fontweight="bold",
+    ax.annotate(f"{n} (ML {h} · B1 {hb})", (h, top), (h + dx, top + 6 + dy), ha="center", fontsize=12, color=col, fontweight="bold",
                 arrowprops=dict(arrowstyle="-", color=col))
 ax.set_ylim(0, cnt.max() + 32)
 ax.set_xticks(range(0, 11))
 ax.set_xlabel("Final-model hits in the top 10 markets (2026 title)")
 ax.set_ylabel("Titles")
-ax.set_title(f"Lady Dua's 10/10 is at the {L['percentile_ML_p10'] * 100:.0f}th percentile of 2026 titles; {E['no_entry_share'] * 100:.0f}% entered no overseas market",
+ax.set_title(f"Lady Dua's 10/10 is at percentile {L['percentile_ML_p10'] * 100:.0f} of 2026 titles\n{int((p == 0).sum())} titles got 0 hits ({int(round(E['no_entry_share'] * E['titles']))} entered no overseas market)",
              fontsize=16)
 vs.save_final(fig, "s5_lead_vs_2026", pd.DataFrame(dict(hits=(cnt.index * 10).round().astype(int), titles=cnt.values)))
 plt.close(fig)
