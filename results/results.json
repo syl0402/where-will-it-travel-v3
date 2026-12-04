@@ -3578,5 +3578,225 @@
    "0.02": 2.0
   },
   "note": "B1-B0 per-title spread is a stand-in for ML-B1; no model fitted, 2026 not opened"
+ },
+ "features": {
+  "rows": 102827,
+  "titles": 1118,
+  "rows_expected": 102827,
+  "nonfinite": 0,
+  "title_vars_constant_within_title": {
+   "lang_reach": true,
+   "genre_reach": true,
+   "nnLG_reach": true,
+   "nnLGT_reach": true
+  },
+  "sets": {
+   "I1": [
+    "market_pop",
+    "same_lang",
+    "same_region",
+    "lang_hist",
+    "country_hist",
+    "lang_reach"
+   ],
+   "I2": [
+    "market_pop",
+    "same_lang",
+    "same_region",
+    "lang_hist",
+    "country_hist",
+    "lang_reach",
+    "genre_hist",
+    "genre_reach"
+   ],
+   "I3": [
+    "market_pop",
+    "same_lang",
+    "same_region",
+    "lang_hist",
+    "country_hist",
+    "lang_reach",
+    "genre_hist",
+    "genre_reach",
+    "nnLG_rate",
+    "nnLG_reach"
+   ],
+   "I4": [
+    "market_pop",
+    "same_lang",
+    "same_region",
+    "lang_hist",
+    "country_hist",
+    "lang_reach",
+    "genre_hist",
+    "genre_reach",
+    "nnLGT_rate",
+    "nnLGT_reach"
+   ]
+  },
+  "baselines": {
+   "B0": "market_pop",
+   "B1": "lang_hist"
+  },
+  "summary": {
+   "market_pop": {
+    "mean": 1.0,
+    "std": 0.2684,
+    "min": 0.0821,
+    "50%": 1.031,
+    "max": 1.7077
+   },
+   "same_lang": {
+    "mean": 0.1177,
+    "std": 0.3222,
+    "min": 0.0,
+    "50%": 0.0,
+    "max": 1.0
+   },
+   "same_region": {
+    "mean": 0.1493,
+    "std": 0.3564,
+    "min": 0.0,
+    "50%": 0.0,
+    "max": 1.0
+   },
+   "lang_hist": {
+    "mean": 1.0067,
+    "std": 0.6698,
+    "min": 0.001,
+    "50%": 0.9573,
+    "max": 5.6347
+   },
+   "country_hist": {
+    "mean": 1.022,
+    "std": 0.7404,
+    "min": 0.0017,
+    "50%": 0.9506,
+    "max": 5.6347
+   },
+   "genre_hist": {
+    "mean": 1.1099,
+    "std": 0.6555,
+    "min": 0.0008,
+    "50%": 1.1046,
+    "max": 4.1397
+   },
+   "nnLG_rate": {
+    "mean": 1.2372,
+    "std": 1.075,
+    "min": 0.0051,
+    "50%": 0.9741,
+    "max": 5.6767
+   },
+   "nnLGT_rate": {
+    "mean": 1.1697,
+    "std": 1.0255,
+    "min": 0.0051,
+    "50%": 0.8683,
+    "max": 5.6767
+   },
+   "lang_reach": {
+    "mean": 1.0073,
+    "std": 0.3966,
+    "min": 0.1538,
+    "50%": 1.1536,
+    "max": 2.8378
+   },
+   "genre_reach": {
+    "mean": 1.1102,
+    "std": 0.5345,
+    "min": 0.1788,
+    "50%": 1.1064,
+    "max": 2.721
+   },
+   "nnLG_reach": {
+    "mean": 1.2541,
+    "std": 0.9153,
+    "min": 0.0199,
+    "50%": 1.0037,
+    "max": 4.9181
+   },
+   "nnLGT_reach": {
+    "mean": 1.1824,
+    "std": 0.8775,
+    "min": 0.0171,
+    "50%": 0.8987,
+    "max": 4.5579
+   }
+  },
+  "lead": {
+   "rows": 92,
+   "history_titles": 1232,
+   "top10_B0": [
+    "MT",
+    "MQ",
+    "SK",
+    "MU",
+    "NC",
+    "GP",
+    "AE",
+    "HU",
+    "LU",
+    "RE"
+   ],
+   "top10_B1": [
+    "SG",
+    "HK",
+    "ID",
+    "MY",
+    "TW",
+    "PH",
+    "TH",
+    "VN",
+    "QA",
+    "AE"
+   ]
+  }
+ },
+ "step2_check": {
+  "future_invariance": {
+   "quarters": 16,
+   "failed": [],
+   "passed": true
+  },
+  "shuffled_outcomes": {
+   "info_set": "I4",
+   "settings": {
+    "LR": {
+     "C": 0.01
+    },
+    "RF": {
+     "max_features": "sqrt",
+     "min_samples_leaf": 200
+    },
+    "XGB": {
+     "max_depth": 2,
+     "n_estimators": 300
+    },
+    "ANN": {
+     "nodes": 8,
+     "alpha": 1
+    }
+   },
+   "pooled_valid_p10": {
+    "LR": 0.3789737171464331,
+    "RF": 0.37021276595744684,
+    "XGB": 0.3700876095118899,
+    "ANN": 0.3784730913642053,
+    "B0": 0.3795994993742177
+   },
+   "threshold": 0.38959949937421773,
+   "anomalies": [],
+   "valid_titles": 799
+  },
+  "hand_calculation": {
+   "titles": {
+    "255690": 1.1102230246251565e-16,
+    "233237": 0.0,
+    "288913": 2.220446049250313e-16
+   },
+   "max_abs_diff": 2.220446049250313e-16,
+   "passed": true
+  }
  }
 }

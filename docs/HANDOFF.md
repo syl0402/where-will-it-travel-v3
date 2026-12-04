@@ -7,7 +7,7 @@ CLAUDE.md → docs/STATUS.md → 이 문서 → docs/project_plan.md → docs/de
 - 이번이 마지막 설계 보완(사용자). 중대한 오류가 없는 한 설계를 바꾸지 않는다.
 - 레이디 두아(tmdb 273977, 2026 Q1) 유지. 결과 노출 2편 포함 여부는 확인 불가(기록됨).
 
-## Step 2에서 할 일 (사용자 시작 지시 뒤)
+## Step 2 (완료, Codex 검토 대기: docs/review_step2_prompt.md)
 1. scripts/s2_features.py: 결정일 이력, 상대값, 시장 수준·작품 수준 변수(project_plan 7절), B0·B1 점수
 2. scripts/s2_check.py: ① 미래 불변(엄격) ② 결과 섞기(I4 × 4 알고리즘, 가장 단순한 설정, B0 + 1%p 초과 = 이상 징후 → 원인 조사) ③ 손계산 대조
 3. data_dictionary 변수별 설명, omitted_variables 재확인
