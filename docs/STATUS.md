@@ -28,3 +28,4 @@
 
 실행(프로젝트 루트): `../where-will-it-travel/.venv/Scripts/python -u -X utf8 scripts/s0_prepare.py` → `s1_eda.py` → `s1_similar.py` → `s1_design_check.py` → `s1_data_audit.py` → `s1_sesoi_check.py` → `s2_features.py` → `s2_check.py`(약 2분) → `s3_tune.py`(약 14분, 칸별 저장·이어하기) → `s3_analyze.py` → `s4_select.py` → `s5_evaluate.py`(1회만, 재실행 거부; `--dry 폴더`는 가짜 결과 시험) → `s5_figures.py`
 - **발표 자료 (2026-12-04):** slides/Where_Will_It_Travel_v3_Slides_with_Script_KO.pdf (27쪽, 본 발표 16장 + 부록 10장, 배정 19:25, 대본 추정 18:43 @300음절/분; 2026-12-05 2·3·7·10·15·16장 보강). 확정 결과(results.json)만 사용, 새 모델·분석 없음. 스크립트 s7_deck_charts.py → s7_deck.py. 미커밋.
+- **팀원용 Brief 2종 (2026-12-05):** briefs/Where_Will_It_Travel_v3_Project_Brief.pdf (4쪽), briefs/Where_Will_It_Travel_v3_Project_Explanation_Brief.pdf (15쪽). 확정 결과(results.json)와 기존 그림만 사용, 새 분석·학습 없음. 스크립트 s8_brief_lib.py → s8_project_brief.py, s8_explanation_brief.py. 원본·그림 위치는 briefs/README.md. 미커밋.

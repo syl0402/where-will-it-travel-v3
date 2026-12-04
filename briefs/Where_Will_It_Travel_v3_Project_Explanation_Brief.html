@@ -1,0 +1,256 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>Project Explanation Brief</title><style>
+@page{size:210mm 297mm;margin:0}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;font-family:'Segoe UI','Malgun Gothic',sans-serif;color:#1F2420;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;padding:13mm 15mm 10mm 15mm;display:flex;flex-direction:column;page-break-after:always;overflow:hidden;position:relative}
+.page:last-child{page-break-after:auto}
+.hdr{flex:none;display:flex;justify-content:space-between;font-size:10.5px;color:#6B7068;border-bottom:1px solid #DCD8CE;padding-bottom:5px;margin-bottom:10px;font-family:'Malgun Gothic','Segoe UI',sans-serif}
+.body{flex:1;min-height:0;overflow:hidden;font-family:'Malgun Gothic','Segoe UI',sans-serif;font-size:12.6px;line-height:1.62}
+.ftr{flex:none;display:flex;justify-content:space-between;font-size:10px;color:#6B7068;padding-top:6px;border-top:1px solid #EEE}
+h1{font-size:23px;margin:0 0 4px 0;color:#1F2420;line-height:1.25;font-family:'Segoe UI','Malgun Gothic',sans-serif}
+.lead{font-size:14px;color:#2E5E45;font-weight:700;margin:0 0 8px 0;line-height:1.45}
+h2{font-size:16px;margin:12px 0 6px 0;color:#2E5E45;display:flex;align-items:center;gap:8px;border-bottom:1.5px solid #CBD8CE;padding-bottom:4px}
+h2 .n{background:#2E5E45;color:#fff;font-size:12px;border-radius:4px;padding:1px 7px}
+h3{font-size:13.6px;margin:9px 0 3px 0;color:#1F2420}
+p{margin:0 0 6px 0}
+ul{margin:0 0 6px 0;padding-left:18px}li{margin:1px 0}
+b.g{color:#2E5E45}b.r{color:#B4443A}
+.box{border-radius:6px;padding:7px 11px;margin:6px 0;font-size:12.2px;line-height:1.55}
+.box .k{font-size:10.5px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;margin-bottom:2px}
+.key{background:#E8EDE6}.key .k{color:#2E5E45}
+.read{background:#FBF6EA;border-left:3px solid #C9A23A}.read .k{color:#7A5B12}
+.warn{background:#F6E9E6;border-left:3px solid #B4443A}.warn .k{color:#B4443A}
+.q{background:#F3F5F8;border-left:3px solid #6B7068}.q .k{color:#4A5260}
+table.t{border-collapse:collapse;width:100%;margin:5px 0 7px 0;font-size:11.4px;line-height:1.4}
+table.t th{background:#E8EDE6;color:#1F2420;font-weight:700;padding:4px 6px;text-align:left;border-bottom:1.5px solid #9DB3A3}
+table.t td{padding:3.5px 6px;border-bottom:1px solid #E2E0DA;vertical-align:top}
+table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
+table.t tr.hl td{background:#F6EFD8;font-weight:700}
+.fig{margin:6px 0 4px 0}
+.fig .ft{font-size:12.4px;font-weight:700;color:#1F2420;margin-bottom:3px}
+.fig img{display:block;margin:0 auto;max-width:100%;object-fit:contain}
+.cap{font-size:11px;color:#4F554E;line-height:1.5;margin-top:3px}
+.cap b{color:#1F2420}
+.row{display:flex;gap:12px;align-items:flex-start}.row>*{flex:1;min-width:0}
+.tiles{display:flex;gap:8px;margin:6px 0}
+.tile{flex:1;background:#F3F1EC;border-radius:6px;padding:6px 9px}
+.tile .v{font-size:21px;font-weight:700;color:#2E5E45;line-height:1.15;font-family:'Segoe UI',sans-serif}
+.tile .l{font-size:10.6px;color:#4F554E;line-height:1.35}
+.flow{display:flex;align-items:stretch;gap:4px;margin:6px 0}
+.flow .s{flex:1;background:#E8EDE6;border-radius:5px;padding:5px 7px;font-size:10.8px;line-height:1.4}
+.flow .s b{display:block;color:#2E5E45;font-size:11.4px}
+.flow .a{flex:none;align-self:center;color:#2E5E45;font-weight:700}
+.small{font-size:11px;color:#4F554E}
+.src{font-size:10px;color:#8A8F87}
+</style></head><body><div class="page"><div class="hdr"><span>Where Will It Travel? v3 · Project Explanation Brief</span><span>1 Executive Summary</span></div><div class="body"><h1>Project Explanation Brief — 넷플릭스 오리지널, 해외 어디부터 검토할까</h1>
+<div class="lead">이 문서는 분석에 직접 참여하지 않은 팀원이 프로젝트를 처음부터 이해하고, 자기 말로 설명하고, 질문에 답할 수 있도록 쓴 학습용 보고서다.
+모든 숫자는 v3 최종 결과(results/results.json)이며, 단위 “곳”은 <b>추천 10곳 중 실제로 Top 10에 들어간 시장 수</b>다.</div>
+<h2><span class="n">1</span>Executive Summary</h2>
+<table class="t"><tr><th class="" style="width:15%"></th><th class="" style="width:85%">한 줄 요약</th></tr><tr class=""><td class="">핵심 질문</td><td class="">공개를 앞둔 넷플릭스 오리지널마다, 공개 후 8주 안에 그 나라 Top 10에 들어갈 해외 시장 10곳을 <b>공개 전 정보만으로</b> 먼저 추천할 수 있는가?</td></tr><tr class=""><td class="">접근</td><td class="">작품 × 해외 시장(92곳) 행으로 펼쳐 “진입 1/0”을 맞히는 분류 모델 → 시장 점수로 순위 → 상위 10곳. 정보 조합 4개(I1~I4) × 알고리즘 4개(LR·RF·XGBoost·ANN) = 16개 조합을 시간순 Validation으로 비교</td></tr><tr class=""><td class="">기준선</td><td class="">B0 = 시장 인기순(학습 없음), <b>B1 = 같은 언어 과거 작품의 진입률순</b>(학습 없음, 엑셀로도 가능한 강한 규칙)</td></tr><tr class=""><td class="">주요 발견</td><td class="">언어 이력이 대부분을 한다(B1 − B0 +1.53 [1.35, 1.71]곳). 장르·유사작은 각각 약 0.1곳을 더하고, 줄거리 임베딩은 추가 개선 근거를 확인하지 못했다. 복잡한 알고리즘의 일관된 우위는 없었다</td></tr><tr class=""><td class="">최종 모델</td><td class=""><b>I3 + Logistic Regression</b> (C = 0.1). 미리 정한 규칙(Validation 적중 합 최대)으로 선정: 4,530곳, 2위 I4 + ANN 4,529곳</td></tr><tr class=""><td class="">2026 Test</td><td class="">229편에서 10곳 중 평균 5.26곳 vs B1 5.10곳 vs B0 3.55곳. 최종 − B1 <b>+0.15 [0.03, 0.28]</b> → 작지만 확인된 우위</td></tr><tr class=""><td class="">비즈니스 결론</td><td class="">언어 이력이라는 단순한 규칙에서 출발하고, 모델로 경계의 시장을 다듬는 방식을 <b>제안</b>한다. 추가 예측 가치는 확인했지만 경제적 타당성은 검증하지 않았다</td></tr></table>
+<div class="tiles"><div class="tile"><div class="v">1,118</div><div class="l">개발 작품 (2022–25)<br>× 해외 92개 시장</div></div><div class="tile"><div class="v">799</div><div class="l">Validation 작품<br>(2023 · 2024 · 2025)</div></div><div class="tile"><div class="v">229</div><div class="l">2026 Test 작품<br>(봉인 후 1회 개봉)</div></div><div class="tile"><div class="v">5.26</div><div class="l">최종 모델 2026 적중<br>(상한 5.96곳, 달성률 88%)</div></div><div class="tile"><div class="v">+35</div><div class="l">B1보다 더 맞힌 시장<br>(229편 합계)</div></div></div>
+<div class="fig"><div class="ft">한 장으로 보는 프로젝트: 맨 끝줄 소년의 추천 목록은 언어 이력에서 크게 바뀌고, 이후 정보는 경계의 1~2곳을 바꾼다</div><img src="file:///C:/Users/abovq/projects/where-will-it-travel-v3/figures/final/s6_case_rank_change.png" style="max-height:268px;"><div class="cap"><b>읽는 법</b>: 열 = 방법, 칸 = 1~10위 추천 시장(국가 코드), 분홍 = 실제로 8주 안에 Top 10 진입, 굵은 테두리 = 바로 앞 목록에 없던 새 시장. 맨 아래 = 10곳 중 적중 수. 왼쪽 두 열은 학습 없는 규칙, 오른쪽 네 열은 정보를 더해 가는 ML 모델이며 I3·I4는 I2에서 갈라진 병렬 조합이다.</div></div>
+<div class="box q"><div class="k">이 문서의 흐름</div>2 문제 정의 → 3 데이터·설계 → 4 EDA(단서) → 5 Feature Engineering(단서를 숫자로) → 6 모델 비교 → 7 선정 → 8 2026 평가 → 9 사례·활용 → 10 결론·한계</div>
+</div><div class="ftr"><span>숫자 출처: results/results.json (v3 최종)</span><span>1 / 15</span></div></div><div class="page"><div class="hdr"><span>Where Will It Travel? v3 · Project Explanation Brief</span><span>2 Business Problem & RQs</span></div><div class="body"><h2><span class="n">2</span>Business Problem & Research Questions</h2>
+<h3>왜 이 프로젝트를 하는가?</h3>
+<p>넷플릭스 오리지널은 여러 나라에 동시에 공개되지만, 실제로 각 나라의 Top 10에 오르는 곳은 작품마다 크게 다르다. 2022–25년 작품의 23%는 해외 어디에도 들지 못했고,
+24%는 50곳 이상에 들어갔다. 작품을 공급하는 제작사·배급사는 공개 전에 현지 파트너 협의, 현지 홍보 자료·인터뷰 준비를 <b>어느 나라부터</b> 할지 정해야 한다.
+검토 여력은 한정되어 있으므로, 이 결정은 “시장 목록의 순서”를 정하는 문제다.</p>
+<h3>누가, 언제, 어떤 결정을 하는가?</h3>
+<table class="t"><tr><th class="" style="width:15%">항목</th><th class="" style="width:38%">내용</th><th class="" style="width:47%">왜 이렇게 정했나</th></tr><tr class=""><td class="">의사결정자</td><td class="">제작사·배급사의 해외 전략 담당자 (가정)</td><td class="">넷플릭스 내부 Analytics 접근이 제한적인 쪽이 공개 자료 기반 예측을 가장 필요로 함</td></tr><tr class=""><td class="">결정 시점</td><td class=""><b>결정일 = 공개 분기의 첫날</b> (1/1, 4/1, 7/1)</td><td class="">이 시점에 자기 작품 정보는 알지만 공개 후 결과는 모름. 분기 단위라 과거 이력 갱신 규칙이 단순</td></tr><tr class=""><td class="">결정</td><td class="">먼저 검토할 해외 시장 10곳</td><td class="">10 = 가정한 검토 여력. “어디까지 갈까”가 아니라 “어디부터 볼까”</td></tr><tr class=""><td class="">결과(Target)</td><td class="">공개 후 8주 안에 그 나라 주간 Top 10 진입 (1/0)</td><td class="">나라별 시청량은 공개되지 않지만 국가별 Top 10은 누구나 볼 수 있음</td></tr></table>
+<h3>RQ1~RQ3는 각각 무엇을 확인하나?</h3>
+<table class="t"><tr><th class="" style="width:6%"></th><th class="" style="width:28%">질문</th><th class="" style="width:44%">확인하는 것과 방법</th><th class="" style="width:22%">답</th></tr><tr class=""><td class="">RQ1</td><td class="">어떤 작품 정보가 진입 시장 예측에 도움이 되는가?</td><td class="">EDA로 관련성을 보고(Step 1), 같은 알고리즘 안에서 정보 조합을 하나씩 더해 Validation 적중이 늘어나는지 비교(Step 3)</td><td class="">언어 이력이 대부분, 장르·유사작 약간, 줄거리 근거 없음</td></tr><tr class=""><td class="">RQ2</td><td class="">어떤 정보 × 알고리즘 조합이 가장 잘 예측하는가?</td><td class="">16개 조합을 같은 조건에서 비교하고 미리 정한 규칙으로 하나를 고름(Step 3·4)</td><td class="">I3 + LR. 복잡한 알고리즘의 일관된 우위 없음</td></tr><tr class=""><td class="">RQ3</td><td class="">고른 모델이 새 기간에도 단순 규칙보다 나은가? 실무적 의미는?</td><td class="">2026 작품 229편에서 단 한 번 B1(주)·B0(보조)와 비교(Step 5)</td><td class="">B1보다 +0.15곳, 확인됨</td></tr></table>
+<div class="box key"><div class="k">핵심 지표 Precision@10을 실무 언어로</div>P@10 = 추천 10곳 중 실제 진입한 시장의 비율. 0.6 = “10곳 중 6곳 적중”. 해외 진입이 0곳인 작품도 0으로 포함한다. 그래서 진입 시장이 10곳보다 적은 작품은 아무리 잘 맞혀도 10곳을 채울 수 없고, 가능한 최댓값인 <b>상한(ceiling)</b>이 10보다 낮다. 성과는 항상 상한·B0·B1과 함께 읽는다.</div>
+<h3>분석의 범위: 예측하지 않는 것</h3>
+<ul><li><b>시청자 수, 매출, 시청 시간</b>: Top 10 진입 여부만 본다. 많이 봤는지가 아니라 “그 나라 Top 10에 들었는가”다.</li>
+<li><b>홍보 효과, 인과관계</b>: “언어 때문에 진입했다”가 아니라 “언어 이력과 진입이 관련된다”까지만 말한다. 나라별 제공 여부·더빙·홍보는 관측되지 않는다.</li>
+<li><b>경제적 타당성</b>: 비용·편익 자료가 없어 모델 도입의 손익은 계산하지 않았다.</li>
+<li><b>새 시장 발굴</b>: 과거 진입 패턴을 따르는 추천이므로, 한 번도 열리지 않은 시장을 찾는 도구가 아니다.</li></ul>
+</div><div class="ftr"><span>숫자 출처: results/results.json (v3 최종)</span><span>2 / 15</span></div></div><div class="page"><div class="hdr"><span>Where Will It Travel? v3 · Project Explanation Brief</span><span>3 Data & Research Design</span></div><div class="body"><h2><span class="n">3</span>Data & Research Design</h2>
+<h3>데이터 출처와 표본</h3>
+<table class="t"><tr><th class="" style="width:18%">자료</th><th class="" style="width:40%">출처</th><th class="" style="width:42%">무엇에 쓰나</th></tr><tr class=""><td class="">국가별 주간 TV Top 10</td><td class="">Netflix 공개 차트, 2021-07-04 ~ 2026-11-22, 93개국(러시아 제외)</td><td class="">Target(8주 안 진입)과 시장별 과거 이력</td></tr><tr class=""><td class="">작품 정보</td><td class="">TMDB (차트 행과 매칭 검증 완료)</td><td class="">작품 목록, 원어·제작국·장르·영어 줄거리(임베딩 all-MiniLM-L6-v2, 저장값 재사용)</td></tr><tr class=""><td class="">시청 보고서</td><td class="">Netflix Engagement Report (2023–2026 상반기)</td><td class="">공개일. 전 세계 제공 여부는 2026 민감도 분석에만. 시청 시간은 입력으로 쓰지 않음</td></tr></table>
+<p><b>표본 기준</b>: TMDB 방송망이 넷플릭스 단독인 <b>TV 시즌 1</b>, 장르 정보가 있는 작품(누락 7편 제외), 해외 미진입작도 0으로 포함.
+작품 목록을 차트가 아니라 TMDB에서 만들었기 때문에, 한 번도 차트에 오르지 못한 작품(개발 152편, 13.6%)도 빠지지 않는다. 이것이 “잘된 작품만 보는” 선택 편향을 막는다.</p>
+<h3>분석 단위와 Target</h3>
+<p>작품 하나를 <b>제작국을 뺀 해외 시장</b>(보통 92곳)으로 펼친다. 각 행 = (작품, 시장), Target = 공개 주(w1)부터 8개 차트 주 안에 그 나라 Top 10에 들었으면 1.
+개발 작품 1,118편이 102,827행이 된다. 행은 10만 개지만 같은 작품의 92행은 서로 독립이 아니므로, Confidence Interval은 <b>작품 단위</b>로 다시 뽑는 Bootstrap으로 계산한다.</p>
+<h3>Train · Validation · Test와 결정일</h3>
+<table class="t" style="font-size:10.6px;text-align:center"><tr><th></th><th>2021 H2</th><th>2022</th><th>2023</th><th>2024</th><th>2025</th><th>2026 1~9월</th></tr>
+<tr><td style="text-align:left"><b>Fold 1</b></td><td style="background:#E5E2DA">이력</td><td style="background:#D6E4DA">Train</td><td style="background:#2E5E45;color:#fff">Validation 269</td><td></td><td></td><td></td></tr>
+<tr><td style="text-align:left"><b>Fold 2</b></td><td style="background:#E5E2DA">이력</td><td style="background:#D6E4DA">Train</td><td style="background:#D6E4DA">Train</td><td style="background:#2E5E45;color:#fff">Validation 246</td><td></td><td></td></tr>
+<tr><td style="text-align:left"><b>Fold 3</b></td><td style="background:#E5E2DA">이력</td><td style="background:#D6E4DA">Train</td><td style="background:#D6E4DA">Train</td><td style="background:#D6E4DA">Train</td><td style="background:#2E5E45;color:#fff">Validation 284</td><td></td></tr>
+<tr><td style="text-align:left"><b>최종</b></td><td style="background:#E5E2DA">이력</td><td style="background:#D6E4DA" colspan="4">Train 1,083 (2026-01-01까지 관찰 끝난 작품)</td><td style="background:#F2D58A"><b>Test 229</b> · 1회</td></tr></table>
+<p>각 작품의 <b>결정일</b>은 공개 분기의 첫날이다. 작품의 결과는 8주 관찰이 끝난 날(마감일)부터 “과거 이력”으로 쓸 수 있다. 그래서 예를 들어 2026년 4월 1일 결정일에는
+1분기 초에 공개돼 3월 말까지 마감된 2026년 작품의 결과도 이력에 들어간다(실무에서도 그때 알 수 있는 정보). 모델 자체는 2026년에 다시 학습하지 않는다.</p>
+<div class="box warn"><div class="k">Data Leakage 방지: 4가지 규칙과 2가지 검사</div><b>규칙</b> ① 모든 이력·유사작·진입률은 대상 작품의 결정일까지 마감된 작품만으로 계산(Train 행도 동일) ② 한 작품의 모든 행은 한 집합에만, 무작위 행 분할 없음 ③ 표준화·학습은 Train 작품에서만 ④ 투표·인기도·순위·시청 시간·진입 시장 수 같은 공개 후 값은 입력 금지.<br><b>검사</b> ① 미래 불변: 결정일 뒤에 마감되는 모든 결과를 무작위로 바꿔도 16개 분기의 Feature가 하나도 변하지 않음(통과) ② 결과 섞기: 작품과 결과의 연결을 끊으면 어떤 알고리즘도 B0를 넘지 못함(10곳 중 3.70~3.79 vs 같은 조건의 B0 3.80) → 숨은 누수 경로가 없다는 근거.</div>
+<h3>왜 시간순 검증과 독립적인 Test가 필요한가?</h3>
+<p>실무에서는 항상 <b>과거 작품으로 미래 작품</b>을 예측한다. 작품을 무작위로 섞어 나누면 2025년 작품으로 2023년 작품을 맞히게 되어 성과가 부풀려진다. 또 16개 조합 중
+Validation 성과가 가장 좋은 것을 고르면, 그 성과에는 “운 좋게 잘 나온 몫”이 섞여 낙관적이 된다. 그래서 모든 선택을 끝내고 고정·기록한 뒤, 한 번도 보지 않은 2026년 작품으로
+<b>단 한 번</b> 평가했다. Validation은 고르는 데, Test는 판정하는 데만 쓴다.</p>
+</div><div class="ftr"><span>숫자 출처: results/results.json (v3 최종)</span><span>3 / 15</span></div></div><div class="page"><div class="hdr"><span>Where Will It Travel? v3 · Project Explanation Brief</span><span>4 EDA (1/3)</span></div><div class="body"><h2><span class="n">4</span>EDA — Feature를 설계하기 위한 아홉 가지 질문</h2>
+<p>EDA의 목적은 데이터 소개가 아니라 <b>다음 단계에서 어떤 Feature를 만들지 근거를 찾는 것</b>이다. 개발 작품 2022–25년 1,118편만 썼고, 모든 결과는 관련성의 사후적 기술이다.
+“예측에 도움이 된다”는 말은 EDA가 아니라 Step 3의 Validation 비교에서만 한다.</p>
+<h3>E1 · 결과는 어떤 모양인가? → 지표 설계</h3>
+<div class="fig"><div class="ft">47%의 작품이 해외 10곳 미만에 진입: “10곳 모두 적중”은 많은 작품에서 원래 불가능하다</div><img src="file:///C:/Users/abovq/projects/where-will-it-travel-v3/figures/analysis/eda_1_outcome.png" style="max-height:205px;"><div class="cap"><b>왼쪽</b>: 작품별 8주 안 해외 진입 시장 수의 분포(빨강 = 10곳 미만). <b>오른쪽</b>: 연도별 P@10 상한(빨강, 완벽한 순위일 때)과 무작위 순서의 P@10(회색 = 그해 평균 진입률). 띠 = 95% CI. <b>의미</b>: 성과를 상한·무작위와 함께 읽어야 하고, 진입 수준이 해마다 오른다(20% → 32%).</div></div>
+<h3>E2 · 시장 순서는 해마다 이어지는가? → 상대 진입률</h3>
+<div class="row"><div style="flex:0.9"><div class="fig"><div class="ft">시장 순서는 이어지지만 수준은 오른다</div><img src="file:///C:/Users/abovq/projects/where-will-it-travel-v3/figures/analysis/eda_2_market_order_vs_level.png" style="max-height:245px;"></div></div>
+<div><p class="small" style="margin-top:22px"><b>읽는 법</b>: 점 = 시장 하나. 가로 = 결정일(2025-01-01)까지의 과거 진입률, 세로 = 2025년 작품의 실제 진입률, 점선 = 같은 수준.</p>
+<p><b>발견</b>: 과거 순서와 그해 순서의 순위 상관은 0.71~0.83으로 높지만, 거의 모든 점이 점선 위에 있다(실제가 과거의 1.29~1.67배).
+<b>왜 중요한가</b>: 비율을 그대로 쓰면 Validation·Test 연도의 값이 Train에서 본 적 없는 범위로 밀려난다(트리 모델이 특히 취약).
+→ 모든 비율을 <b>결정일의 전체 평균 진입률로 나눈 상대값</b>으로 표현하기로 했다(5절).</p></div></div>
+<h3>E3 · 언어가 시장 순서를 바꾸는가? → 언어 이력(B1, 묶음 B)</h3>
+<div class="row"><div style="flex:1.15"><div class="fig"><div class="ft">같은 지역도 언어에 따라 뜨겁거나 차갑다</div><img src="file:///C:/Users/abovq/projects/where-will-it-travel-v3/figures/slides/charts/eda_language_region.png" style="max-height:205px;"></div></div>
+<div><p class="small" style="margin-top:22px"><b>읽는 법</b>: 행 = 작품 원어, 열 = 시장 지역, 칸 = 작품 × 시장 쌍 중 8주 안 진입 비율(진할수록 높음).</p>
+<p><b>발견</b>: 한국어 작품은 동·동남아시아 62%, 유럽 13%. 스페인어는 중남미 47%, 영어는 북미 51%. 언어별 시장 순서와 전체 순서의 상관은 영어 0.76, 한국어 −0.30.
+같은 주 언어 시장은 1.46배, 같은 지역은 1.74배 더 진입했다. → “같은 언어 과거 작품이 많이 들어간 시장” 순서인 <b>B1</b>과 언어 묶음 Feature의 근거.</p></div></div>
+</div><div class="ftr"><span>숫자 출처: results/results.json (v3 최종)</span><span>4 / 15</span></div></div><div class="page"><div class="hdr"><span>Where Will It Travel? v3 · Project Explanation Brief</span><span>4 EDA (2/3)</span></div><div class="body"><h3>E4 · 언어와 제작국은 같은 정보인가? → 두 이력 모두 유지</h3>
+<p>같은 언어·다른 제작국끼리 시장 순서 상관은 미국–영국 영어 0.93으로 거의 같지만, 스페인–멕시코 0.69, 미국–남아공 0.49로 갈리는 곳이 있다(다른 언어끼리 평균 0.21).
+→ 언어 이력(lang_hist)과 제작국 이력(country_hist)을 <b>둘 다</b> 두었다. 두 값은 0.94로 겹치므로 개별 계수는 해석하지 않는다.</p>
+<h3>E5 · 장르는 “어디로”를 말하는가, “얼마나 멀리”를 말하는가? → 장르 묶음(C)</h3>
+<div class="row"><div style="flex:0.8"><div class="fig"><div class="ft">장르는 진입 범위와 강하게 관련된다</div><img src="file:///C:/Users/abovq/projects/where-will-it-travel-v3/figures/slides/charts/eda_genre_reach.png" style="max-height:245px;"></div></div>
+<div><p class="small" style="margin-top:22px"><b>읽는 법</b>: 막대 = 장르별 평균 해외 진입 시장 수, 선 = 95% CI.</p>
+<p><b>발견</b>: 미스터리 46곳, 리얼리티 9곳으로 장르에 따라 진입 <b>범위</b>가 크게 다르다. 그런데 같은 장르·다른 언어 작품의 시장 순서 상관 중앙값은 0.07,
+같은 언어·다른 장르는 0.67이다. 즉 장르는 “어디로”보다 <b>“얼마나 멀리”</b>와 관련된다. 회차 수는 진입 범위와 무관했다(−0.03) → 회차는 Feature에서 뺐다.</p>
+<div class="box key"><div class="k">EDA의 핵심 요약</div><b>“어디로”는 언어가, “얼마나 멀리”는 장르·내용이 더 많이 말해 준다.</b></div></div></div>
+<h3>E6 · 얼마나 멀리 가느냐에 따라 들어가는 시장도 달라지는가? → 작품 수준 변수, 알고리즘 비교의 근거</h3>
+<div class="row"><div style="flex:0.8"><div class="fig"><div class="ft">좁게 간 한국 작품과 넓게 간 한국 작품은 첫 시장은 같고, 이후 퍼지는 곳이 다르다</div><img src="file:///C:/Users/abovq/projects/where-will-it-travel-v3/figures/analysis/eda_6_reach_korean.png" style="max-height:255px;"></div></div>
+<div><p class="small" style="margin-top:30px"><b>읽는 법</b>: 점 = 시장. 가로 = 해외 1~4곳에만 들어간 한국어 작품(16편)이 그 시장에 들어간 비율, 세로 = 20곳 이상 들어간 한국어 작품(43편)의 비율. 색 = 지역.</p>
+<p><b>발견</b>: 두 집단 모두 동아시아(SG·HK·ID 등)가 먼저지만, 넓게 간 작품은 중동·남아시아·중남미로도 간다. 시장 순서 상관은 0.47~0.53(한국·미국 영어·스페인어).
+<b>의미</b>: “얼마나 멀리 갈 작품인가”(작품 수준)와 “어느 시장인가”(시장 수준)가 <b>상호작용</b>할 수 있다. 이 상호작용을 스스로 찾을 수 있는 트리·ANN이 LR보다 나을 수 있다는
+<b>가설</b>이 생겼고, 이것이 4개 알고리즘을 비교한 실질적 이유다(결과는 6절: 지지되지 않음).</p>
+<p class="small">주의: 실제 진입 범위(결과)로 나눈 사후 비교다. 공개 전에는 진입 범위를 모르므로, 모델은 유사작·언어·장르로 추정한 범위만 쓸 수 있다.</p></div></div>
+</div><div class="ftr"><span>숫자 출처: results/results.json (v3 최종)</span><span>5 / 15</span></div></div><div class="page"><div class="hdr"><span>Where Will It Travel? v3 · Project Explanation Brief</span><span>4 EDA (3/3)</span></div><div class="body"><h3>E7 · 닮은 과거 작품은 시장도 닮았는가? → 유사작 묶음(D′·D), k = 15</h3>
+<div class="row"><div style="flex:1.2"><div class="fig"><div class="ft">유사작 15편의 시장은 같은 언어 작품 전체만큼 맞지만, 그보다 낫지는 않다</div><img src="file:///C:/Users/abovq/projects/where-will-it-travel-v3/figures/analysis/eda_7_similarity_k.png" style="max-height:210px;"></div></div>
+<div><p class="small" style="margin-top:22px"><b>읽는 법</b>: 가로 = 쓰는 유사작 수 k, 세로 = 작품 안 ROC-AUC(그 작품의 진입 시장을 미진입 시장보다 위에 놓을 확률, 0.5 = 무작위). 선 = 유사도 구성(L 언어·제작국, G 장르, T 줄거리).</p>
+<p><b>발견</b>: L이 들어간 구성은 k = 15~20에서 0.84로, 같은 언어 작품 전체(점선 0.838)와 비슷하다. 장르만·줄거리만은 0.70~0.72.</p></div></div>
+<p><b>E7b · 대신 유사작은 “얼마나 멀리”를 알려 준다</b>: 대상 작품의 해외 진입 비율과 유사작 평균 진입 비율의 상관은 L+G+T 0.51, L+G 0.46, 같은 언어 작품 전체 0.14였다.
+→ 유사작의 <b>시장별 진입률</b>(시장 수준)과 <b>평균 도달 범위</b>(작품 수준)를 둘 다 Feature로 만들고, 줄거리가 범위 신호를 0.46 → 0.51로 올렸으므로 줄거리 포함 버전(I4)을 따로 시험하기로 했다.</p>
+<h3>E8 · 신호는 얼마나 겹치나? → 기준선 B1 선택, 당김 m = 1</h3>
+<div class="fig"><div class="ft">언어 이력과 제작국 이력은 0.94로 겹치고, 언어 이력 하나만으로도 작품 안 AUC 0.838</div><img src="file:///C:/Users/abovq/projects/where-will-it-travel-v3/figures/analysis/eda_8_signals.png" style="max-height:215px;"><div class="cap"><b>왼쪽</b>: 신호끼리의 작품 안 순위 상관(진할수록 같은 순서). <b>오른쪽</b>: 신호 하나만으로 줄 세웠을 때의 작품 안 AUC(점선 0.5 = 무작위). <b>의미</b>: 언어 이력(0.838)이 시장 인기(0.656)보다 훨씬 강해, “언어 표만 보면 되지 않나?”라는 실무 질문에 답하려면 <b>B1을 기준선</b>으로 두어야 한다. 제작국 이력(0.846)은 조금 높지만 그 차이만으로 더 강하다고 할 수 없고, 언어는 작품마다 하나라 규칙이 더 단순하다.</div></div>
+<h3>E9 · 공개 전 신작에 유사작 찾기를 적용하면?</h3>
+<p>장르만으로 찾으면 다른 언어권의 같은 장르 작품이, 언어+장르로 찾으면 같은 언어의 작품이 잡힌다. 같은 장르여도 언어에 따라 갈 곳이 다르다는 E3·E5의 결론을
+한 작품으로 보여 준다. 발표에서는 같은 방식을 맨 끝줄 소년(9절)에 적용했다.</p>
+<table class="t"><tr><th class="" style="width:52%">EDA 발견</th><th class="" style="width:48%">→ Feature Engineering 결정</th></tr><tr class=""><td class="">E1 진입이 10곳 미만인 작품이 많고 수준이 해마다 다름</td><td class="">P@10을 상한·무작위·B0와 함께 보고, 0곳 작품도 포함</td></tr><tr class=""><td class="">E2 순서는 이어지지만 수준이 1.3~1.7배 오름</td><td class="">비율 변수를 결정일 평균 대비 <b>상대값</b>으로</td></tr><tr class=""><td class="">E3 언어가 순서를 바꿈 / E8 언어 이력 단독 0.838</td><td class=""><b>B1</b> 기준선, 묶음 B(언어·제작국 이력, 같은 언어·지역 표시)</td></tr><tr class=""><td class="">E4 같은 언어 안 제작국 차이</td><td class="">언어·제작국 이력 둘 다 유지</td></tr><tr class=""><td class="">E5 장르는 범위와 관련, 회차는 무관</td><td class="">묶음 C(장르 이력·장르 범위), 회차 제외</td></tr><tr class=""><td class="">E6 범위에 따라 시장이 달라짐</td><td class="">작품 수준 변수(reach) + 4개 알고리즘 비교</td></tr><tr class=""><td class="">E7·E7b 유사작은 순서는 언어만큼, 범위는 더 잘</td><td class="">묶음 D′(I3)·D(I4, 줄거리 포함), k = 15</td></tr></table>
+</div><div class="ftr"><span>숫자 출처: results/results.json (v3 최종)</span><span>6 / 15</span></div></div><div class="page"><div class="hdr"><span>Where Will It Travel? v3 · Project Explanation Brief</span><span>5 Feature Engineering (1/2)</span></div><div class="body"><h2><span class="n">5</span>Feature Engineering — 단서를 시장별 숫자로</h2>
+<h3>시장 수준 변수와 작품 수준 변수</h3>
+<table class="t"><tr><th class="" style="width:12%"></th><th class="" style="width:20%">값이 다른 단위</th><th class="" style="width:38%">예</th><th class="" style="width:30%">모델 안에서의 역할</th></tr><tr class=""><td class=""><b>시장 수준</b></td><td class="">작품 × 시장 (92행마다 다름)</td><td class="">시장 인기, 언어 이력, 제작국 이력, 장르 이력, 유사작 진입률, 같은 언어·같은 지역 표시</td><td class="">한 작품 안에서 <b>어느 시장을 위에 둘지</b> 직접 정한다 (“어디로”)</td></tr><tr class=""><td class=""><b>작품 수준</b></td><td class="">작품 (92행 모두 같은 값)</td><td class="">언어권 평균 도달 범위, 장르 평균 도달 범위, 유사작 평균 도달 범위</td><td class="">이 작품이 <b>얼마나 멀리</b> 갈지. 모든 시장의 점수를 함께 올리거나 내림</td></tr></table>
+<div class="box read"><div class="k">직관: 왜 작품 수준 변수는 LR에서 순서를 바꾸지 못하나</div>Logistic Regression의 점수는 변수 × 계수를 <b>더한 값</b>이다. 작품 수준 변수는 92개 시장 모두에 같은 값이 더해지므로, 시장 사이의 순서는 그대로다. 트리·ANN은 “멀리 갈 작품이면 중동 시장의 비중을 키운다” 같은 <b>상호작용</b>을 만들 수 있어 순서를 바꿀 수 있다. 이것이 E6의 가설을 시험하는 방법이었다.</div>
+<h3>상대 진입률과 당김(shrinkage)</h3>
+<p>예를 들어 <b>언어 이력</b>(lang_hist)은 “결정일까지 마감된 같은 원어 과거 작품 중 시장 c에 들어간 비율”이다. 두 가지 손질을 한다.</p>
+<ul><li><b>당김</b>: (진입 수 + m × 기준값) ÷ (작품 수 + m), m = 1. 과거 작품이 1~2편뿐인 언어에서 0% 또는 100% 같은 극단값이 나오지 않도록 전체 평균 쪽으로 살짝 당긴다.
+EDA에서 m = 1과 5는 같았고(AUC 0.838), 20은 오히려 나빴다(0.828).</li>
+<li><b>상대값</b>: 그 비율을 결정일의 전체 해외 평균 진입률로 나눈다. 1 = 평균, 2.7 = 평균의 2.7배. 작품 안의 시장 순서는 그대로 두고 연도 간 수준 이동(E2)을 완화한다.
+확인 결과 Train 95번째 백분위를 넘는 Validation 값이 10~42% → 0~3%로 줄었다.</li></ul>
+<h3>기준선 B0·B1: 왜 이 둘인가</h3>
+<table class="t"><tr><th class="" style="width:7%"></th><th class="" style="width:25%">규칙</th><th class="" style="width:50%">의미</th><th class="n" style="width:18%">Validation (799편)</th></tr><tr class=""><td class="">B0</td><td class="">시장 인기(market_pop) 순</td><td class="">모든 작품에 같은 목록. “아무 정보 없이 큰 시장부터”</td><td class="n">3.82곳</td></tr><tr class=""><td class="">B1</td><td class="">언어 이력(lang_hist) 순</td><td class="">같은 언어 과거 작품이 많이 들어간 시장부터. 스프레드시트로 만들 수 있는 강한 규칙</td><td class="n">5.35곳</td></tr></table>
+<p>둘 다 학습이 없다. ML이 B0만 이기면 “언어 표만 봐도 되지 않나?”에 답할 수 없으므로, <b>주 비교 대상은 B1</b>이다.</p>
+<h3>정보 조합 I1~I4: 하나씩 쌓고, 마지막에 두 갈래로</h3>
+<table class="t"><tr><th class="" style="width:7%">조합</th><th class="" style="width:40%">구성</th><th class="n" style="width:8%">변수 수</th><th class="" style="width:20%">더한 정보와 근거</th><th class="" style="width:25%">정보 확보 부담</th></tr><tr class=""><td class="">I1</td><td class="">시장 인기 + 언어·제작국 이력, 같은 언어·지역 표시, 언어권 도달 범위</td><td class="n">6</td><td class="">언어·근접성(E3·E4)</td><td class="">원어·제작국 (어느 작품이나 있음)</td></tr><tr class=""><td class="">I2</td><td class="">I1 + 장르 이력, 장르 도달 범위</td><td class="n">8</td><td class="">장르(E5)</td><td class="">+ 장르 태그</td></tr><tr class=""><td class="">I3</td><td class="">I2 + 유사작(언어·제작국·장르) 진입률·도달 범위</td><td class="n">10</td><td class="">유사작(E7·E7b)</td><td class="">+ 유사작 계산</td></tr><tr class=""><td class="">I4</td><td class="">I2 + 유사작(<b>+ 줄거리 임베딩</b>) 진입률·도달 범위</td><td class="n">10</td><td class="">줄거리(E7b 0.46 → 0.51)</td><td class="">+ 줄거리 수집·임베딩</td></tr></table>
+<div class="box key"><div class="k">I3와 I4는 병렬</div>I3와 I4는 모두 I2에서 갈라진다. 같은 k·m을 쓰고 차이는 <b>유사작을 찾을 때 줄거리를 쓰는가</b> 하나뿐이다. 그래서 I4 − I3는 “줄거리의 추가 가치”를 깨끗하게 보여 준다. I4는 I3 위에 줄거리 변수를 얹은 것이 아니다(변수 수가 둘 다 10).</div>
+</div><div class="ftr"><span>숫자 출처: results/results.json (v3 최종)</span><span>7 / 15</span></div></div><div class="page"><div class="hdr"><span>Where Will It Travel? v3 · Project Explanation Brief</span><span>5 Feature Engineering (2/2)</span></div><div class="body"><h3>유사작 Feature: Similarity와 Embedding</h3>
+<p>대상 작품과 결정일 전에 마감된 모든 과거 작품의 <b>유사도</b>를 계산해 가장 닮은 15편을 고른다. 유사도 = 세 요소의 같은 비중 평균이다.</p>
+<ul><li><b>L (언어·제작국)</b>: 같은 원어인가, 제작국이 겹치는가.</li>
+<li><b>G (장르)</b>: 장르 태그의 Jaccard 유사도 = 겹치는 태그 수 ÷ 두 작품 태그의 합집합 수. 예: {Mystery, Drama} vs {Crime, Mystery, Drama} → 2/3.</li>
+<li><b>T (줄거리, I4만)</b>: 영어 줄거리를 문장 임베딩 모델(all-MiniLM-L6-v2)로 384차원 벡터로 바꾸고, 두 벡터의 코사인 유사도를 후보 작품 안 백분위로 바꾼 값.
+임베딩은 “뜻이 비슷한 문장은 가까운 벡터”가 되도록 학습된 표현이라, 단어가 달라도 이야기가 비슷하면 가깝게 나온다. 저장된 값을 썼고 다시 계산하거나 학습시키지 않았다.</li></ul>
+<p>이렇게 고른 15편으로 두 변수를 만든다. <b>유사작 진입률</b>(시장 수준) = 15편 중 시장 c에 들어간 비율(당김·상대값 적용), <b>유사작 도달 범위</b>(작품 수준) = 15편의 평균 해외 진입 비율.</p>
+<div class="fig"><div class="ft">예: 맨 끝줄 소년과 가장 닮은 과거 한국 미스터리·드라마 작품들은 해외 38~70곳에 들어갔다</div><img src="file:///C:/Users/abovq/projects/where-will-it-travel-v3/figures/final/s6_case_similar.png" style="max-height:190px;"><div class="cap">결정일 2026-04-01 전에 마감된 작품 중 언어·제작국·장르(I3 방식)로 가장 닮은 작품과 각자의 해외 진입 시장 수. 이 작품 자체는 20곳에 진입했다: 유사작은 참고 자료이지 예측값이 아니다.</div></div>
+<h3>실제 값으로 보는 변환: 작품 × 시장 → 분류 → 점수 → 순위 → 상위 10곳</h3>
+<table class="t"><tr><th class="">맨 끝줄 소년 × 시장</th><th class="n">시장 인기</th><th class="n">언어 이력</th><th class="n">장르 이력</th><th class="n">유사작 진입률</th><th class="n">모델 점수</th><th class="n">B1 → 최종 순위</th></tr><tr class=""><td class="">싱가포르</td><td class="n">0.86</td><td class="n">2.70</td><td class="n">1.35</td><td class="n">3.38</td><td class="n">0.85</td><td class="n">1위 → <b>3위</b></td></tr><tr class=""><td class="">일본</td><td class="n">0.20</td><td class="n">1.75</td><td class="n">0.47</td><td class="n">3.10</td><td class="n">0.71</td><td class="n">14위 → <b>10위</b></td></tr><tr class=""><td class="">방글라데시</td><td class="n">0.80</td><td class="n">1.60</td><td class="n">1.67</td><td class="n">3.61</td><td class="n">0.71</td><td class="n">18위 → <b>9위</b></td></tr><tr class=""><td class="">카타르</td><td class="n">1.21</td><td class="n">1.95</td><td class="n">2.03</td><td class="n">3.16</td><td class="n">0.70</td><td class="n">9위 → <b>11위</b></td></tr><tr class=""><td class="">몰타</td><td class="n">1.29</td><td class="n">0.51</td><td class="n">1.82</td><td class="n">1.03</td><td class="n">0.24</td><td class="n">78위 → <b>77위</b></td></tr></table>
+<p class="small">값은 결정일 2026-04-01 기준 평균 대비 배수(1 = 평균). 작품 수준 값은 92행 모두 같다: 언어권 도달 범위 1.14, 장르 도달 범위 1.67, 유사작 도달 범위 2.14.
+출처: figures/data/s7_case_features.csv (저장된 최종 모델과 같은 Feature 코드, 학습 없음).</p>
+<div class="flow"><div class="s"><b>① 작품 × 시장 92행</b>시장마다 위 표처럼 값이 다름</div><span class="a">→</span><div class="s"><b>② Binary classification</b>행마다 “8주 안 Top 10?” 1/0을 학습</div><span class="a">→</span><div class="s"><b>③ 시장별 점수</b>모델이 낸 진입 확률</div><span class="a">→</span><div class="s"><b>④ 순위</b>92곳을 점수순 정렬</div><span class="a">→</span><div class="s"><b>⑤ 상위 10곳</b>검토할 시장 목록</div></div>
+<p><b>표 읽기</b>: 싱가포르는 언어 이력 2.70배로 과거 한국어 작품이 매우 자주 들어간 시장이라 어느 방법에서나 상위다. 몰타는 시장 인기는 높지만(1.29) 언어 이력이 0.51이라
+B0에서는 1위지만 언어 이력(B1)에서는 78위, 최종 모델에서도 77위다. 일본은 언어 이력으로는 14위였지만 유사작 진입률(3.10)이 높아 최종 모델에서 10위로 들어왔고, 카타르는 9위에서 11위로 밀렸다.
+<b>이처럼 Feature는 경계 근처 시장의 순서를 바꾸는 방식으로 작동한다.</b></p>
+</div><div class="ftr"><span>숫자 출처: results/results.json (v3 최종)</span><span>8 / 15</span></div></div><div class="page"><div class="hdr"><span>Where Will It Travel? v3 · Project Explanation Brief</span><span>6 Model Comparison (1/3)</span></div><div class="body"><h2><span class="n">6</span>Model Comparison & Validation</h2>
+<h3>왜 네 알고리즘을 비교하나</h3>
+<table class="t"><tr><th class="" style="width:20%">알고리즘</th><th class="" style="width:40%">특징</th><th class="" style="width:40%">이 프로젝트에서의 질문</th></tr><tr class=""><td class="">Logistic Regression</td><td class="">변수의 가법 결합. 단순하고 해석이 쉬움</td><td class="">언어·장르·유사작 이력을 더하는 것만으로 충분한가?</td></tr><tr class=""><td class="">Random Forest</td><td class="">많은 결정 트리의 평균. 상호작용을 자동으로 만듦</td><td class="">E6의 “범위 × 시장” 상호작용이 순위를 개선하는가?</td></tr><tr class=""><td class="">XGBoost</td><td class="">트리를 순차적으로 더해 오차를 줄이는 boosting</td><td class="">같은 질문, 더 강한 트리 모델로</td></tr><tr class=""><td class="">ANN</td><td class="">은닉층 1개 신경망. 비선형 결합</td><td class="">같은 질문, 다른 방식의 비선형 모델로</td></tr></table>
+<p>네 알고리즘에 <b>같은 Feature 행렬, 같은 세 fold</b>를 준다(LR·ANN은 Train 기준 표준화, 트리는 그대로). 그래야 같은 정보 안의 차이를 알고리즘의 차이로 읽을 수 있다.</p>
+<h3>Hyperparameter Tuning과 시간순 검증</h3>
+<p>알고리즘마다 3~6개 설정(모두 68개)을 세 fold(Validation 2023·2024·2025)에 학습해, 합친 Validation P@10이 가장 높은 설정을 그 칸의 대표로 쓴다.
+LR은 규제 강도 C ∈ {0.01, 0.1, 1}, RF는 500그루 × max_features × min_samples_leaf, XGBoost는 max_depth × n_estimators, ANN은 노드 수 × alpha(5개 시드 평균, 30 epoch 고정).
+ANN에서 early stopping을 쓰지 않은 이유는 그 기능이 내부적으로 행을 무작위로 떼어 검증하기 때문이다(작품의 행이 쪼개지는 누수).</p>
+<h3>평가 지표: 세 지표의 역할</h3>
+<table class="t"><tr><th class="" style="width:18%">지표</th><th class="" style="width:52%">무엇을 재나</th><th class="" style="width:30%">역할</th></tr><tr class=""><td class=""><b>Precision@10</b></td><td class="">추천 상위 10곳 중 실제 진입 비율</td><td class=""><b>핵심 지표</b>, 모델 선정 기준. 실무 결정(10곳 검토)과 같은 단위</td></tr><tr class=""><td class="">ROC-AUC (작품 안)</td><td class="">그 작품의 진입 시장을 미진입 시장보다 위에 놓을 확률을 작품별로 계산해 평균. 0.5 = 무작위</td><td class="">보조: 상위 10곳만이 아니라 92곳 전체의 순서</td></tr><tr class=""><td class="">NDCG@10</td><td class="">상위 10곳 안에서도 <b>더 위에</b> 맞힌 것에 가중치를 둔 점수(1 = 완벽)</td><td class="">보조: 1위를 맞히는 것과 10위를 맞히는 것의 차이</td></tr></table>
+<h3>Confidence Interval 읽는 법</h3>
+<p>모든 비교는 <b>작품 단위 짝지은 Bootstrap</b>으로 했다. 같은 작품에서 두 방법의 적중 차이를 구하고, 작품을 복원 추출로 2,000번 다시 뽑아(연도별로 층화) 평균 차이의 분포를 만든다.
+가운데 95%가 Confidence Interval이다.</p>
+<div class="box read"><div class="k">해석 규칙 (결과를 보기 전에 고정)</div>구간의 <b>하한 > 0</b> → “높음을 확인”. 구간이 <b>0을 포함</b> → “낫다는 근거를 확인하지 못함”. 이것은 “같다”는 뜻이 아니다(동등성 검정은 하지 않음). Validation의 모든 비교는 <b>탐색적</b>이며 다중 비교 보정을 하지 않았고 선정에 쓰지 않았다. 확인적 비교는 2026의 최종 모델 − B1 하나뿐이다.</div>
+<h3>16개 조합의 실제 성과</h3>
+<table class="t"><tr><th class="">Validation 799편</th><th class="n">Logistic Regression</th><th class="n">Random Forest</th><th class="n">XGBoost</th><th class="n">ANN</th></tr><tr class=""><td class=""><b>I1</b></td><td class="n">5.46</td><td class="n">5.31</td><td class="n">5.49</td><td class="n">5.48</td></tr><tr class=""><td class=""><b>I2</b></td><td class="n">5.55</td><td class="n">5.41</td><td class="n">5.56</td><td class="n">5.50</td></tr><tr class=""><td class=""><b>I3</b></td><td class="n"><b>5.67</b></td><td class="n">5.56</td><td class="n">5.64</td><td class="n">5.65</td></tr><tr class=""><td class=""><b>I4</b></td><td class="n">5.66</td><td class="n">5.53</td><td class="n">5.61</td><td class="n">5.67</td></tr></table>
+<p class="small">단위: 10곳 중 평균 적중. B0 3.82, B1 5.35, 상한 6.69. 작품 안 ROC-AUC: I3 + LR 0.881, B1 0.851, B0 0.651.
+NDCG@10: 0.819, 0.760, 0.482.</p>
+</div><div class="ftr"><span>숫자 출처: results/results.json (v3 최종)</span><span>9 / 15</span></div></div><div class="page"><div class="hdr"><span>Where Will It Travel? v3 · Project Explanation Brief</span><span>6 Model Comparison (2/3)</span></div><div class="body"><div class="fig"><div class="ft">RQ1: 언어 이력이 가장 큰 몫을 하고, 장르와 유사작은 각각 약 0.1곳을 더했으며, 줄거리는 추가 개선 근거를 확인하지 못했다</div><img src="file:///C:/Users/abovq/projects/where-will-it-travel-v3/figures/slides/charts/s3_info_gain.png" style="max-height:245px;"><div class="cap"><b>왼쪽</b>: 방법별 Validation 적중(10곳 중). <b>오른쪽</b>: 한 단계씩 정보를 더할 때의 차이와 95% CI(LR 기준, 가로축은 작은 차이도 보이도록 비선형). 0을 지나는 막대 = 근거 확인 못 함.</div></div>
+<table class="t"><tr><th class="" style="width:17%">비교 (Validation 799편)</th><th class="" style="width:43%">의미</th><th class="" style="width:20%">차이 [95% CI]</th><th class="" style="width:20%">해석</th></tr><tr class=""><td class="">B1 − B0</td><td class="">언어 이력 정보 자체의 가치 (학습 없음)</td><td class="">+1.53 [1.35, 1.71]</td><td class="">높음 확인, 가장 큼</td></tr><tr class=""><td class="">I1 + LR − B1</td><td class="">언어·제작국·지역 묶음 + ML 학습 (둘이 섞인 결합 효과)</td><td class="">+0.11 [0.02, 0.20]</td><td class="">높음 확인</td></tr><tr class=""><td class="">I2 − I1 (LR)</td><td class="">장르 묶음을 더한 가치</td><td class="">+0.10 [0.05, 0.16]</td><td class="">높음 확인</td></tr><tr class=""><td class="">I3 − I2 (LR)</td><td class="">유사작(언어·장르) 묶음을 더한 가치</td><td class="">+0.12 [0.07, 0.16]</td><td class="">높음 확인</td></tr><tr class=""><td class="">I4 − I2 (LR)</td><td class="">유사작(+줄거리) 묶음을 더한 가치</td><td class="">+0.11 [0.07, 0.15]</td><td class="">높음 확인</td></tr><tr class=""><td class="">I4 − I3 (LR)</td><td class="">유사작을 찾을 때 줄거리를 쓴 추가 가치</td><td class="">-0.01 [-0.05, 0.03]</td><td class="">근거 확인 못 함</td></tr></table>
+<p>다른 알고리즘에서도 방향은 같았다. I4 − I3는 RF -0.03 [-0.10, 0.04], XGBoost -0.03 [-0.09, 0.02], ANN +0.02 [-0.02, 0.06]로 네 알고리즘 모두 구간이 0을 포함했다.</p>
+<div class="box warn"><div class="k">흔한 오해: “장르 변수가 0.1곳만큼 중요하다”</div>위 숫자는 정보 <b>묶음</b>을 더했을 때의 추가 예측 가치다. 개별 변수의 중요도가 아니며, 같은 묶음 안 변수들이 서로 겹치므로(언어·제작국 0.94) 계수를 하나씩 해석하지 않는다. 또 LR에서 작품 수준 변수는 순서를 직접 바꾸지 못하므로, I3 − I2의 이득을 유사작 진입률 하나의 몫으로 단정하지 않는다.</div>
+<div class="box q"><div class="k">예상과 다른 결과: 줄거리</div>EDA에서는 줄거리를 넣으면 유사작의 도달 범위 신호가 0.46 → 0.51로 올랐다(E7b). 그래서 I4가 나을 것으로 기대했지만, Validation 순위 성과에서는 그 이득이 확인되지 않았다. 확인된 사실: 순위 개선 근거가 없다. 가능한 해석(확인하지 않음): 줄거리가 주는 범위 정보가 이미 언어·장르 유사작에 대부분 담겨 있거나, 범위 정보가 LR에서 순서를 바꾸지 못하기 때문일 수 있다.</div>
+</div><div class="ftr"><span>숫자 출처: results/results.json (v3 최종)</span><span>10 / 15</span></div></div><div class="page"><div class="hdr"><span>Where Will It Travel? v3 · Project Explanation Brief</span><span>6 Model Comparison (3/3) · 7 Selection</span></div><div class="body"><div class="row"><div style="flex:1.25"><div class="fig"><div class="ft">RQ2: 같은 정보에서 복잡한 알고리즘은 LR보다 일관되게 낫지 않았고, RF는 모든 정보 조합에서 낮았다</div><img src="file:///C:/Users/abovq/projects/where-will-it-travel-v3/figures/slides/charts/s3_alg_vs_lr.png" style="max-height:250px;"><div class="cap">점 = (알고리즘 − LR) 적중 차이, 선 = 95% CI, 세로선 0 = LR과 같음. 정보 조합별로 세 알고리즘을 표시.</div></div></div>
+<div><p style="margin-top:20px"><b>발견</b>: RF는 네 정보 조합 모두 LR보다 0.11~0.15곳 낮았다(구간 상한 &lt; 0). XGBoost는 I1에서만 +0.04곳(하한 0.00)으로 근소하게 높고, ANN은 I2에서 −0.06곳 낮았으며,
+나머지는 구간이 0을 포함했다. 방향이 정보 조합마다 엇갈리므로 <b>“복잡한 알고리즘의 일관된 우위는 없다”</b>.</p>
+<p><b>EDA 가설과의 비교</b>: E6에서 기대한 “범위 × 시장 상호작용”의 이득은 이 자료에서 확인되지 않았다. 공개 전 도달 범위 추정이 실제 범위와 약하게만 관련되기 때문일 수 있다(E7b 0.14~0.51, 가능한 해석).</p></div></div>
+<h3>연도별 안정성과 Train − Validation 차이</h3>
+<table class="t"><tr><th class="">10곳 중 적중 (상한 대비 달성률)</th><th class="n">2023 (269편)</th><th class="n">2024 (246편)</th><th class="n">2025 (284편)</th></tr><tr class=""><td class="">상한</td><td class="n">6.33</td><td class="n">7.14</td><td class="n">6.63</td></tr><tr class=""><td class="">B0</td><td class="n">3.41 (54%)</td><td class="n">4.28 (60%)</td><td class="n">3.82 (58%)</td></tr><tr class=""><td class="">B1</td><td class="n">4.88 (77%)</td><td class="n">5.83 (82%)</td><td class="n">5.37 (81%)</td></tr><tr class="hl"><td class=""><b>I3 + LR</b></td><td class="n">5.23 (83%)</td><td class="n">6.11 (86%)</td><td class="n">5.70 (86%)</td></tr></table>
+<p>세 해 모두 순서(최종 > B1 > B0)가 같고, 달성률도 비슷하다(최종 83~86%). 한 해의 우연으로 고른 모델이 아니라는 근거다.
+<b>Train − Validation P@10</b>은 모든 칸에서 -0.18~-0.02로 음수였다. 보통 Overfitting이면 Train 성과가 더 높게 나오지만, 여기서는 Train 작품(초기 연도)의 진입 수준과 상한이 낮아 비교가 어렵다.
+그래서 이 숫자를 “Overfitting이 없다”는 증거로 쓰지 않는다.</p>
+<h2><span class="n">7</span>Model Selection</h2>
+<p><b>사전에 고정한 규칙</b>: 16개 조합 중 Validation 799편의 <b>정수 적중 수 합계</b>가 가장 많은 조합. 정확한 동점일 때만 작품 안 ROC-AUC → NDCG@10 → 알고리즘 LR·RF·XGBoost·ANN 순 → I1~I4 순.
+결과를 보기 전에 기록했고, B0·B1은 비교 대상이지 후보가 아니다.</p>
+<table class="t"><tr><th class="">순위</th><th class="">조합</th><th class="n">Validation 적중 합</th><th class="n">10곳 중</th><th class="n">I3 + LR과의 차이 [95% CI]</th></tr><tr class="hl"><td class="">1</td><td class="">I3 + Logistic Regression</td><td class="n">4,530</td><td class="n">5.67</td><td class="n">—</td></tr><tr class=""><td class="">2</td><td class="">I4 + ANN</td><td class="n">4,529</td><td class="n">5.67</td><td class="n">0.00 [-0.05, 0.05]</td></tr><tr class=""><td class="">3</td><td class="">I4 + Logistic Regression</td><td class="n">4,524</td><td class="n">5.66</td><td class="n">-0.01 [-0.05, 0.03]</td></tr><tr class=""><td class="">4</td><td class="">I3 + ANN</td><td class="n">4,516</td><td class="n">5.65</td><td class="n">-0.02 [-0.06, 0.02]</td></tr><tr class=""><td class="">5</td><td class="">I3 + XGBoost</td><td class="n">4,509</td><td class="n">5.64</td><td class="n">-0.03 [-0.07, 0.02]</td></tr></table>
+<p><b>선정 결과</b>: I3 + Logistic Regression (C = 0.1). 2위 I4 + ANN과는 799편에서 단 1곳 차이로, 동점 규칙은 쓰이지 않았다. 이 1곳 차이는 우열의 근거가 아니며, 두 모델이 같다는 뜻도 아니다.
+상위 5개가 모두 0.05곳 안에 있다는 것 자체가 “유사작 정보가 들어가면 알고리즘은 크게 중요하지 않다”는 RQ2의 그림과 맞다.</p>
+<div class="box read"><div class="k">왜 Validation 성과만으로 결론을 내리지 않나</div>16개 중 가장 좋은 것을 고르면 그 성과에는 운의 몫이 섞인다(선택의 낙관 편향). 또 Feature 설계를 개발 전체(Validation 연도 포함)를 보고 정했다. 그래서 Validation의 최종 − B1 +0.32 [0.24, 0.41]은 낙관적일 수 있고, 고른 모델을 고정·해시 기록한 뒤 2026년 작품으로 다시 판정했다.</div>
+</div><div class="ftr"><span>숫자 출처: results/results.json (v3 최종)</span><span>11 / 15</span></div></div><div class="page"><div class="hdr"><span>Where Will It Travel? v3 · Project Explanation Brief</span><span>8 Final Evaluation</span></div><div class="body"><h2><span class="n">8</span>Final Evaluation — 2026 Test (1회)</h2>
+<div class="fig"><div class="ft">2026년 새 작품 229편에서 최종 모델은 B1보다 10곳 중 +0.15곳 높았다: 작지만 확인된 차이</div><img src="file:///C:/Users/abovq/projects/where-will-it-travel-v3/figures/slides/charts/s5_test.png" style="max-height:215px;"><div class="cap"><b>왼쪽</b>: 10곳 중 평균 적중 수와 95% CI, 점선 = 상한. <b>오른쪽</b>: 최종 − B1 차이와 95% CI를 Validation(위)과 2026 Test(아래)로 비교.</div></div>
+<table class="t"><tr><th class="">2026 Test (229편)</th><th class="n">10곳 중 적중 [95% CI]</th><th class="n">229편 합계</th><th class="n">상한 대비 달성률</th><th class="n">ROC-AUC</th><th class="n">NDCG@10</th></tr><tr class=""><td class="">B0 시장 인기</td><td class="n">3.55 [3.00, 4.05]</td><td class="n">812</td><td class="n">59%</td><td class="n">0.643</td><td class="n">0.510</td></tr><tr class=""><td class="">B1 언어 이력</td><td class="n">5.10 [4.54, 5.63]</td><td class="n">1,169</td><td class="n">86%</td><td class="n">0.893</td><td class="n">0.840</td></tr><tr class="hl"><td class=""><b>최종 (I3 + LR)</b></td><td class="n">5.26 [4.69, 5.78]</td><td class="n">1,204</td><td class="n">88%</td><td class="n">0.916</td><td class="n">0.865</td></tr></table>
+<p><b>주 비교</b> 최종 − B1 = <b>+0.15곳 [0.03, 0.28]</b> → 하한 > 0, “B1보다 높음을 확인”. 229편 합계로 35곳, 대략 6~7편에 1곳꼴이다.
+<b>보조 비교</b> 최종 − B0 = +1.71곳 [1.37, 2.05]. 상한은 5.96곳으로 낮은데, 30%(69편)이 해외 어디에도 들어가지 않았기 때문이다.
+분기별로도 방향이 같았다(1분기 5.21 vs 5.11, 2분기 5.00 vs 4.91, 3분기 5.52 vs 5.27).</p>
+<div class="row"><div>
+<h3>언어권별 성과 (기술적 참고)</h3>
+<table class="t"><tr><th class="">언어</th><th class="n">편수</th><th class="n">상한</th><th class="n">최종</th><th class="n">B1</th><th class="n">최종 − B1 [CI]</th></tr><tr class=""><td class="">영어</td><td class="n">108</td><td class="n">4.94</td><td class="n">4.12</td><td class="n">4.11</td><td class="n">+0.01 [-0.15, 0.18]</td></tr><tr class=""><td class="">한국어</td><td class="n">23</td><td class="n">5.87</td><td class="n">5.74</td><td class="n">5.65</td><td class="n">+0.09 [-0.09, 0.26]</td></tr><tr class=""><td class="">스페인어</td><td class="n">28</td><td class="n">8.43</td><td class="n">7.75</td><td class="n">7.25</td><td class="n">+0.50 [0.18, 0.82]</td></tr><tr class=""><td class="">일본어</td><td class="n">11</td><td class="n">5.09</td><td class="n">4.55</td><td class="n">4.36</td><td class="n">+0.18 [-0.18, 0.55]</td></tr><tr class=""><td class="">기타</td><td class="n">59</td><td class="n">6.85</td><td class="n">6.10</td><td class="n">5.83</td><td class="n">+0.27 [-0.03, 0.61]</td></tr></table>
+<p class="small">스페인어만 하한 > 0. 영어·한국어 등은 근거를 확인하지 못했다(같다는 뜻 아님). 작품 수가 작아 결론에 쓰지 않는다.</p></div>
+<div><h3>제공 여부 Sensitivity Analysis</h3>
+<p class="small">일부 작품은 모든 나라에 제공되지 않는다(시청 보고서 “전 세계 제공 No”). 제공 여부를 확인할 수 있는 1~2분기 107편 중 “No” 15편을 빼고 같은 예측을 다시 집계했다(재학습 없음).</p>
+<table class="t"><tr><th class=""></th><th class="n">편수</th><th class="n">최종</th><th class="n">B1</th><th class="n">최종 − B1 [CI]</th></tr><tr class=""><td class="">No 포함</td><td class="n">107</td><td class="n">6.65</td><td class="n">6.53</td><td class="n">+0.12 [-0.05, 0.31]</td></tr><tr class=""><td class="">No 제외</td><td class="n">92</td><td class="n">6.99</td><td class="n">6.87</td><td class="n">+0.12 [-0.07, 0.33]</td></tr></table>
+<p class="small">제외해도 차이의 크기(+0.12곳)는 거의 같다. 다만 표본이 절반이라 이 부분 표본에서는 구간이 0을 포함한다.</p></div></div>
+<div class="box read"><div class="k">Validation과 Test의 차이를 어떻게 읽나</div>최종 − B1은 Validation +0.32 [0.24, 0.41]에서 Test +0.15 [0.03, 0.28]로 줄었다. Validation에서 튜닝·선정한 모델의 낙관 편향을 생각하면 예상할 수 있는 방향이다. 감소 원인은 따로 분리해 확인하지 않았다. 중요한 것은 줄어든 뒤에도 하한이 0보다 크다는 점이다.</div>
+</div><div class="ftr"><span>숫자 출처: results/results.json (v3 최종)</span><span>12 / 15</span></div></div><div class="page"><div class="hdr"><span>Where Will It Travel? v3 · Project Explanation Brief</span><span>9 Application & Case (1/2)</span></div><div class="body"><h2><span class="n">9</span>Business Application & Case Study</h2>
+<h3>공개 전 의사결정 상황: 맨 끝줄 소년</h3>
+<div class="row"><div style="flex:none;width:118px"><img src="file:///C:/Users/abovq/projects/where-will-it-travel-v3/figures/posters/286360.jpg" style="width:118px;border-radius:4px"><div class="src">포스터: TMDB</div></div>
+<div><p>2026년 6월 26일 공개 예정인 한국어 미스터리·드라마 「맨 끝줄 소년」(Notes from the Last Row). 담당자는 <b>2026년 4월 1일</b>에 해외 시장 검토 순서를 정해야 한다.
+이 시점에 아는 것은 원어(한국어), 제작국(한국), 장르, 줄거리, 그리고 4월 1일까지 마감된 과거 작품들의 국가별 Top 10 기록뿐이다.</p>
+<p><b>유사 작품</b>: 같은 언어·제작국·장르로 가장 닮은 과거 작품은 The Price of Confession(38곳), Dear Hongrang(39곳), The Trunk(40곳), Celebrity(51곳), As You Stood By(70곳)이었다.
+현지 파트너에게 “이런 작품들이 이 나라에서 잘됐다”고 설명할 근거가 되며, 이 작품들의 시장별 진입률은 I3 모델의 Feature이기도 하다.</p></div></div>
+<h3>방법별 추천 순위의 변화 (B0 → B1 → I1 → I2 → I3·I4)</h3>
+<table class="t"><tr><th class="" style="width:24%">방법</th><th class="" style="width:64%">추천 10곳에서 바뀐 점</th><th class="n" style="width:12%">적중</th></tr><tr class=""><td class="">B0 시장 인기</td><td class="">몰타·마르티니크·과들루프 등 차트 경쟁이 적은 작은 시장. 어떤 작품이든 거의 같은 목록</td><td class="n">0/10</td></tr><tr class=""><td class="">B1 언어 이력</td><td class="">싱가포르·홍콩·인도네시아·말레이시아·대만 등 아시아로 <b>전부 교체</b>. 10위 UAE만 빗나감</td><td class="n">9/10</td></tr><tr class=""><td class="">I1 + 언어·제작국·지역 (ML)</td><td class="">UAE 대신 일본이 9위로 진입</td><td class="n">10/10</td></tr><tr class=""><td class="">I2 + 장르</td><td class="">일본이 빠지고 사우디아라비아가 10위로 들어와 한 곳 감소</td><td class="n">9/10</td></tr><tr class="hl"><td class=""><b>I3 + 유사작 (최종)</b></td><td class="">카타르가 빠지고 방글라데시(9위)·일본(10위)이 들어옴</td><td class="n"><b>10/10</b></td></tr><tr class=""><td class="">I4 + 유사작(줄거리)</td><td class="">I2에서 갈라진 병렬 조합. 일본 10위</td><td class="n">10/10</td></tr></table>
+<div class="fig"><div class="ft">경계 근처 시장은 정보에 따라 오르내린다: 일본 14위 → 9위 → 31위 → 10위</div><img src="file:///C:/Users/abovq/projects/where-will-it-travel-v3/figures/final/s6_case_rank_moves.png" style="max-height:225px;"><div class="cap">가로 = 방법, 세로 = 순위(위가 1위), 점선 = 10위 경계. 정보 하나가 개별 작품에서 항상 순위를 개선하는 것은 아니다(I2에서 일본이 31위로 하락).</div></div>
+<p><b>최종 추천과 실제 결과</b>: 최종 모델의 목록은 홍콩, 인도네시아, 싱가포르, 필리핀, 베트남, 말레이시아, 태국, 대만, 방글라데시, 일본 순이었고, 이 작품은 해외 92곳 중 20곳에 진입해 <b>10곳 모두 적중</b>했다.
+<b>전체 안의 위치</b>: 2026년 229편 중 77편이 10/10이었고 70편이 0/10이었다. 이 작품은 백분위 83로 드문 결과도, 평균적인 결과도 아니다.
+B1 대비 +1곳은 2026 평균(+0.15곳)보다 큰 개별 사례이므로 일반화하지 않는다.</p>
+</div><div class="ftr"><span>숫자 출처: results/results.json (v3 최종)</span><span>13 / 15</span></div></div><div class="page"><div class="hdr"><span>Where Will It Travel? v3 · Project Explanation Brief</span><span>9 Application & Case (2/2)</span></div><div class="body"><h3>보조 사례 3편: 모델은 작품마다 이기기도, 지기도 한다</h3>
+<div class="fig"><div class="ft">평균적으로는 조금 낫지만, 작품마다 결과는 뒤집힐 수 있다</div><img src="file:///C:/Users/abovq/projects/where-will-it-travel-v3/figures/slides/charts/cases_hits.png" style="max-height:185px;"><div class="cap">방법별 적중(속 빈 점 = 학습 없는 규칙, 큰 점 = 최종 모델, 점선 = 그 작품의 상한). 맨 끝줄 소년과 보조 사례 3편.</div></div>
+<table class="t"><tr><th class="" style="width:9%">사례</th><th class="" style="width:23%">작품</th><th class="" style="width:9%">해외 진입</th><th class="" style="width:14%">B0 → B1 → 최종</th><th class="" style="width:45%">보여 주는 것</th></tr><tr class=""><td class="">보조 1</td><td class="">The Final Problem (스페인어·스페인, 범죄·미스터리)</td><td class="">41곳</td><td class="">5 → 7 → <b>10</b></td><td class="">언어 이력만 쓰면 목록이 중남미 중심이지만, I1(언어·제작국·지역)부터 프랑스·그리스·포르투갈 등 유럽 시장이 들어와 10/10. I1 변수 묶음 전체의 결과이며 제작국 변수 하나의 몫이 아니다</td></tr><tr class=""><td class="">보조 2</td><td class="">솔로지옥 리유니언 (한국어, 리얼리티)</td><td class="">9곳</td><td class="">0 → 7 → <b>8</b></td><td class="">진입이 9곳뿐이라 상한이 9. 리얼리티는 멀리 가지 않는다(E5). 시장 인기순은 하나도 맞히지 못했다</td></tr><tr class=""><td class="">반례</td><td class="">Made with Love (인도네시아어, 드라마·코미디)</td><td class="">29곳</td><td class="">6 → 6 → <b class='r'>3</b></td><td class="">최종 모델이 B1보다 3곳 덜 맞혔다(원인은 따로 확인하지 않음). 평균 이득이 모든 작품에 성립하지 않는다는 것을 숨기지 않고 보여 준다</td></tr></table>
+<div class="fig"><div class="ft">229편 전체 분포 안에서 사례의 위치</div><img src="file:///C:/Users/abovq/projects/where-will-it-travel-v3/figures/slides/charts/cases_position.png" style="max-height:150px;"><div class="cap">막대 = 최종 모델의 작품별 적중 수 분포(229편), 색 막대 = 사례가 속한 칸, 점선 = 평균 5.26. 0곳(70편)과 10곳(77편)에 몰려 있다.</div></div>
+<h3>제작사·배급사는 결과를 어떻게 쓰나 (활용 제안)</h3>
+<div class="flow"><div class="s"><b>① 기본 목록</b>결정일에 같은 언어 작품의 진입률(B1)로 92곳 정렬 — B0보다 약 1.5곳 더 맞힘</div><span class="a">→</span><div class="s"><b>② 경계 조정</b>최종 모델로 순위를 다시 매겨 9~12위 근처를 조정 — 2026 평균 +0.15곳</div><span class="a">→</span><div class="s"><b>③ 대화 자료</b>유사 과거 작품 목록을 현지 파트너 협의에 사용 (유사작 진입률은 이미 모델의 Feature)</div><span class="a">→</span><div class="s"><b>④ 기록</b>8주 뒤 실제 진입을 다음 분기 이력에 추가</div></div>
+<p>이 네 단계는 분석 결과를 바탕으로 한 <b>활용 제안</b>이며, 실제 업무에서 따로 검증한 운영 방식은 아니다. 목록은 “수요 예측”이 아니라 “검토 순서”다.
+정보 확보 부담 측면에서 B1은 원어와 공개 Top 10만 있으면 되고, 최종 모델은 장르·유사작 계산이 더 필요하다. 줄거리 임베딩(I4)은 추가 부담에 비해 순위 이득이 확인되지 않았다.</p>
+</div><div class="ftr"><span>숫자 출처: results/results.json (v3 최종)</span><span>14 / 15</span></div></div><div class="page"><div class="hdr"><span>Where Will It Travel? v3 · Project Explanation Brief</span><span>10 Conclusion & Limitations</span></div><div class="body"><h2><span class="n">10</span>Conclusion & Limitations</h2>
+<h3>RQ1~RQ3에 대한 최종 답</h3>
+<table class="t"><tr><th class="" style="width:7%"></th><th class="" style="width:48%">답</th><th class="" style="width:45%">근거</th></tr><tr class=""><td class="">RQ1</td><td class=""><b>언어 이력이 대부분</b>을 한다. 장르와 유사작은 작지만 확인된 추가 가치가 있고, 줄거리는 추가 개선 근거를 확인하지 못했다</td><td class="">Validation: B1 − B0 +1.53 [1.35, 1.71], I2 − I1 +0.10 [0.05, 0.16], I3 − I2 +0.12 [0.07, 0.16], I4 − I3 -0.01 [-0.05, 0.03]</td></tr><tr class=""><td class="">RQ2</td><td class=""><b>I3 + Logistic Regression</b>. 복잡한 알고리즘의 일관된 우위는 없었다</td><td class="">적중 합 4,530 vs 2위 4,529. RF는 모든 조합에서 0.11~0.15곳 낮음</td></tr><tr class=""><td class="">RQ3</td><td class="">새 기간에도 B1보다 <b>작지만 확인된 우위</b>, B0보다는 큰 우위</td><td class="">2026: 최종 − B1 +0.15 [0.03, 0.28], 최종 − B0 +1.71 [1.37, 2.05]</td></tr></table>
+<h3>초기 예상과 실제 결과</h3>
+<table class="t"><tr><th class="" style="width:34%">초기 예상 (EDA 뒤)</th><th class="" style="width:28%">실제 결과</th><th class="" style="width:38%">확인된 사실 / 가능한 해석</th></tr><tr class=""><td class="">줄거리가 유사작의 범위 신호를 높이므로(0.46 → 0.51) I4가 나을 것</td><td class="">I4 − I3: 근거 확인 못 함 (네 알고리즘 모두)</td><td class="">사실: 순위 이득 없음 / 해석: 범위 정보는 LR에서 순서를 바꾸지 못하거나 이미 언어·장르에 담김</td></tr><tr class=""><td class="">범위 × 시장 상호작용으로 트리·ANN이 나을 것 (E6)</td><td class="">일관된 우위 없음, RF는 낮음</td><td class="">사실: 이 자료에서 지지되지 않음 / 해석: 공개 전 범위 추정이 약함(E7b)</td></tr><tr class=""><td class="">ML이 B1을 Validation만큼(+0.32곳) 이길 것</td><td class="">2026: +0.15곳</td><td class="">사실: 줄었지만 하한 > 0 / 해석: 선정의 낙관 편향</td></tr></table>
+<h3>가장 중요한 발견과 비즈니스 인사이트</h3>
+<ul><li><b>“어디로”는 언어가 정한다.</b> 같은 언어 과거 작품의 진입 기록만으로 시장 인기순보다 10곳 중 1.5곳을 더 맞힌다. 내부 자료 없이도 공개 자료로 상당한 수준의 검토 순서를 만들 수 있다.</li>
+<li><b>ML은 그 위에서 경계를 다듬는다.</b> 추가 예측 가치는 확인되었지만 크기는 229편에서 35곳이다. 이 가치가 장르·유사작 계산과 모델 운영의 부담을 넘는지는 회사의 비용 구조에 달려 있고, 우리는 검증하지 않았다.</li>
+<li><b>모델 복잡성은 성과로 보상받지 못했다.</b> 가장 단순한 LR이 선정되었고, 상위 조합 간 차이는 0.05곳 안이다. 설명 가능성과 운영 부담 면에서도 단순한 쪽이 유리하다(정성적 판단).</li></ul>
+<h3>연구의 한계와 적용 범위</h3>
+<ul><li><b>관측하지 못한 변수</b>: 나라별 제공 여부·더빙·자막·홍보 예산은 공개되지 않아, “언어 이력”에 이런 요인이 섞여 있다. 그래서 인과적으로 해석하지 않는다.</li>
+<li><b>Target의 한계</b>: Top 10 진입은 시청 규모가 아니다. 2023년 6월 Top 10 집계 기준 변경, 시장마다 다른 차트 경쟁 강도가 섞여 있다.</li>
+<li><b>설계의 낙관 가능성</b>: Feature 설계는 개발 전체(Validation 연도 포함)를 보고 정했다. 그래서 최종 판단은 봉인한 2026 Test로 했다.</li>
+<li><b>학습 목표와 평가 지표의 차이</b>: 모델은 모든 행의 진입 확률을 맞히도록 학습되지만 평가는 작품 안 상위 10곳만 본다. 순위 학습 모델은 추가하지 않았다.</li>
+<li><b>적용 범위</b>: 넷플릭스 단독 TV 시즌 1, 공개 분기 첫날의 결정. 과거 패턴을 따르므로 새 시장 발굴, 영화, 후속 시즌에는 그대로 적용할 수 없다. 언어권별 결과는 작품 수가 적어 참고용이다.</li></ul>
+<div class="box key"><div class="k">발표에서 강조할 핵심 메시지 3가지</div>① 언어 이력이라는 단순한 규칙이 대부분을 한다 (B0 대비 +1.5곳). ② ML은 새 작품에서도 그 위에 작지만 확인된 개선을 더한다 (B1 대비 +0.15곳, 95% CI [0.03, 0.28]). ③ 그래서 실무에는 단순한 규칙에서 출발해 모델로 다듬는 방식을 제안하되, 경제적 타당성은 검증하지 않았다는 점을 함께 말한다.</div>
+</div><div class="ftr"><span>숫자 출처: results/results.json (v3 최종)</span><span>15 / 15</span></div></div></body></html>
