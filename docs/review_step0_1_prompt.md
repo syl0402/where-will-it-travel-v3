@@ -1,23 +1,25 @@
-# Step 0~1 Codex 검토 프롬프트 (2026-12-04)
-docs/review_prompt.md 틀을 v3 Step 0~1에 맞게 채운 것. ```text 블록 안쪽을 프로젝트 폴더에서 실행한 Codex에 붙여넣는다.
+# Step 0~1 + Step 2 설계 + 기획서 Codex 검토 프롬프트 (2026-12-04)
+docs/review_prompt.md 틀을 채운 것. 이 단계의 외부 검토 1회(수정 확인은 1회까지). ```text 블록 안쪽을 프로젝트 폴더에서 실행한 Codex에 붙여넣는다.
 
 ```text
 너는 응용통계, 데이터사이언스, 비즈니스 애널리틱스 관점의 독립적인 연구 검토자야. 무조건 옹호하거나 문제를 억지로 찾지 말고, 학부 수업 수준과 15~20분 발표를 고려해 실질적으로 가치 있는 개선을 우선해줘. 누수, 숫자 오류, 사실과 다른 주장은 수준과 관계없이 지적해줘.
 
-CLAUDE.md, docs/project_plan.md(특히 3~7절), docs/course_guidelines.md, docs/course_topics.md, docs/decision_log.md, docs/method_rationale.md, docs/data_dictionary.md, docs/eda_report.md, docs/insights_log.md를 읽고, scripts/core.py, s0_prepare.py, eda_util.py, s1_eda.py, s1_similar.py와 results/results.json, figures/analysis/*.png, figures/data/*.csv로 Step 0(자료 준비)과 Step 1(EDA)을 한 번 검토해줘. 이 프로젝트에서는 아직 모형을 학습하지 않았다. 파일 수정과 코드 실행은 하지 마. data/holdout_2026/의 entries_2026, engagement_2026, titles_2026의 charted·rep_* 열은 열지 마(2026 결과 봉인). 2022–25년 자료는 예비 분석과 v2에서 탐색됐다(project_plan 4절).
+CLAUDE.md, docs/project_plan.md(전체, 정리본), docs/course_guidelines.md, docs/course_topics.md, docs/decision_log.md, docs/method_rationale.md, docs/data_dictionary.md, docs/eda_report.md, docs/insights_log.md를 읽고, scripts/core.py, s0_prepare.py, eda_util.py, s1_eda.py, s1_similar.py, s1_design_check.py와 results/results.json, figures/analysis/*.png, figures/data/*.csv로 Step 0(자료 준비), Step 1(EDA), 확정된 Step 2 변수 설계(project_plan 7절, eda_report 3절)와 기획서 전체를 한 번 검토해줘. 이 프로젝트에서는 아직 모형을 학습하지 않았다. 변수 설계 확인 2건(상대값, 당김 m)의 판정 규칙은 첫 커밋(3859f57)에 결과보다 먼저 들어갔다(git show 3859f57 로 확인 가능). 파일 수정과 코드 실행은 하지 마. data/holdout_2026/의 entries_2026, engagement_2026, titles_2026의 charted·rep_* 열은 열지 마(2026 결과 봉인). 2022–25년 자료는 예비 분석과 v2에서 탐색됐다(project_plan 5절).
 
 A. 기술
  1. 누수·봉인: 작품 표(titles_dev)에 결과 열이 없는가, E2·E7·E8·E9의 이력이 결정일(공개 분기 첫날)까지 마감된 작품만 쓰는가, 레이디 두아에 2026 결과가 섞일 경로가 있는가, load_holdout 외에 2026 결과를 읽는 경로가 있는가
  2. 표본·결과 정의: 93개 시장, 8주 창(w1 ~ w1+49일), closed = w1+56일, 표본 조건과 편수(1,267 / 1,118 / 폴드 269→269, 541→246, 791→284 / 최종 1,083 / 평가 229)가 문서와 코드에서 맞는가
  3. EDA 계산: market_rate·shrunk_rate·auc_title·부트스트랩 구현, Spearman 비교의 결측 처리, E7 이웃 선택(동점, 줄거리 없는 작품, k가 후보 수보다 클 때), E7b 도달 범위 상관의 정의
- 4. 숫자 일치: results.json, figures/data CSV, eda_report.md, insights_log.md, figures/README.md, 그림 제목의 숫자가 서로 맞는가
+ 4. 설계 확인(s1_design_check.py): 학습·검증 분포 이동 지표와 희소 집단 m 비교, 하나 빼기 안정성의 구현과 판정이 method_rationale의 사전 규칙과 맞는가
+ 5. 숫자 일치: results.json, figures/data CSV, project_plan.md, eda_report.md, insights_log.md, figures/README.md, 그림 제목의 숫자가 서로 맞는가
 B. 논리
  1. 각 EDA 질문(E1~E9)이 Step 2의 결정(상대값 표현, 언어·제작국 이력, 장르 변수, 회차 제외, 작품 수준 도달 범위 변수, 유사도·k·m)에 실제로 근거를 주는가. 결과에서 결론으로 가는 논리에 비약이 있는가
  2. 해석이 과장되지 않았는가(연관/인과, 사후 비교를 예측 성과처럼 쓰지 않았는가). 특히 "어디로는 언어, 얼마나 멀리는 장르·내용"이라는 요약이 근거에 맞는가
- 3. 개발 전체(검증 연도 포함)로 k·m·유사도를 추천한 것이 Step 3 검증을 얼마나 낙관적으로 만드는가, E7b를 E6·E7 뒤에 추가한 것이 문제인가
- 4. 누락 변수(나라별 제공·더빙·홍보)로 다르게 설명될 수 있는 결과
+ 3. 개발 전체(검증 연도 포함)로 k·m·유사도·상대값을 정한 것이 Step 3 검증을 얼마나 낙관적으로 만드는가, 그 이력이 기획서 5절에 충분히 공개됐는가, E7b를 E6·E7 뒤에 추가한 것이 문제인가
+ 4. EDA의 연관성과 Step 3의 예측 가치가 문서에서 구분되는가
+ 5. 누락 변수(나라별 제공·더빙·홍보)로 다르게 설명될 수 있는 결과
 C. 정성: 마케팅 실무자에게 유용한지, 그림이 한눈에 이해되는지, 레이디 두아 스토리텔링에 쓰기 좋은지 (간단히)
-D. Step 2 변수 설계 초안(eda_report 3절)에 대한 의견: 빠진 핵심 변수나 불필요한 변수가 있는지, 네 알고리즘에 공통으로 쓰기에 문제가 있는지. 단, 분석 범위를 넓히는 제안은 하지 마
+D. Step 2 변수 설계(확정)와 기획서: 시장 수준/작품 수준 변수의 구분과 "작품 수준 × 시장 상호작용 → LR 대 트리·ANN 비교" 논리가 맞는가(가법 LR에서 작품 수준 변수가 작품 안 순서를 바꾸지 못한다는 설명 포함), 빠진 핵심 변수나 불필요한 변수, 네 알고리즘 공통 행렬의 문제, 기획서가 처음 읽는 사람에게 앞뒤가 맞게 읽히는지. 분석 범위를 넓히는 제안은 하지 마
 
 출력
 1. 꼭 고칠 것: 치명적/중요, 파일·줄·숫자 근거. 없으면 "없음"

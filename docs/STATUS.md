@@ -1,23 +1,25 @@
 # 현재 상태 (여기부터 읽기)
-- 2026-12-04: v3 생성, Step 0(자료 준비)·Step 1(EDA) 완료. **Step 2 변수 설계 초안(docs/eda_report.md 3절) 사용자 승인 대기.** 모형 학습 없음, 2026 결과 열지 않음.
+- 2026-12-04: Step 0·1 완료. Step 2 변수 설계 확정. 외부 검토 종합 → 데이터 점검(꼭 고칠 것 없음) → **마지막 설계 보완 승인·반영**(B1 기준선, 주 비교 ML − B1, 도입 판단 규칙, 의사결정자 = 제작사·배급사 해외 전략 담당자, 가짜 자료 검사 기준, 보조 분석). 모형 학습 없음, 2026 결과 열지 않음. 검증 연도 B0·B1 성과는 SESOI 자료로 봄(decision_log).
+- **다음: Step 2 구현(사용자 시작 지시 대기)** → Codex 검토 → 중대한 오류 수정 → 최종 설계 동결 커밋 → Step 3.
 
 | 단계 | 상태 |
 |---|---|
-| 0 자료 준비·표본·봉인 | ✅ |
-| 1 EDA (E1~E9) | ✅ |
-| 2 Feature Engineering | ⏸ 설계 초안 승인 대기 |
+| 0 자료 준비·표본·봉인 + 데이터 점검 | ✅ |
+| 1 EDA (E1~E9) + 설계 확인 2건 + SESOI 자료 | ✅ |
+| 2 Feature Engineering (B0·B1, I1~I4, 누수·가짜 자료 검사) | ⏸ 설계 확정, 시작 지시 대기 |
 | 3 정보 × 알고리즘 비교 | ⬜ |
 | 4 선정·최종 재학습 | ⬜ |
-| 5 2026 평가·레이디 두아 | ⬜ |
+| 5 2026 평가(ML − B1)·레이디 두아 | ⬜ |
 | 6 최종 그림·슬라이드 | ⬜ |
 
 | 무엇 | 어디 |
 |---|---|
 | 규칙 | ../CLAUDE.md |
-| 기획서 | project_plan.md |
-| EDA 결과·변수 설계 초안 | eda_report.md |
+| 기획서(확정 설계) | project_plan.md |
+| EDA 결과·변수 설계 근거 | eda_report.md |
 | 결정 / 방법 이유 / 메모 | decision_log.md / method_rationale.md / insights_log.md |
+| 마지막 보완안(승인 기록) | design_revision_proposal.md |
 | 데이터 / 출처 | data_dictionary.md / PROVENANCE.md |
 | 수업 | course_guidelines.md, course_topics.md |
 
-실행: `../where-will-it-travel/.venv/Scripts/python -u -X utf8 scripts/s0_prepare.py` → `s1_eda.py` → `s1_similar.py` (프로젝트 루트에서).
+실행(프로젝트 루트): `../where-will-it-travel/.venv/Scripts/python -u -X utf8 scripts/s0_prepare.py` → `s1_eda.py` → `s1_similar.py` → `s1_design_check.py` → `s1_data_audit.py` → `s1_sesoi_check.py`
