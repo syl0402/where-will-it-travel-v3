@@ -14,7 +14,6 @@ I1 = ["market_pop", "same_lang", "same_region", "lang_hist", "country_hist", "la
 I2 = I1 + ["genre_hist", "genre_reach"]
 SETS = {"I1": I1, "I2": I2, "I3": I2 + ["nnLG_rate", "nnLG_reach"], "I4": I2 + ["nnLGT_rate", "nnLGT_reach"]}
 BASELINES = {"B0": "market_pop", "B1": "lang_hist"}            # untrained rules: rank markets by this column
-BURDEN = {"I1": 1, "I2": 2, "I3": 3, "I4": 4}
 
 
 class Context:

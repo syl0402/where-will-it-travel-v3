@@ -11,7 +11,6 @@ from sklearn.preprocessing import StandardScaler
 from xgboost import XGBClassifier
 
 ALGS = ["LR", "RF", "XGB", "ANN"]
-GRADE = {"LR": 1, "RF": 2, "XGB": 3, "ANN": 4}
 GRID = {"LR": [dict(C=x) for x in (0.01, 0.1, 1)],
         "RF": [dict(max_features=a, min_samples_leaf=b) for a, b in product(("sqrt", 0.5), (50, 200))],
         "XGB": [dict(max_depth=a, n_estimators=b) for a, b in product((2, 4), (300, 800))],

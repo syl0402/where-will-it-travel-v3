@@ -2,9 +2,9 @@
 docs/review_prompt.md 틀을 채운 것. 이 단계의 외부 검토 1회(수정 확인은 1회까지). 검토 뒤 꼭 고칠 것만 반영하고 **최종 설계 동결 커밋** → Step 3. ```text 블록 안쪽을 프로젝트 폴더에서 실행한 Codex에 붙여넣는다.
 
 ```text
-너는 응용통계·머신러닝 구현 관점의 독립적인 코드·연구 검토자야. 이번 검토는 Step 3(모델 학습) 전에 설계를 동결하기 위한 마지막 점검이다. 범위를 ① 중대한 방법론 오류 ② 구현 정확성 ③ 데이터 누수 ④ 기획서와 코드의 일치 네 가지로 한정해줘. 새로운 분석 아이디어, 변수 추가, 다른 모델·지표 제안, 발표 구성 의견은 하지 마. 고정된 설계(비즈니스 목적, RQ, 4 × 4 비교, 시간순 검증, 선정 규칙, B0·B1, 도입 판단 규칙)는 분명한 오류가 있을 때만 다뤄줘.
+너는 응용통계·머신러닝 구현 관점의 독립적인 코드·연구 검토자야. 이번 검토는 Step 3(모델 학습) 전에 설계를 동결하기 위한 마지막 점검이다. 범위를 ① 중대한 방법론 오류 ② 구현 정확성 ③ 데이터 누수 ④ 기획서와 코드의 일치 네 가지로 한정해줘. 새로운 분석 아이디어, 변수 추가, 다른 모델·지표 제안, 발표 구성 의견은 하지 마. 고정된 설계(비즈니스 목적, RQ, 4 × 4 비교, 시간순 검증, 선정 규칙(검증 P@10 최고 칸, 정확한 동점 순서), B0·B1, 2026 해석 방식)는 분명한 오류가 있을 때만 다뤄줘.
 
-읽을 것: CLAUDE.md, docs/project_plan.md(특히 4·7·8·9·10절), docs/method_rationale.md("Step 2 구현 세부 정의"와 "마지막 설계 보완"), docs/decision_log.md, docs/data_dictionary.md, scripts/core.py, scripts/features.py, scripts/models.py, scripts/s2_features.py, scripts/s2_check.py, results/results.json의 features·step2_check. 비교용으로 scripts/s1_similar.py(EDA의 유사도 정의)를 봐도 된다.
+읽을 것: CLAUDE.md, docs/project_plan.md(특히 4·7·8·9·10절), docs/method_rationale.md("Step 2 구현 세부 정의", "마지막 설계 보완", "선정·평가 규칙 단순화"), docs/decision_log.md, docs/data_dictionary.md, scripts/core.py, scripts/features.py, scripts/models.py, scripts/s2_features.py, scripts/s2_check.py, results/results.json의 features·step2_check. 비교용으로 scripts/s1_similar.py(EDA의 유사도 정의)를 봐도 된다.
 파일 수정과 코드 실행은 하지 마. data/holdout_2026/의 entries_2026, engagement_2026, titles_2026의 charted·rep_* 열은 열지 마(2026 결과 봉인). 아직 실제 결과로 학습한 모형은 없다(s2_check의 결과 섞기 검사만 가짜 결과로 학습).
 
 A. 누수
