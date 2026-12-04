@@ -1,15 +1,16 @@
 # 현재 상태 (여기부터 읽기)
 - 2026-12-04: Step 0·1 완료. Step 2 변수 설계 확정. 외부 검토 종합 → 데이터 점검(꼭 고칠 것 없음) → 설계 보완 승인·반영(B1 기준선, 주 비교 ML − B1, 의사결정자 = 제작사·배급사 해외 전략 담당자, 가짜 자료 검사 기준, 보조 분석) → **선정 규칙 단순화(검증 P@10 최고 칸, 1%p·간결성 점수·도입 판단 규칙 삭제)**. 실제 결과로 학습한 모형 없음(Step 2 결과 섞기 검사에서 가짜 결과로만 학습), 2026 결과 열지 않음. 검증 연도 B0·B1 성과는 SESOI 자료로 봄(decision_log).
 - Step 2 구현 완료: features.py·models.py·s2_features.py·s2_check.py. 검사 3개 통과(미래 불변, 결과 섞기 이상 징후 없음, 손계산 일치).
-- Codex 검토(판정: 꼭 고칠 것 수정 후 동결, 누수 없음) 반영 → **최종 설계 동결.** 다음: Step 3(16칸 학습·검증).
+- Codex 검토(판정: 꼭 고칠 것 수정 후 동결, 누수 없음) 반영 → **최종 설계 동결.**
+- **Step 3·4 완료 (동결 설계 그대로):** 68개 설정 × 3폴드 학습, 고정 비교·구간, 선정 = **I3-LR (C=0.1)**, 합친 Validation P@10 0.567(B1 0.535, B0 0.382). 최종 모델 1,083편으로 재학습·해시 저장(results.json selection). 2026 결과 열지 않음. 다음: Step 3·4 Codex 검토(docs/review_step3_prompt.md) → 사용자 확인 후 Step 5.
 
 | 단계 | 상태 |
 |---|---|
 | 0 자료 준비·표본·봉인 + 데이터 점검 | ✅ |
 | 1 EDA (E1~E9) + 설계 확인 2건 + SESOI 자료 | ✅ |
 | 2 Feature Engineering (B0·B1, I1~I4, 누수·가짜 자료 검사) | ✅ 구현·검사 통과·Codex 검토 반영, 설계 동결 |
-| 3 정보 × 알고리즘 비교 | ⬜ |
-| 4 선정·최종 재학습 | ⬜ |
+| 3 정보 × 알고리즘 비교 | ✅ |
+| 4 선정·최종 재학습 | ✅ I3-LR |
 | 5 2026 평가(ML − B1)·레이디 두아 | ⬜ |
 | 6 최종 그림·슬라이드 | ⬜ |
 
@@ -23,4 +24,4 @@
 | 데이터 / 출처 | data_dictionary.md / PROVENANCE.md |
 | 수업 | course_guidelines.md, course_topics.md |
 
-실행(프로젝트 루트): `../where-will-it-travel/.venv/Scripts/python -u -X utf8 scripts/s0_prepare.py` → `s1_eda.py` → `s1_similar.py` → `s1_design_check.py` → `s1_data_audit.py` → `s1_sesoi_check.py` → `s2_features.py` → `s2_check.py`(약 2분)
+실행(프로젝트 루트): `../where-will-it-travel/.venv/Scripts/python -u -X utf8 scripts/s0_prepare.py` → `s1_eda.py` → `s1_similar.py` → `s1_design_check.py` → `s1_data_audit.py` → `s1_sesoi_check.py` → `s2_features.py` → `s2_check.py`(약 2분) → `s3_tune.py`(약 14분, 칸별 저장·이어하기) → `s3_analyze.py` → `s4_select.py`

@@ -14,3 +14,9 @@ analysis/ 분석용, final/ 발표용(PNG+SVG), data/ 그림에 쓰는 숫자. �
 | eda_7_similarity_k | 유사작은 같은 언어 작품 전체만큼, 더 낫지는 않다 |
 | eda_8_signals | 언어·제작국 이력 0.94 겹침, 단일 신호 AUC 비교 |
 | eda_9_lead_comparables | 레이디 두아의 닮은 작품: 장르만 vs 언어+장르+줄거리 |
+
+## analysis (Step 3·4)
+| 파일 | 한 줄 메시지 |
+|---|---|
+| s3_cells | 16칸 Validation P@10과 95% 구간: 최고 I3-LR 0.567, 상위 칸들은 구간이 겹치고 모두 B1(0.535) 위·B0(0.382) 훨씬 위 (숫자 data/s3_cells.csv) |
+| s3_comparisons | 정보 추가(장르·유사작)는 대체로 +0.01, 줄거리(I4−I3)는 0 근처; 같은 정보에서 RF는 LR보다 낮고 XGB·ANN은 비슷 (숫자 data/s3_comparisons.csv) |

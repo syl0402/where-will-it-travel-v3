@@ -3,11 +3,14 @@
 CLAUDE.md → docs/STATUS.md → 이 문서 → docs/project_plan.md → docs/decision_log.md → docs/eda_report.md
 
 ## 지금 위치
-- Step 0·1 완료, Step 2 설계와 마지막 설계 보완까지 승인·반영. 실제 결과로 학습한 모형 없음(가짜 결과로만 검사 학습), 2026 결과 봉인.
+- Step 0~4 완료, 설계 동결(commit 12adae8, tag design-freeze). Step 4 선정 = I3-LR(C=0.1), 최종 모형 data/processed/final_model.joblib(해시는 results.json selection). 2026 결과 봉인.
 - 이번이 마지막 설계 보완(사용자). 중대한 오류가 없는 한 설계를 바꾸지 않는다.
 - 레이디 두아(tmdb 273977, 2026 Q1) 유지. 결과 노출 2편 포함 여부는 확인 불가(기록됨).
 
-## Step 2 (완료, Codex 검토 대기: docs/review_step2_prompt.md)
+## 다음: Step 5 (사용자 확인 후)
+- Step 3·4 Codex 검토(docs/review_step3_prompt.md) → 꼭 고칠 것만 반영 → 사용자 승인 → s5_evaluate(core.load_holdout 구현, 최종 모델·B0·B1만 2026 평가, 분기 층화), 레이디 두아 I1~I4 모델(LR, 각 칸 설정)
+
+## Step 2 (완료)
 1. scripts/s2_features.py: 결정일 이력, 상대값, 시장 수준·작품 수준 변수(project_plan 7절), B0·B1 점수
 2. scripts/s2_check.py: ① 미래 불변(엄격) ② 결과 섞기(I4 × 4 알고리즘, 가장 단순한 설정, B0 + 1%p 초과 = 이상 징후 → 원인 조사) ③ 손계산 대조
 3. data_dictionary 변수별 설명, omitted_variables 재확인

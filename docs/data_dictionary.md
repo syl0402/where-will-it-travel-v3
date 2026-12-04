@@ -39,3 +39,8 @@
 
 ## 알려진 오류: 잔망루피 제작국 (수정하지 않음)
 tmdb 306662 Zanmang Loopy, 2025-11-25 공개. TMDB 제작국이 KP이나 한국어·한국 캐릭터라 KR의 오류로 판단(공식 문서 대조 안 함). 해외 진입 0곳이라 개발 성과에는 영향이 없고, 마감(2026-01-25)이 마지막 개발 결정일보다 늦어 개발 이력에도 들어가지 않는다. 2026년 2·3분기 결정의 이력에는 들어간다(영향 미미, 평가 보고에 적음).
+
+## Step 3·4 산출물
+- `data/processed/s3_runs/{I1..I4}_{LR,RF,XGB,ANN}.parquet`: 설정(setting = models.GRID 순번) × 폴드(검증 연도) × part(train/valid) × 작품별 지표. hits(상위 10곳 적중, 정수), p10, auc(작품 안, 0 < 진입 < 해외 시장 수인 작품만), ndcg(진입 1곳 이상만), n_pos(해외 진입 수). `baselines.parquet`: B0·B1의 같은 지표(valid만).
+- `data/processed/final_model.joblib`: Step 4 최종 모델(I3-LR, C=0.1, 1,083편 학습). dict(info, alg, setting, features, model). SHA-256은 results.json `selection.model_sha256`.
+- results.json `s3`(16칸·B0·B1 표, 설정별 적중 합계, 고정 비교와 95% 구간, 연도별 달성률, 언어권), `selection`(선정 칸·순위·최종 학습·해시, holdout_read=false).
