@@ -67,9 +67,12 @@ table.tl th{font-size:19px;color:#6B7068;font-weight:600;padding-bottom:4px}
 """
 
 
-def slide(n, tab, title, sub, body, foot_left=""):
+SUBTITLE = "Ranking overseas markets for a new Netflix Original before release, using public data only"
+
+
+def slide(n, tab, title, sub, body, foot_left="", brand_sub=""):
     tabs = "".join(f'<span class="tab{" on" if t == tab else ""}">{t}</span>' for t in TABS + (["Appendix"] if tab == "Appendix" else []))
-    return f"""<div class="slide"><div class="bar"><div class="brand">WHERE WILL IT TRAVEL?</div>{tabs}</div>
+    return f"""<div class="slide"><div class="bar"><div class="brand">WHERE WILL IT TRAVEL?{f'<div style="font-size:16px;font-weight:400;letter-spacing:0.2px;color:#C9D3CC;margin-top:3px">{brand_sub}</div>' if brand_sub else ""}</div>{tabs}</div>
 <div class="head"><div class="title">{title}</div>{f'<div class="sub">{sub}</div>' if sub else ''}</div>
 <div class="content">{body}</div><div class="foot"><span>{foot_left}</span><span>{n}</span></div></div>"""
 
@@ -91,7 +94,7 @@ body = f"""<div style="flex:none">{poster(286360, 720, '<div class="note" style=
 <div class="box"><div class="t"><b>3</b>&nbsp; Does a machine-learning model beat a simple rule?</div></div>
 <div class="note">The real outcome is revealed later in the talk.</div></div>"""
 S.append(("1", "Opening · business question", "1:00",
-          [slide(1, "Question", "Notes from the Last Row is not out yet.<br>Which overseas markets should we review first?", "", body)], "1"))
+          [slide(1, "Question", "Notes from the Last Row is not out yet.<br>Which overseas markets should we review first?", "", body, brand_sub=SUBTITLE)], "1"))
 
 # 2 -------------------------------------------------------------------------
 cells = "".join(f'<div style="width:62px;height:62px;border-radius:6px;background:{"#2E5E45" if k < 6 else "#fff"};border:2px solid #2E5E45;'
@@ -110,7 +113,7 @@ body = f"""<div class="col" style="width:520px">
 <div class="box y" style="flex:1"><div class="k" style="color:#7A5B12">RQ2</div><div class="t">Which information × algorithm combination predicts best?</div></div>
 <div class="box y" style="flex:1"><div class="k" style="color:#7A5B12">RQ3</div><div class="t">On new 2026 titles, does it beat simple rules (language history, market popularity)?</div></div></div>"""
 S.append(("2", "Business problem · RQ1–RQ3", "1:20",
-          [slide(2, "Question", "We turn the question into a ranked list:<br>10 markets to review first, scored by how many were hit", "", body)], "2"))
+          [slide(2, "Question", "We turn the question into a ranked list:<br>10 markets to review first, scored by how many were hit", "Our question: can public data alone tell a producer which overseas markets to review first?", body)], "2"))
 
 # 3 -------------------------------------------------------------------------
 v = J["s3"]
@@ -342,7 +345,7 @@ ans = [("RQ1", "Language history carries most of the signal; genre and similar t
        ("RQ3", f"2026: +{E['ML_minus_B1']['diff'] * 10:.2f} of 10 over language history (95% CI {E['ML_minus_B1']['ci'][0] * 10:.2f} to {E['ML_minus_B1']['ci'][1] * 10:.2f}), +{E['ML_minus_B0']['diff'] * 10:.2f} over popularity")]
 ah = "".join(f'<div class="box y"><div class="k" style="color:#7A5B12">{a}</div><div class="t" style="font-size:23px">{b}</div></div>' for a, b in ans)
 body = f"""<div style="flex:none">{poster(286360, 330)}</div><div class="col" style="width:470px"><div class="k">Review first · as of 1 April 2026</div>{lst}</div>
-<div class="col" style="flex:1">{ah}<div class="box" style="background:#1F2E28;color:#fff"><div class="t" style="font-size:24px">Suggested: start from the simple rule and let the model fine-tune it. Added predictive value is confirmed; economic value was not tested.</div></div></div>"""
+<div class="col" style="flex:1">{ah}<div class="box" style="background:#1F2E28;color:#fff"><div class="t" style="font-size:24px">Can public data alone tell? <b>Largely, yes</b>: start from the simple rule and let the model fine-tune it. Added predictive value is confirmed; economic value was not tested.</div></div></div>"""
 S.append(("16", "Conclusion · back to the question", "1:05",
           [slide(16, "Use", "Back to the question: review these 10 markets first —<br>language history does most of the work, the model adds a small, confirmed edge", "", body)], "16"))
 
@@ -453,6 +456,7 @@ runrows = "".join(f"<tr><td>{sid}</td><td>{stage}</td><td>{title_of(st[0])}</td>
                   for sid, stage, t, st, k in main)
 pages.append(f"""<div class="pg"><div class="hd"><span>Where Will It Travel? · v3 Mock Presentation</span><span>발표 슬라이드와 대본 (한국어 대본)</span></div>
 <div style="flex:1;display:flex;gap:9mm"><div style="width:105mm"><div style="font-size:24pt;font-weight:700;color:#1F2E28;line-height:1.2;margin-top:6mm">Where Will It Travel?</div>
+<div style="font-size:11pt;color:#3F4540;margin-top:2mm;line-height:1.4">{SUBTITLE}</div>
 <div style="font-size:13pt;color:#2E5E45;margin-top:3mm;font-weight:700">Mock Presentation · Slides with Script (KO)</div>
 <div style="font-size:9.6pt;line-height:1.7;margin-top:7mm">팀원들이 실제 PPT와 발표를 준비할 때 참고하는 모의 발표 자료입니다. 왼쪽은 영어 슬라이드, 오른쪽은 한국어 대본, 아래에는 장 번호·발표 단계·배정 시간이 있습니다.<br><br>
 · 숫자는 모두 v3 최종 결과(results/results.json)에서 가져왔습니다.<br>· 설명용 사례 '맨 끝줄 소년'은 이해를 돕기 위한 사례이며 전체 성과를 대표하지 않습니다.<br>

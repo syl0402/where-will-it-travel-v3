@@ -6,7 +6,7 @@ v3 확정 결과(`results/results.json`)만 사용했다. 새 분석이나 모�
 
 | 파일 | 내용 |
 |---|---|
-| `Where_Will_It_Travel_v3_Project_Brief.pdf` | 4쪽. WHY / WHAT / HOW 요약 |
+| `Where_Will_It_Travel_v3_Project_Brief.pdf` | 5쪽. WHY / WHAT / HOW 요약 |
 | `Where_Will_It_Travel_v3_Project_Explanation_Brief.pdf` | 15쪽. 10개 절, 팀원 학습용 |
 | `*.html` | PDF와 같은 내용의 HTML(브라우저로 열어 확인 가능) |
 | `pages/*_NN.png` | 쪽별 미리보기(검토용) |
@@ -46,11 +46,11 @@ v3 확정 결과(`results/results.json`)만 사용했다. 새 분석이나 모�
 | `figures/analysis/eda_8_signals.png` | Explanation 4절 E8 | `scripts/s1_similar.py` | — |
 | `figures/final/s6_case_similar.png` | Explanation 5절 | `scripts/s6_figures.py` | `figures/data/s6_case_similar.csv` |
 | (표) 맨 끝줄 소년 Feature 값 | Explanation 5절 | `scripts/s7_case_features.py` | `figures/data/s7_case_features.csv` |
-| `figures/slides/charts/s3_grid.png` | Project Brief 3쪽 | `scripts/s7_deck_charts.py` | `figures/data/s7_s3_grid.csv` |
+| `figures/slides/charts/s3_grid.png` | Project Brief 4쪽 | `scripts/s7_deck_charts.py` | `figures/data/s7_s3_grid.csv` |
 | `figures/slides/charts/s3_info_gain.png` | Explanation 6절 | `scripts/s7_deck_charts.py` | `figures/data/s7_s3_info_gain.csv` |
 | `figures/slides/charts/s3_alg_vs_lr.png` | Explanation 6절 | `scripts/s7_deck_charts.py` | `figures/data/s7_s3_alg_vs_lr.csv` |
 | `figures/slides/charts/s5_test.png` | Project Brief 4쪽, Explanation 8절 | `scripts/s7_deck_charts.py` | `figures/data/s7_s5_test.csv` |
-| `figures/final/s6_case_rank_change.png` | Project Brief 4쪽, Explanation 1절 | `scripts/s6_figures.py` | `figures/data/s6_case_rank_change.csv` |
+| `figures/final/s6_case_rank_change.png` | Project Brief 5쪽, Explanation 1절 | `scripts/s6_figures.py` | `figures/data/s6_case_rank_change.csv` |
 | `figures/final/s6_case_rank_moves.png` | Explanation 9절 | `scripts/s6_figures.py` | `figures/data/s6_case_rank_moves.csv` |
 | `figures/slides/charts/cases_hits.png` | Explanation 9절 | `scripts/s7_deck_charts.py` | `figures/data/s7_cases_hits.csv` |
 | `figures/slides/charts/cases_position.png` | Explanation 9절 | `scripts/s7_deck_charts.py` | `figures/data/s7_cases_position.csv` |
